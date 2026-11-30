@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-30
+
+### feat(pdf): certificado de experiencia profesional CEIS (9.ª familia, 22 idiomas)
+
+- Fuente: certificado de Fundación CEIS Orientación (Santiago, 30 de noviembre de 2026; periodo 1 de mayo de 2011 a 30 de octubre de 2025).
+- Por decisión del titular se publica como **transcripción**: `assets/certificado-experiencia-ceis{sufijo}.pdf` × 22, sin firma, timbre, datos del firmante ni números de identificación, y lo declara en un recuadro. El escaneo firmado **no se versiona ni se publica** (movido a `assets/backups/2026-11-30/`, solo local). Comprobado que ningún PDF contiene los números de identificación ni el nombre del firmante.
+- `data/certificado-ceis.json` (texto en 22 idiomas) y `scripts/generate-certificado-experiencia.py`.
+- Web: el bloque CEIS de `#experiencia` suma cargo certificado y fechas exactas (todas las vistas), las 12 funciones y las tecnologías (vistas Normal y Profundo) y el botón de descarga; botón también en `#descargas`. No se quitó contenido previo.
+- Catálogo realineado (999 unidades); las unidades nuevas usan las traducciones del certificado, no traducción automática.
+- API: familia `experience_certificate` en `artifacts.json`, clave `certificate` en `api/v1/i18n/`, y en `experience.json` razón social, cargo certificado, fechas, tecnologías (HTML, CSS) y objeto `certificate`.
+- `generate-expanded-locales.py` registra la familia sin regenerarla; `validate.js` espera 198 PDF y nueve familias; conteos en `CLAUDE.md`, `cv-data-api.md` y `llm.txt`.
+- `service-worker.js`: `CACHE_NAME` → `vladi-portfolio-v28-certificado-20261130` (sin cambios en manifest ni Capacitor).
+- `[BACKUP]` (solo local, `assets/backups/2026-11-30/`): copias `_v1` de los archivos modificados.
+
 ## 2026-11-18
 
 ### feat(web): sección «Hackatón» — NASA Space Apps 2026 · AstroTrack (SPHEREx) (solo web)

@@ -129,6 +129,7 @@
     "achievements": "/assets/declaracion-logros-validacion.pdf",
     "recommendation": "/assets/carta-recomendacion_sin_firma.pdf",
     "institutional": "/assets/nota-vigencia-contexto-institucional-ceis.pdf",
-    "inhabilidades": "/assets/consulta-inhabilidades.pdf"
+    "inhabilidades": "/assets/consulta-inhabilidades.pdf",
+    "certificate": "/assets/certificado-experiencia-ceis.pdf"
   }
 }

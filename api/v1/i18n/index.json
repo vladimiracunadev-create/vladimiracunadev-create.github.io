@@ -20,7 +20,8 @@
         "achievements": "/assets/declaracion-logros-validacion.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis.pdf"
       }
     },
     {
@@ -38,7 +39,8 @@
         "achievements": "/assets/declaracion-logros-validacion-english.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-english.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-english.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-english.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-english.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-english.pdf"
       }
     },
     {
@@ -56,7 +58,8 @@
         "achievements": "/assets/declaracion-logros-validacion-portuguese.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-portuguese.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-portuguese.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-portuguese.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-portuguese.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-portuguese.pdf"
       }
     },
     {
@@ -74,7 +77,8 @@
         "achievements": "/assets/declaracion-logros-validacion-italian.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-italian.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-italian.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-italian.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-italian.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-italian.pdf"
       }
     },
     {
@@ -92,7 +96,8 @@
         "achievements": "/assets/declaracion-logros-validacion-french.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-french.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-french.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-french.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-french.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-french.pdf"
       }
     },
     {
@@ -110,7 +115,8 @@
         "achievements": "/assets/declaracion-logros-validacion-chinese.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-chinese.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-chinese.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-chinese.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-chinese.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-chinese.pdf"
       }
     },
     {
@@ -128,7 +134,8 @@
         "achievements": "/assets/declaracion-logros-validacion-traditional-chinese.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-traditional-chinese.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-traditional-chinese.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-traditional-chinese.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-traditional-chinese.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-traditional-chinese.pdf"
       }
     },
     {
@@ -146,7 +153,8 @@
         "achievements": "/assets/declaracion-logros-validacion-japanese.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-japanese.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-japanese.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-japanese.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-japanese.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-japanese.pdf"
       }
     },
     {
@@ -164,7 +172,8 @@
         "achievements": "/assets/declaracion-logros-validacion-korean.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-korean.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-korean.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-korean.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-korean.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-korean.pdf"
       }
     },
     {
@@ -182,7 +191,8 @@
         "achievements": "/assets/declaracion-logros-validacion-turkish.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-turkish.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-turkish.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-turkish.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-turkish.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-turkish.pdf"
       }
     },
     {
@@ -200,7 +210,8 @@
         "achievements": "/assets/declaracion-logros-validacion-russian.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-russian.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-russian.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-russian.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-russian.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-russian.pdf"
       }
     },
     {
@@ -218,7 +229,8 @@
         "achievements": "/assets/declaracion-logros-validacion-vietnamese.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-vietnamese.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-vietnamese.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-vietnamese.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-vietnamese.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-vietnamese.pdf"
       }
     },
     {
@@ -236,7 +248,8 @@
         "achievements": "/assets/declaracion-logros-validacion-thai.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-thai.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-thai.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-thai.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-thai.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-thai.pdf"
       }
     },
     {
@@ -254,7 +267,8 @@
         "achievements": "/assets/declaracion-logros-validacion-german.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-german.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-german.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-german.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-german.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-german.pdf"
       }
     },
     {
@@ -272,7 +286,8 @@
         "achievements": "/assets/declaracion-logros-validacion-ukrainian.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-ukrainian.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-ukrainian.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-ukrainian.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-ukrainian.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-ukrainian.pdf"
       }
     },
     {
@@ -290,7 +305,8 @@
         "achievements": "/assets/declaracion-logros-validacion-polish.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-polish.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-polish.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-polish.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-polish.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-polish.pdf"
       }
     },
     {
@@ -308,7 +324,8 @@
         "achievements": "/assets/declaracion-logros-validacion-arabic.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-arabic.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-arabic.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-arabic.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-arabic.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-arabic.pdf"
       }
     },
     {
@@ -326,7 +343,8 @@
         "achievements": "/assets/declaracion-logros-validacion-persian.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-persian.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-persian.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-persian.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-persian.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-persian.pdf"
       }
     },
     {
@@ -344,7 +362,8 @@
         "achievements": "/assets/declaracion-logros-validacion-indonesian.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-indonesian.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-indonesian.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-indonesian.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-indonesian.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-indonesian.pdf"
       }
     },
     {
@@ -362,7 +381,8 @@
         "achievements": "/assets/declaracion-logros-validacion-dutch.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-dutch.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-dutch.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-dutch.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-dutch.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-dutch.pdf"
       }
     },
     {
@@ -380,7 +400,8 @@
         "achievements": "/assets/declaracion-logros-validacion-hindi.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-hindi.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-hindi.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-hindi.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-hindi.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-hindi.pdf"
       }
     },
     {
@@ -398,7 +419,8 @@
         "achievements": "/assets/declaracion-logros-validacion-greek.pdf",
         "recommendation": "/assets/carta-recomendacion_sin_firma-greek.pdf",
         "institutional": "/assets/nota-vigencia-contexto-institucional-ceis-greek.pdf",
-        "inhabilidades": "/assets/consulta-inhabilidades-greek.pdf"
+        "inhabilidades": "/assets/consulta-inhabilidades-greek.pdf",
+        "certificate": "/assets/certificado-experiencia-ceis-greek.pdf"
       }
     }
   ]

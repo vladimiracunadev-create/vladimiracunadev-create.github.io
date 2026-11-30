@@ -1,7 +1,7 @@
 {
     "meta": {
         "version": "v1",
-        "generated_at": "2026-11-09",
+        "generated_at": "2026-11-30",
         "source_pdf": "assets/cv-ats.pdf"
     },
     "experience": [
@@ -82,11 +82,37 @@
                 "PhpSpreadsheet",
                 "Constant Contact",
                 "OWASP ZAP",
-                "Análisis de logs (Apache/PHP)"
+                "Análisis de logs (Apache/PHP)",
+                "HTML",
+                "CSS"
             ],
             "provenance": {
                 "source_pdf": "assets/cv-ats.pdf",
                 "excerpt": "Fundación CEIS Maristas — Arquitecto de Software y Desarrollador FullStack (2011–2025)"
+            },
+            "legal_name": "Fundación CEIS Orientación",
+            "certified_position": "Analista y Desarrollador de Programación",
+            "certified_start_date": "2011-05-01",
+            "certified_end_date": "2025-10-30",
+            "certificate": {
+                "issued": "2026-11-30",
+                "issuer": "Fundación CEIS Orientación",
+                "public_form": "Transcripción: sin firma, timbre, datos del firmante ni números de identificación. El original firmado está disponible a solicitud.",
+                "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf",
+                "duties": [
+                    "Levantamiento de requerimientos, análisis, diseño, programación, pruebas, implementación, documentación y mantenimiento de aplicaciones web y sistemas institucionales.",
+                    "Desarrollo, actualización y soporte de las plataformas PCA (evaluaciones de aprendizaje) y Baterías Psicoeducativas (Batería Online).",
+                    "Diseño y gestión de bases de datos relacionales, procedimientos almacenados, consultas, integridad de datos y optimización del rendimiento.",
+                    "Importación, migración, depuración y validación de datos; automatización de procesos de captura, procesamiento y consolidación de información.",
+                    "Desarrollo de informes y reportes PDF y Excel con indicadores, percentiles y resultados por curso, nivel y establecimiento.",
+                    "Modernización de sistemas existentes, actualización de PHP, bibliotecas y componentes web; optimización del código y de los tiempos de respuesta.",
+                    "Implementación de aplicaciones web progresivas (PWA), almacenamiento local y mecanismos de operación sin conexión y sincronización.",
+                    "Administración técnica de servicios web, análisis de registros de Apache y PHP, diagnóstico de incidencias y continuidad operativa.",
+                    "Validación de entradas, controles de seguridad, análisis de incidentes y pruebas de vulnerabilidades y rendimiento con OWASP ZAP y Apache JMeter.",
+                    "Mantenimiento del sitio web institucional y soporte de comunicaciones masivas por correo electrónico, incluyendo automatización de envíos.",
+                    "Soporte técnico y funcional a equipos de la Fundación y usuarios de establecimientos educacionales; coordinación de requerimientos y resolución de problemas.",
+                    "Adaptación y digitalización de servicios educativos durante la pandemia, contribuyendo a su transición desde la modalidad presencial a la modalidad en línea."
+                ]
             }
         }
     ],

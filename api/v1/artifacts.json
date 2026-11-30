@@ -1,7 +1,7 @@
 {
     "meta": {
         "version": "v1",
-        "generated_at": "2026-11-09"
+        "generated_at": "2026-11-30"
     },
     "base_url": "https://vladimiracunadev-create.github.io",
     "artifact_languages": [
@@ -1022,6 +1022,128 @@
                     "label": "Έλεγχος κωλυμάτων εργασίας με ανηλίκους",
                     "file": "assets/consulta-inhabilidades-greek.pdf",
                     "url": "https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades-greek.pdf"
+                }
+            }
+        },
+        {
+            "id": "experience_certificate",
+            "title": "Certificado de Experiencia Profesional CEIS",
+            "description": "Public transcription of the professional experience certificate issued by Fundación CEIS Orientación on 2026-11-30 (May 2011 to October 2025). Signature, stamp, signatory details and identification numbers are omitted; the signed original is available on request.",
+            "type": "pdf",
+            "category": "validation",
+            "default_language": "es",
+            "updated_at": "2026-11-30",
+            "rationale": "Third-party confirmation of the CEIS role, period, duties and technologies.",
+            "variants": {
+                "es": {
+                    "label": "Certificado de Experiencia CEIS",
+                    "file": "assets/certificado-experiencia-ceis.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf"
+                },
+                "en": {
+                    "label": "CEIS Experience Certificate",
+                    "file": "assets/certificado-experiencia-ceis-english.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-english.pdf"
+                },
+                "pt": {
+                    "label": "Certificado de Experiência CEIS",
+                    "file": "assets/certificado-experiencia-ceis-portuguese.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-portuguese.pdf"
+                },
+                "it": {
+                    "label": "Certificato di Esperienza CEIS",
+                    "file": "assets/certificado-experiencia-ceis-italian.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-italian.pdf"
+                },
+                "fr": {
+                    "label": "Certificat d'Expérience CEIS",
+                    "file": "assets/certificado-experiencia-ceis-french.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-french.pdf"
+                },
+                "zh": {
+                    "label": "CEIS 工作经历证明",
+                    "file": "assets/certificado-experiencia-ceis-chinese.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-chinese.pdf"
+                },
+                "zh-TW": {
+                    "label": "CEIS 工作經歷證明",
+                    "file": "assets/certificado-experiencia-ceis-traditional-chinese.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-traditional-chinese.pdf"
+                },
+                "ja": {
+                    "label": "CEIS 職務経歴証明書",
+                    "file": "assets/certificado-experiencia-ceis-japanese.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-japanese.pdf"
+                },
+                "ko": {
+                    "label": "CEIS 경력 증명서",
+                    "file": "assets/certificado-experiencia-ceis-korean.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-korean.pdf"
+                },
+                "tr": {
+                    "label": "CEIS Deneyim Belgesi",
+                    "file": "assets/certificado-experiencia-ceis-turkish.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-turkish.pdf"
+                },
+                "ru": {
+                    "label": "Справка об опыте CEIS",
+                    "file": "assets/certificado-experiencia-ceis-russian.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-russian.pdf"
+                },
+                "vi": {
+                    "label": "Giấy xác nhận kinh nghiệm CEIS",
+                    "file": "assets/certificado-experiencia-ceis-vietnamese.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-vietnamese.pdf"
+                },
+                "th": {
+                    "label": "หนังสือรับรองประสบการณ์ CEIS",
+                    "file": "assets/certificado-experiencia-ceis-thai.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-thai.pdf"
+                },
+                "de": {
+                    "label": "CEIS-Arbeitszeugnis",
+                    "file": "assets/certificado-experiencia-ceis-german.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-german.pdf"
+                },
+                "uk": {
+                    "label": "Довідка про досвід CEIS",
+                    "file": "assets/certificado-experiencia-ceis-ukrainian.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-ukrainian.pdf"
+                },
+                "pl": {
+                    "label": "Zaświadczenie o doświadczeniu CEIS",
+                    "file": "assets/certificado-experiencia-ceis-polish.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-polish.pdf"
+                },
+                "ar": {
+                    "label": "شهادة خبرة CEIS",
+                    "file": "assets/certificado-experiencia-ceis-arabic.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-arabic.pdf"
+                },
+                "fa": {
+                    "label": "گواهی سابقه کار CEIS",
+                    "file": "assets/certificado-experiencia-ceis-persian.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-persian.pdf"
+                },
+                "id": {
+                    "label": "Surat Keterangan Pengalaman CEIS",
+                    "file": "assets/certificado-experiencia-ceis-indonesian.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-indonesian.pdf"
+                },
+                "nl": {
+                    "label": "CEIS-ervaringsverklaring",
+                    "file": "assets/certificado-experiencia-ceis-dutch.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-dutch.pdf"
+                },
+                "hi": {
+                    "label": "CEIS अनुभव प्रमाणपत्र",
+                    "file": "assets/certificado-experiencia-ceis-hindi.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-hindi.pdf"
+                },
+                "el": {
+                    "label": "Βεβαίωση εμπειρίας CEIS",
+                    "file": "assets/certificado-experiencia-ceis-greek.pdf",
+                    "url": "https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis-greek.pdf"
                 }
             }
         }
