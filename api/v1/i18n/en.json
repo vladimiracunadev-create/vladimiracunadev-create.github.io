@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "en",
     "language_name": "English",
     "native_name": "English",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "See site",
+      "title": "Let's go live.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Standardization of environments, Docker / AWS laboratories, automation, observability and prototypes with local IA.",
+      "title": "Experience",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(since 2023)",
+      "title": "Development flow assisted by IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Software Architect",
+      "title": "Real professional scope",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Functional verification",
+      "title": "Services",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Legacy",
+      "title": "Freelance · Modalities of collaboration",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Detecting equipment...",
+      "title": "Discharge Centre",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "estimated improvement in critical processes and reporting.",
+      "title": "Labour references",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Download Front",
+      "title": "Presentation card",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Install App",
+      "title": "Contact Now",
       "min_level": 0,
       "freelance_hidden": false
     }

@@ -14,7 +14,7 @@
 
 رابط آماده برای زبان های متعدد , دیدگاه View دانلود فیلم Getlute / Normal / Deep / فریلنسر , موضوع موضوع نور / تاریکی و استقرار وب، PWA و APK .
 
-اطلاعات در مورد نمونه کارها به روز شده تا 2026-11-09, 15:38 (آمریکا / سانتیاگو
+اطلاعات در مورد نمونه کارها به روز شده تا 2026-12-04, 11:49 (آمریکا / سانتیاگو
 
 ### چه کسی حرفه ای است
 
@@ -342,6 +342,10 @@ Wind Dangle · آکادمی تعاملی Cueca از 10 ساله · 24 کلاس،
 
 قطب نمای فدرال که 30 تور واقعی را در 6 زمینه با نقشه های بصری و یک پورتال آفلاین قابل دسترس متصل می کند، به عنوان یک برنامه اضافی شمارش نمی شود.
 
+### پروژه Universal Api Orchestrator
+
+Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+
 ### آزمایشگاه های مهندسی
 
 ### آزمایشگاه های Docker
@@ -401,6 +405,10 @@ Qemu-kvm-labs · 12 آزمایشگاه مجازی سازی واقعی · QEMU، 
 ### آزمایشگاه های Ecosystems
 
 Laboratorio de clases comparadas: el mismo contrato ejecutable, sin adaptadores, contra Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte y más. 149 clases en 12 partes (70 construidas, 397 casos verificados en CI) · 210 fuentes con ISBN/DOI · seguridad, datos, interfaz
+
+### تجزیه و تحلیل داده های کاربردی و آزمایشگاه ارزیابی
+
+Aplicado de análisis: 14 Proadernos y 20 به عنوان DTPM با پاندا، Polars، R، SQL Y Excel؛ gráperos نام انگلیسی: Consuzada yímites
 
 ### IA
 
@@ -494,11 +502,19 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 480 کلاس، 40 بخش و 8 مرحله · پایه محصول، معماری، امنیت، DevOps، SRE، SPEC، IA و سیستم های چندعاملی، که توسط مخزن اعلام شده است.
 
-### دیگران را ببینید
+### برنامه آموزش مهندسی فضا-علوم نجوم
 
-علم و آموزش
+برنامه یکپارچه enespañol · 2.077 کلیاز طرح ریزی شده · 12 áreas · · نفخques · 24 rutas profes @ به عنوانtronomía، Astrofíica، ciencias pacial e درgenieríria apacoraldoredictcoze
 
-### Repo (GitHub)
+### یادگیری Datasets Path
+
+Datasets Multiconocimiento در JSONL con procedencia، licencia y evaluación + پایه محلی (NumPy Qdrant) بسته اول: 1 درجه Básico chileno، 16.386 registros · پایتون 3.11+
+
+### علم و آموزش
+
+### آزمایشگاه های ژنوم انسانی
+
+تکامل و بازتولید پلت فرم علمی برای ژنتیک مولکولی و ژنومیک (v1.0.0): هسته ی TypeScript قابل راستی آزمایی (sequences، ترجمه، ORF، انواع، G-qudruplex)، قراردادهای علمی، FASTA / GF3 / خوانندگان، علمی، PWA Web و بازی آموزشی.
 
 ### دانلود بازی های Twilight Adventure
 
@@ -506,15 +522,13 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 ⚡ چندین پروژه از این نمونه کارها با جریان کمک IA (کد کلود · ChatGPT Plus · ضد جاذبه) همراه با اعتبار فنی و جهت معماری توسعه یافته است.
 
+### بررسی های اخیر (car)
+
+این از API های عمومی GitHub و GitLab (که توسط به روز رسانی سفارش داده می شود) بارگذاری می شود.
+
+### فعالیت های اخیر (خود)
+
 ⬆ تعهدات · hs / MRs · انتشار - GitHub و GitLab در زمان واقعی.
-
-### بیایید زندگی کنیم.
-
-لینک های عمومی برای دیدن استقرار واقعی (در صورت لزوم)
-
-### وب سایت نمونه کارها · GitHub Pages
-
-نمونه کارها وب در 22 زبان مستقر در صفحات GitHub از طریق اقدامات GitHub. PWA می تواند نصب شود، Lightthouse 100، 154 PDF تولید شده توسط خط لوله و JSON i18n API.
 
 [مرجع](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [نسخه v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -647,6 +663,8 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[آزمایشگاه های ژنوم انسانی](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[بررسی های اخیر (car)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## سایت See site
+## بیایید زندگی کنیم.
 
 <!-- portfolio-section:demos -->
 
-GitHub
+لینک های عمومی برای دیدن استقرار واقعی (در صورت لزوم)
+
+### وب سایت نمونه کارها · GitHub Pages
+
+نمونه کارها وب در 22 زبان مستقر در صفحات GitHub از طریق اقدامات GitHub. PWA می تواند نصب شود، Lightthouse 100، 154 PDF تولید شده توسط خط لوله و JSON i18n API.
 
 ### AWS S3 + GitHub Actions
 
@@ -734,113 +758,143 @@ Glassmorphism PWA از GitLab از طریق OIDC و OAC (مورد L - FinOps) م
 
 یک “hub” محلی برای کشف آزمایشگاه ها با پشته ایده آل برای مصاحبه های فنی.
 
-### 2025-Current
+[سایت See site](https://vladimiracunadev-create.github.io/)
 
-انتقال (کارگردان + نمونه کارها)
-
-[مشاهده نسخه آزمایشی](https://vladimiracunadev-create.github.io/)
-
-[GitHub Repo](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [مشاهده نسخه آزمایشی](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[تقاضای اصلی](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[مشاهده نسخه آزمایشی](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Demo dev](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab Repo](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[تجربه](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[تقاضای اصلی](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[خلاصه (استفاده از دیدگاه “Deep” برای جزئیات).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Demo dev](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## استاندارد محیط ها، آزمایشگاه های Docker / AWS، اتوماسیون، قابلیت نظارت و نمونه های اولیه با IA محلی.
+## تجربه
 
 <!-- portfolio-section:experiencia -->
 
-اسناد قابل بازیابی توسط پروفایل (recruiter، توسعه دهنده و موارد عملی)
+خلاصه (استفاده از دیدگاه “Deep” برای جزئیات).
 
-### 14 سال
+### انتقال (کارگردان + نمونه کارها)
 
-بنیاد CEIS Maristas
+استاندارد محیط ها، آزمایشگاه های Docker / AWS، اتوماسیون، قابلیت نظارت و نمونه های اولیه با IA محلی.
 
-- معماری، توسعه و عملکرد سیستم عامل های وب آموزشی / روان سنجی. بهینه سازی SQL / عملکرد عملیاتی: تجزیه و تحلیل قانونی از حملات، مدیریت لاگین و تست با OWASP ZAP و JMeter.
+- اسناد قابل بازیابی توسط پروفایل (recruiter، توسعه دهنده و موارد عملی)
 
-- امنیت:
+- تمرکز بر تمرین: شاخه ها، PR ها، CI / CD، صفحات و آزادها.
 
-### مدیریت و تجزیه و تحلیل ورود سرور و PHP محیط زیست: تمیز کردن کد و تشخیص فعالیت های غیر طبیعی از IP ناشناخته.
+### بنیاد CEIS Maristas
 
-سیستم در سراسر
+معماری، توسعه و عملکرد سیستم عامل های وب آموزشی / روان سنجی. بهینه سازی SQL / عملکرد عملیاتی: تجزیه و تحلیل قانونی از حملات، مدیریت لاگین و تست با OWASP ZAP و JMeter.
 
-- OWASP ZAP (شبیه سازی حملات) و تست های بار با
+- امنیت: تجزیه و تحلیل قانونی حملات سرور به بیش از یک بار، تعیین منشاء، بردار ورودی و دسترسی.
 
-- Apache JMeter
+- مدیریت و تجزیه و تحلیل ورود سرور و PHP محیط زیست: تمیز کردن کد و تشخیص فعالیت های غیر طبیعی از IP ناشناخته.
 
-- آموزش در امنیت سایبری در طول سخنرانی همه گیر و پس از آن نهادی در امنیت سایبری. مشخصات هیبرید کسب و کار + IT آموزش فنی در مدیریت کسب و کار: فرآیندها، کارایی، بازاریابی و اندازه گیری. .
+- سیستم در سراسر OWASP ZAP (شبیه سازی حملات) و تست های بار با Apache JMeter .
 
-- جریان توسعه کمک شده توسط IA
+- آموزش در امنیت سایبری در طول سخنرانی همه گیر و پس از آن نهادی در امنیت سایبری.
 
-### ابزار در استفاده فعال
+گواهی سابقه کار (۳۰ نوامبر ۲۰۲۶) · Fundación CEIS Orientación
 
-ChatGPT Plus
+سمت گواهی‌شده: تحلیل‌گر و توسعه‌دهنده برنامه‌نویسی، از ۱ مه ۲۰۱۱ تا ۳۰ اکتبر ۲۰۲۵.
 
-## (از سال 2023 تا کنون
+- گردآوری نیازمندی‌ها، تحلیل، طراحی، برنامه‌نویسی، آزمون، استقرار، مستندسازی و نگهداری برنامه‌های وب و سامانه‌های سازمانی.
+
+- توسعه، به‌روزرسانی و پشتیبانی سکوهای PCA (ارزیابی یادگیری) و مجموعه آزمون‌های روانی‌تربیتی (Batería Online).
+
+- طراحی و مدیریت پایگاه‌های داده رابطه‌ای، رویه‌های ذخیره‌شده، پرس‌وجوها، یکپارچگی داده و بهینه‌سازی کارایی.
+
+- ورود، انتقال، پاک‌سازی و اعتبارسنجی داده‌ها؛ خودکارسازی فرایندهای گردآوری، پردازش و تجمیع اطلاعات.
+
+- توسعه گزارش‌های PDF و Excel با شاخص‌ها، صدک‌ها و نتایج به تفکیک کلاس، پایه و مدرسه.
+
+- نوسازی سامانه‌های موجود، ارتقای PHP، کتابخانه‌ها و اجزای وب؛ بهینه‌سازی کد و زمان پاسخ.
+
+- پیاده‌سازی برنامه‌های وب پیش‌رونده (PWA)، ذخیره‌سازی محلی و سازوکارهای کار برون‌خط و همگام‌سازی.
+
+- مدیریت فنی خدمات وب، تحلیل گزارش‌های Apache و PHP، عیب‌یابی رخدادها و تداوم عملیات.
+
+- اعتبارسنجی ورودی‌ها، کنترل‌های امنیتی، تحلیل رخدادها و آزمون آسیب‌پذیری و کارایی با OWASP ZAP و Apache JMeter.
+
+- نگهداری وب‌سایت سازمان و پشتیبانی از ارسال انبوه رایانامه، از جمله خودکارسازی ارسال.
+
+- پشتیبانی فنی و کاربردی از گروه‌های بنیاد و کاربران مدارس؛ هماهنگی نیازمندی‌ها و حل مشکلات.
+
+- انطباق و دیجیتالی‌سازی خدمات آموزشی در دوران همه‌گیری و کمک به گذار از شیوه حضوری به برخط.
+
+### کسب و کار + IT
+
+آموزش فنی در مدیریت کسب و کار: فرآیندها، کارایی، بازاریابی و اندازه گیری.
+
+[گواهی سابقه کار CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## جریان توسعه کمک شده توسط IA
 
 <!-- portfolio-section:flujo-ia -->
 
-تجزیه و تحلیل، معماری، آن و مستندات
+من از ابزارهای IA به عنوان شتاب دهنده های فنی واقعی در پروژه ها استفاده می کنم، نه به عنوان جایگزین برای معیار خود.
 
-### Codex
+### ابزار در استفاده فعال
 
-- تولید کد و بازسازی کد کلود · بررسی معماری، پیاده سازی و مستندات فنی
+- ChatGPT Plus (از سال 2023 تا کنون · تجزیه و تحلیل، معماری، آن و مستندات
+
+- Codex · تولید کد و بازسازی
+
+- کد کلود · بررسی معماری، پیاده سازی و مستندات فنی
 
 - ضد جاذبه · شتاب توسعه و جریان اتوماسیون
 
 - VS Code / OpenCode · محیط های توسعه با کمک یکپارچه IA
 
-- جایی که IA را در جریان قرار می دهم · تشخیص فنی و تجزیه و تحلیل معماری
+### جایی که IA را در جریان قرار می دهم
 
-- طراحی راه حل و اعتبار تصمیم · پیاده سازی، بازسازی و تست
+- تشخیص فنی و تجزیه و تحلیل معماری
 
-### مستندات فنی و پروفایل
+- طراحی راه حل و اعتبار تصمیم
+
+- پیاده سازی، بازسازی و تست
+
+- مستندات فنی و پروفایل
 
 - شتاب پروژه و ارتقاء آن
 
-- "من معیارهای فنی خود، اعتبار انسانی و جهت معماری را ترکیب می کنم.IA ظرفیت، سرعت و دسترسی فنی را تقویت می کند - آن را جایگزین تجربه نیست.
+"من معیارهای فنی خود، اعتبار انسانی و جهت معماری را ترکیب می کنم.IA ظرفیت، سرعت و دسترسی فنی را تقویت می کند - آن را جایگزین تجربه نیست.
 
-- محدوده حرفه ای واقعی
-
-- وضوح Hierarchy: اولین هویت اصلی، سپس گسترش طبیعی، دسترسی مکمل در پایان.
-
-- 🎯 هویت اصلی
-
-معماری راه حل ها
-
-## سازنده : Software Architect
+## محدوده حرفه ای واقعی
 
 <!-- portfolio-section:roles -->
 
-معماری مدرن سازی
+وضوح Hierarchy: اولین هویت اصلی، سپس گسترش طبیعی، دسترسی مکمل در پایان.
 
-### توسعه دهنده Full-Stack
+### 🎯 هویت اصلی
+
+16 + سال های معماری، توسعه و بهره برداری از سیستم عامل های واقعی. مدرن سازی پیشرفته بدون برش عملیات، ادغام سیستم ها، اتوماسیون فرآیند و IA - با معیار فنی و اعتبار انسانی اعمال می شود.
+
+### ↗ گسترش طبیعی - اتهاماتی که می توانم با قدرت فرض کنم
+
+پشتیبانی شده توسط تجربه مستقیم، پروژه های قابل اثبات و جریان کمک به کمک IA.
+
+### رهبری تکنولوژی / Tech Lead
 
 جهت پروژه فنی، تعریف معماری، بررسی تصمیمات انتقادی، هماهنگی تجهیزات، مدرن سازی سیستم های موجود و ارتباط بین اهداف تجاری و راه حل های تکنولوژیکی پایدار.
 
-### مدیریت فنی
+### مهندسی ارکستر AI
 
-استانداردهای فنی
+طراحی سیستم های ژنتیکی با LangGraph، FastAPI و MCP Agents با حالت، مسیر های مشروط و انعطاف پذیری.
 
-### استمرار عملیاتی
+### مهندسی اتوماسیون AI
 
-مهندسی ارکستر AI
+اتوماسیون جریان با n8n، پایتون و ارکسترهای انعطاف پذیر. Circuit Breaker، Idempotence و observability.
 
-### MCP
+### راه حل های مهندسی
 
-مهندسی اتوماسیون AI
-
-### دانلود موسیقی متن فیلم Grafana
-
-راه حل های مهندسی
+ما ارتباطات واقعی، فنی - کسب و کار، الزامات و معماری مشتری محور را ارائه می دهیم.
 
 ### سازنده محصول فنی
 
@@ -858,29 +912,29 @@ ChatGPT Plus
 
 445 + ساعت های داده شده به عنوان گزارشگر فنی (2003-2004، 2011): برنامه نویسی وب، HTML / CSS، Office و سخت افزار. درجه دانشگاه در محیط آموزشی وب برای کودکان مبتلا به سندرم داون (یادداشت 6.7).در محاسبات و انفورماتیک (UTA) + 16 سال کار سیستم عامل ارزیابی واقعی.
 
-### سیستم عامل های آموزشی
+### 🧭 چه نوع رهبری تکنولوژیکی را پیشنهاد می کنم
 
-🧭 چه نوع رهبری تکنولوژیکی را پیشنهاد می کنم
+- رهبری فنی عملی، نه فقط اداری.
 
-### مستندات شفاف برای تیم ها، استخدام کنندگان و تداوم
+- تصمیمات بر اساس تجربه واقعی تولید
+
+- مدرن سازی بدون وقفه در عملیات
+
+- مستندات شفاف برای تیم ها، استخدام کنندگان و تداوم
 
 - IA به عنوان یک تقویت کننده فنی، نه به عنوان جایگزینی برای معیار حرفه ای.
 
 - نزدیک به ثبات، پایداری، امنیت و کاهش بدهی فنی.
 
-- ⚙️ محدوده مکمل
+### ⚙️ محدوده مکمل
 
-- گسترش منطقی پروفایل من در این نقش ها زمانی که زمینه یا پروژه به آن نیاز دارد، نه به عنوان یک هویت اصلی.
+گسترش منطقی پروفایل من در این نقش ها زمانی که زمینه یا پروژه به آن نیاز دارد، نه به عنوان یک هویت اصلی.
 
-- مهندسی پلتفرم
+### ✅ چرا می توانم این محدوده را تحمل کنم
 
-- DevOps / Cic-CD Engineer
+- رهبری تکنولوژی — راهنمای فنی برای تجهیزات، تعریف استانداردها، بررسی ریسک و پیگیری در تصمیمات بحرانی.
 
-### مهندسی Cloud / AWS
-
-گزارشگر فنی
-
-### — طراحی و تکامل سیستم ها از ریشه تا تولید
+- طراحی راه حل ها — طراحی و تکامل سیستم ها از ریشه تا تولید
 
 - قانون مدرن سازی — 16 سال با سیستم های ارثی بدون برش عملیات
 
@@ -896,188 +950,188 @@ ChatGPT Plus
 
 - همکاری و مستندات — DC ها توسط پروفایل، RECRUITER.md، شواهد قابل اثبات در مخازن.
 
-- 🔗 نقش های مرتبط با متن با نوع پروژه، شرکت یا نیاز خاص قابل شارژ است.
+### 🔗 نقش های مرتبط با متن
 
-- سازنده AI Agent مهندسی سریع
+با نوع پروژه، شرکت یا نیاز خاص قابل شارژ است.
 
-### سازنده محصول GenAI
-
-مدیر اتوماسیون / پذیرش AI
-
-## تایید عملی
+## خدمات
 
 <!-- portfolio-section:servicios -->
 
-حسابرسی فنی
+مداخلات در مراحل با معماری واقعی، مدرن سازی و تکامل فنی پایدار هماهنگ شده است.
 
-### تمیز کردن و بهبودی
+### بررسی کد تولید شده توسط IA
 
-مدیریت IA
+تأیید عملکردی، حسابرسی فنی، ترخیص و کاهش بدهی فنی و مدیریت IA برای تیم هایی که قبلا با دستیارها و عوامل توسعه یافته اند.
 
-### CI / CD
+### مدرن سازی سیستم های میراث
 
-QA
+Refactor، PHP / توقف مهاجرت میراث، CI / CD، تست خودکار و استقرار امن بدون برش عملیات.
 
-### انعطاف پذیری
+### پردازش و گردش خودکار سازی گردش کار
 
-ادغام کاربردی IA
+طراحی و پیاده سازی جریان های خودکار با n8n، پایتون و ارکسترهای انعطاف پذیر. Circuit Breaker، Idempotency و observability شامل.
 
-### اولا
+### ادغام کاربردی IA
 
-FastAPI
+ادغام عوامل، LLM ها و IA به کمک جریان در محصولات و فرآیندهای واقعی. LangGraph، MCP، Olama و FastAPI.
 
-### ODIC
+### معماری Cloud Architecture، CI / CD و Observability
 
-دانلود بازی Lucas
+AWS (ECS / EKS، Lucas / SAM، DynamoDB، Cognito، EventBridge / SQS / SNS، CloudWatch / X-Ray، S3 / CloudFront)، Terraform، OIDC، FinOps، GitHub / GitLab CI و پروپاگان / Grafana.
 
-### برنده های سریع
+### تشخیص فنی و برنامه تکامل
 
-فریلنسرها · تغییرات همکاری
+ارزیابی جامع: ریسک ها، بدهی های فنی، عملکرد، هزینه ها و نقشه راه اولویت با برد های سریع می تواند انجام شود.
 
-[Refactor](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[خدمات کامل را ببینید](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## میراث میراث
+## فریلنسرها · تغییرات همکاری
 
 <!-- portfolio-section:modalidades -->
 
-ادغام
+من در فرمت های انعطاف پذیر با توجه به مشکل، انتقادی بودن، دامنه و سطح مشارکت مورد نیاز کار می کنم.
 
-### اتوماسیون
+### پروژه قطع شد
 
-پشتیبانی تخصصی / کیسه ساعت
+برای مدرن سازی به موقع، ادغام، اتوماسیون خاص، بهبود انتقادی یا تحویل بتن.
 
-### حمایت ارشد
+### پشتیبانی تخصصی / کیسه ساعت
 
-کمک ماهانه
+برای تیم هایی که نیاز به سرعت بخشیدن به تصمیمات فنی، باز کردن معماری، اعتبار پیاده سازی یا حل تنگناها دارند.
 
-### قابلیت پذیری
+### کمک ماهانه
 
-تشخیص + نقشه جاده
+برای تکامل پایدار، حمایت ارشد، راه حل فنی، تداوم عملیاتی و بهبود تدریجی.
 
-### برنده های سریع
+### تشخیص + نقشه جاده
 
-همکاری فنی-تجاری
+برای سفارش زمینه، شناسایی ریسک ها، اولویت بندی تصمیمات و تعریف یک استراتژی پیاده سازی واقعی.
 
-### سهامداران
+### همکاری فنی-تجاری
 
-مدرن سازی، نجات و اعمال IA
+برای حمایت از مکالمات با مشتریان یا ذینفعان، الزامات را برای راه حل های پایدار ترجمه کنید و با پیشداده یا تعریف فنی همراه شوید.
 
-### IA
+### مدرن سازی، نجات و اعمال IA
 
-چگونه من تعدیل مناسب را تعریف می کنم
+پشتیبانی زمانی که سیستم های شکننده، عملیات زنده، اتوماسیون در انتظار، تصمیم های معماری، ابر / Cic@- CD، observability یا اتخاذ عملی IA وجود دارد.
 
-### سطح انتظار رهبری
+### چگونه من تعدیل مناسب را تعریف می کنم
 
-بیایید درباره دامنه صحبت کنیم.
+در عمل، کشف جداگانه، معماری، اجرای، تست، مستندات، هماهنگی و حمایت بعدی اگر سفارش چندین لایه را ترکیب کند، من آن را در مراحل یا ظرفیت ماهانه برای جلوگیری از انتظارات پراکنده سفارش می دهم.
 
-### مرکز تخلیه
+### هیچ نرخ ثابت منتشر نشده
 
-دسترسی به نسخه های بومی و اسناد حرفه ای عمومی
+من نرخ های ثابت را منتشر نمی کنم، زیرا هر مداخله با توجه به پیچیدگی، خطر، فوریت و سطح مشارکت تغییر می کند، من ترجیح می دهم ابتدا هدف و دامنه را برای پیشنهاد تعدیل مناسب بررسی کنم.
 
-حالت هوشمند
+¿پروژه، پشتیبانی متخصص یا همکاری به موقع؟ ما بحث در مورد زمینه و بررسی بهترین فرمت کار.
 
-[توصیه شده](https://vladimiracunadev-create.github.io/#contacto)
+[بیایید درباره دامنه صحبت کنیم.](https://vladimiracunadev-create.github.io/#contacto)
 
-## تجهیزات شناسایی ...
+## مرکز تخلیه
 
 <!-- portfolio-section:descargas -->
 
-انتخاب دستی
+دسترسی به نسخه های بومی و اسناد حرفه ای عمومی
 
-### Android (PAR)
+### توصیه شده
 
-نصب PWA
+تجهیزات شناسایی ...
 
-### لوازم عمومی
+### نسخه های دیگر
 
-صفحه زندگی
+از این لینک ها استفاده کنید اگر تشخیص خودکار با دستگاه شما مطابقت نداشته باشد.
 
-### CV ATS
+### اسناد PDF
 
-فایل های فنی
+انتخاب کننده زبان هر دانلود را به PDF معادل در زبان فعال تغییر می دهد.
 
-ربات ها
+یادداشت معتبر یک سند پشتیبانی است که توسط حرفه ای صادر شده است، نه توسط Fundación CEIS Marista، این یک تغییر متن از اقتدار در سال 2026 است و باید همراه با نامه توصیه تاریخی بررسی شود.
 
-نقشه سایت.xml
+بیانیه موفقیت به طور جداگانه صادر می شود تا نتایج قابل مشاهده را خلاصه کرده و اعتبار خارجی را بدون جایگزینی CV یا نمونه کارها تسهیل کند.
 
-llm.txt
+صفحه زندگی سند عمومی است: یک فرمت کلاسیک و کامل، بدون اینکه به یک شارژ خاص هدایت شود، هر فرآیند انتخاب را انجام می دهد، حتی اگر پست دارای نام غیر معمول باشد.
 
-### فایل های کشف شده در ریشه سایت (SEO + IA)
+### فایل های فنی
 
-Hasta
+فایل های کشف شده در ریشه سایت (SEO + IA)
 
-[اسناد PDF](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (PAR)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[نامه توصیه](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[نمونه کارها](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[CEIS Watch Note](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[صفحه زندگی](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[اعلامیه موفقیت ها](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[CV Reclutor](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[انتخاب کننده زبان هر دانلود را به PDF معادل در زبان فعال تغییر می دهد.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[یادداشت معتبر یک سند پشتیبانی است که توسط حرفه ای صادر شده است، نه توسط Fundación CEIS Marista، این یک تغییر متن از اقتدار در سال 2026 است و باید همراه با نامه توصیه تاریخی بررسی شود.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[نامه توصیه](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[بیانیه موفقیت به طور جداگانه صادر می شود تا نتایج قابل مشاهده را خلاصه کرده و اعتبار خارجی را بدون جایگزینی CV یا نمونه کارها تسهیل کند.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[CEIS Watch Note](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[صفحه زندگی سند عمومی است: یک فرمت کلاسیک و کامل، بدون اینکه به یک شارژ خاص هدایت شود، هر فرآیند انتخاب را انجام می دهد، حتی اگر پست دارای نام غیر معمول باشد.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[گواهی سابقه کار CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[مرجع های کارگری](https://vladimiracunadev-create.github.io/robots.txt)
+[استعلام ممنوعیت‌ها](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[برای پروژه های نهادی، اعتبار از طریق مرجع انجام می شود.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[اعلامیه موفقیت ها](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[موفقیت ها و اعتبار](https://vladimiracunadev-create.github.io/llm.txt)
+[ربات ها](https://vladimiracunadev-create.github.io/robots.txt)
 
-## بهبود تخمین زده شده در فرایندهای بحرانی و گزارش.
+[نقشه سایت.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## مرجع های کارگری
 
 <!-- portfolio-section:referencias -->
 
-کاهش نزدیک به
+برای پروژه های نهادی، اعتبار از طریق مرجع انجام می شود.
 
-### در اصطکاک عملیاتی و پشتیبانی از باتری آنلاین
+### موفقیت ها و اعتبار
 
-- بهینه سازی Approximate Optimization 80% در پایگاه داده و اجزای کد
+- Hasta 80% بهبود تخمین زده شده در فرایندهای بحرانی و گزارش.
 
-- همزمان تا 90% 5 جبهه
+- کاهش نزدیک به 90% در اصطکاک عملیاتی و پشتیبانی از باتری آنلاین
 
-- در دوره های خاصی کار کنید. 45% این ارقام در یک بیانیه رسمی که توسط حرفه ای صادر شده است، با مرجع خارجی برای اعتباربخشی به زمینه کار و دامنه کلی ارائه می شود.
+- بهینه سازی Approximate Optimization 45% در پایگاه داده و اجزای کد
 
-- مشاهده بیانیه ژان کلود Dupry آخرین رئیس مستقیم
+- همزمان تا 5 جبهه در دوره های خاصی کار کنید.
 
-سلول های سلولی
+این ارقام در یک بیانیه رسمی که توسط حرفه ای صادر شده است، با مرجع خارجی برای اعتباربخشی به زمینه کار و دامنه کلی ارائه می شود.
 
-### کارت ارائه · ذخیره اطلاعات حرفه ای من و یا به اشتراک گذاری این نمونه کارها با استفاده از کد QR. معکوس خلاصه مناطق خدمات من: برنامه های وب، معماری ابر، داده ها، API ها، IA، اتوماسیون و امنیت سایبری.
+### ژان کلود Dupry · آخرین رئیس مستقیم
 
-Front · تماس و کد QR : +56 9 9415 6984
+سلول های سلولی : +56 9 9415 6984
 
-معکوس کردن راه حل های تکنولوژیکی و خدمات
+می توانم خلاصه کتبی و مثال های تاثیر گذار را اگر شما به آن نیاز دارید ارسال کنم.
 
-[می توانم خلاصه کتبی و مثال های تاثیر گذار را اگر شما به آن نیاز دارید ارسال کنم.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[مشاهده بیانیه](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## دانلود بازی Front
+## کارت ارائه
 
 <!-- portfolio-section:tarjeta -->
 
-دانلود بازی Reverse
+ذخیره اطلاعات حرفه ای من و یا به اشتراک گذاری این نمونه کارها با استفاده از کد QR. معکوس خلاصه مناطق خدمات من: برنامه های وب، معماری ابر، داده ها، API ها، IA، اتوماسیون و امنیت سایبری.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[Email](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[دانلود بازی Front](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev @ Gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[دانلود بازی Reverse](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## نصب App
+## تماس
 
 <!-- portfolio-section:contacto -->
 
-ایمیل کپی رایت
+¿مدرن سازی، اتوماسیون، معماری یا ادغام IA کاربردی برای من بنویسید.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+در دسترس است به سرعت ادغام خود را به تیم های فنی و جوامع از طریق کانال های مشترک مانند Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev @ Gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[ساخته شده با HTML + CSS + JS](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[ممیزی کد هوش مصنوعی](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

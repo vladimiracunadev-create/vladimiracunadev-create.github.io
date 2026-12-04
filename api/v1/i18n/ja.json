@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "ja",
     "language_name": "Japanese",
     "native_name": "日本語",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "サイトを参照",
+      "title": "ライブデモ",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "環境の標準化、Docker/AWS ラボ、自動化、可観測性、ローカル AI によるプロトタイピング。",
+      "title": "経験",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(2023 年以降)",
+      "title": "AI 支援開発フロー",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "ソフトウェアアーキテクト",
+      "title": "実際の専門的範囲",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "機能検証",
+      "title": "サービス",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "レガシー",
+      "title": "フリーランス · コラボレーションの様式",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "検出装置...",
+      "title": "ダウンロード センター",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "重要なプロセスとレポートの生成における改善の推定値。",
+      "title": "ジョブリファレンス",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "ダウンロードフロント",
+      "title": "名刺",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "アプリをインストールする",
+      "title": "お問い合わせ",
       "min_level": 0,
       "freelance_hidden": false
     }

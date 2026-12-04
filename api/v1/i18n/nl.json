@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "nl",
     "language_name": "Dutch",
     "native_name": "Nederlands",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Zie site",
+      "title": "Laten we live gaan.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Standaardisatie van omgevingen, Docker / AWS laboratoria, automatisering, opmerkzaamheid en prototypes met lokale IA.",
+      "title": "Ervaring",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(sinds 2023)",
+      "title": "Ontwikkelingsstroom ondersteund door IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Software-architect",
+      "title": "De werkelijke beroepsomschrijving",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Functionele verificatie",
+      "title": "Diensten",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Legacy",
+      "title": "Freelance · Modaliteiten van samenwerking",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Detecteren van apparatuur...",
+      "title": "Kwijtingscentrum",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "de geraamde verbetering van kritieke processen en rapportage.",
+      "title": "Referentiewerkgelegenheid",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Downloaden voorkant",
+      "title": "Presentatiekaart",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "App installeren",
+      "title": "Contact",
       "min_level": 0,
       "freelance_hidden": false
     }

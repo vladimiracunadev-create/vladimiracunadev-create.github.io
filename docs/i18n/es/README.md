@@ -14,7 +14,7 @@ Flujo de desarrollo asistido por IA — ChatGPT Plus · Claude Code · Antigravi
 
 Interfaz preparada para múltiples idiomas , vistas Reclutador / Normal / Profundo / Freelance , tema claro / oscuro y despliegue web, PWA y APK .
 
-Información del portafolio actualizada hasta el 2026-11-09, 15:38 (America/Santiago).
+Información del portafolio actualizada hasta el 2026-12-04, 11:49 (America/Santiago).
 
 ### Quién soy profesionalmente
 
@@ -342,6 +342,10 @@ Un video, una lista o un CANAL COMPLETO de YouTube → texto con marcas de tiemp
 
 Brújula federada que conecta 30 recorridos reales en 6 áreas con mapas visuales y un portal offline accesible; no se cuenta como un programa adicional.
 
+### Universal Api Orchestrator · Proyecto
+
+Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+
 ### Laboratorios de ingeniería
 
 ### Docker Labs · Infra Hub
@@ -401,6 +405,10 @@ Programa abierto de ingeniería de bases de datos · 74 clases en 15 partes · 2
 ### Framework Ecosystems Labs · Proyecto
 
 Laboratorio de clases comparadas: el mismo contrato ejecutable, sin adaptadores, contra Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte y más. 149 clases en 12 partes (70 construidas, 397 casos verificados en CI) · 210 fuentes con ISBN/DOI · seguridad, datos, interfaz
+
+### Applied Data Analysis And Assessment Lab · Proyecto
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### IA aplicada
 
@@ -498,6 +506,10 @@ psychometrics-and-assessment-program · 5 instrumentos · 344 ítems · 81 escal
 
 Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas
 
+### Learning Path Datasets · Proyecto
+
+Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+
+
 ### Ciencia y educación
 
 ### Human Genome Labs
@@ -594,6 +606,8 @@ Se carga desde las APIs públicas de GitHub y GitLab (ordenada por actualizació
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Release v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -649,6 +663,8 @@ Se carga desde las APIs públicas de GitHub y GitLab (ordenada por actualizació
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -709,6 +725,8 @@ Se carga desde las APIs públicas de GitHub y GitLab (ordenada por actualizació
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
@@ -782,9 +800,39 @@ Arquitectura, desarrollo y operación de plataformas web educativas/psicométric
 
 - Formación en ciberseguridad durante la pandemia y posterior charla institucional de ciberseguridad.
 
+Certificado de experiencia (30 de noviembre de 2026) · Fundación CEIS Orientación
+
+Cargo certificado: Analista y Desarrollador de Programación, del 1 de mayo de 2011 al 30 de octubre de 2025.
+
+- Levantamiento de requerimientos, análisis, diseño, programación, pruebas, implementación, documentación y mantenimiento de aplicaciones web y sistemas institucionales.
+
+- Desarrollo, actualización y soporte de las plataformas PCA (evaluaciones de aprendizaje) y Baterías Psicoeducativas (Batería Online).
+
+- Diseño y gestión de bases de datos relacionales, procedimientos almacenados, consultas, integridad de datos y optimización del rendimiento.
+
+- Importación, migración, depuración y validación de datos; automatización de procesos de captura, procesamiento y consolidación de información.
+
+- Desarrollo de informes y reportes PDF y Excel con indicadores, percentiles y resultados por curso, nivel y establecimiento.
+
+- Modernización de sistemas existentes, actualización de PHP, bibliotecas y componentes web; optimización del código y de los tiempos de respuesta.
+
+- Implementación de aplicaciones web progresivas (PWA), almacenamiento local y mecanismos de operación sin conexión y sincronización.
+
+- Administración técnica de servicios web, análisis de registros de Apache y PHP, diagnóstico de incidencias y continuidad operativa.
+
+- Validación de entradas, controles de seguridad, análisis de incidentes y pruebas de vulnerabilidades y rendimiento con OWASP ZAP y Apache JMeter.
+
+- Mantenimiento del sitio web institucional y soporte de comunicaciones masivas por correo electrónico, incluyendo automatización de envíos.
+
+- Soporte técnico y funcional a equipos de la Fundación y usuarios de establecimientos educacionales; coordinación de requerimientos y resolución de problemas.
+
+- Adaptación y digitalización de servicios educativos durante la pandemia, contribuyendo a su transición desde la modalidad presencial a la modalidad en línea.
+
 ### Negocio + TI
 
 Formación técnica en administración de empresas: procesos, eficiencia, marketing y medición.
+
+[Certificado de Experiencia CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
 ## Flujo de desarrollo asistido por IA
 
@@ -1021,6 +1069,10 @@ Archivos de descubrimiento en la raíz del sitio (SEO + IA).
 [Carta de Recomendación](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
 [Nota de Vigencia CEIS](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+
+[Certificado de Experiencia CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+[Consulta de Inhabilidades](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
 [Declaración de Logros](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 

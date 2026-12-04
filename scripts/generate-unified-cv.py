@@ -125,15 +125,15 @@ def recruiter_styles():
             textColor=MUTED, spaceAfter=1,
         ),
         body=ParagraphStyle(
-            "RBody", fontName="Helvetica", fontSize=8, leading=10.5,
+            "RBody", fontName="Helvetica", fontSize=8, leading=9.95,
             textColor=DARK, spaceAfter=1,
         ),
         bullet=ParagraphStyle(
-            "RBullet", fontName="Helvetica", fontSize=8, leading=10.5,
+            "RBullet", fontName="Helvetica", fontSize=8, leading=9.8,
             textColor=DARK, spaceAfter=0.5, leftIndent=10, bulletIndent=0,
         ),
         project=ParagraphStyle(
-            "RProject", fontName="Helvetica", fontSize=7.1, leading=8.35,
+            "RProject", fontName="Helvetica", fontSize=6.9, leading=7.85,
             textColor=DARK, spaceAfter=0.25, leftIndent=10, bulletIndent=0,
         ),
         tech=ParagraphStyle(

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "it",
     "language_name": "Italian",
     "native_name": "Italiano",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Vedi sito",
+      "title": "Andiamo a vivere.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Standardizzazione di ambienti, laboratori Docker / AWS, automazione, osservabilità e prototipi con IA locale.",
+      "title": "Esperienza",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(dal 2023)",
+      "title": "Flusso di sviluppo assistito da IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Architetto software",
+      "title": "Campo di applicazione professionale",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Verifica funzionale",
+      "title": "Servizi",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Eredità",
+      "title": "Freelance · Modalities of collaborazione",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Rilevamento di attrezzature...",
+      "title": "Centro di scarico",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "miglioramento stimato nei processi critici e reportistica.",
+      "title": "Riferimenti del lavoro",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Scarica Front",
+      "title": "Scheda di presentazione",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Installazione dell'app",
+      "title": "Contatto ora",
       "min_level": 0,
       "freelance_hidden": false
     }

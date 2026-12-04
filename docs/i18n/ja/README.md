@@ -14,7 +14,7 @@ AI 支援開発フロー — ChatGPT Plus · Claude Code · Antigravity — 独�
 
 インターフェースが準備されました 複数の言語 、ビュー リクルーター / ノーマル / ディープ / フリーランス 、 テーマ 明るい/暗い と展開 ウェブ、PWA、APK .
 
-ポートフォリオ情報が更新されました 2026-11-09, 15:38 (アメリカ/サンティアゴ)。
+ポートフォリオ情報が更新されました 2026-12-04, 11:49 (アメリカ/サンティアゴ)。
 
 ### 職業上の私とは
 
@@ -342,6 +342,10 @@ YouTube ビデオ、リスト、またはチャンネル全体 → タイムス�
 
 6 つのエリアにある 30 の実際のルートをビジュアル マップとアクセス可能なオフライン ポータルで接続する統合コンパス。追加プログラムとしてカウントされません。
 
+### ユニバーサル・アピ・オーケストラ・プロジェクト
+
+ゲートウェイautoalojado en FastAPIパラコンクタールコルレオ, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 Operaciones, OAuth cifrado, webhooks soados y escrituras con aprobación eidempotencia: コンサルティング nunca autoriza enviar
+
 ### 工学研究所
 
 ### Docker Labs · インフラハブ
@@ -401,6 +405,10 @@ qemu-kvm-labs · 12 の実際の仮想化ラボ · QEMU、KVM、libvirt、cloud-
 ### フレームワーク エコシステム ラボ · プロジェクト
 
 クラス ラボの比較: Express、FastAPI、Spring Boot、ASP.NET、Django、Rails、Laravel、React、Vue、Svelte などに対して、アダプターなしで同じ実行可能コントラクトを比較しました。 12 部に分かれた 149 のクラス (70 が構築され、CI で検証された 397 のケース) · ISBN/DOI を備えた 210 のソース · セキュリティ、データ、インターフェイス
+
+### 応用データ分析と評価ラボ・プロジェクト
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 issuesas DTPM con パンダ, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### 応用 AI
 
@@ -494,11 +502,19 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 480 クラス、40 パート、8 ステージ · 基礎 → 製品、アーキテクチャ、セキュリティ、DevOps、SRE、SPEC、AI およびマルチエージェント システム · リポジトリによって宣言された編集ステータス。
 
-### 他を見る
+### 宇宙科学宇宙科学航空宇宙工学学習プログラム・プロジェクト
 
-科学と教育
+プログラマインテグラタルエンエスパーニョル・2.077節のplanificadas · 12 áreas · 133 bloques · 24 ルタ プロフェソナレ ・ アストロンモイア, アストロフィリカ, シエンシアespacialese e ingeniería aeroesparative·estándar pedagógico, trazabilidadyaccesibilidadiad · licciasciencias di sifenischeeria dia
 
-### リポジトリ (GitHub)
+### 学習パスデータセット・プロジェクト
+
+データセット マルチコニエンティオ en JSONL con procedencia, licencia y evaluación +ベース ベクターシャルローカル(NumPy・Qdrant)·プライマーパック:1° básicochileno, 16.386 レジスト・Python 3.11+
+
+### 科学と教育
+
+### ヒトゲノム研究所
+
+分子遺伝学およびゲノミクスのための進化的で再現可能な科学プラットフォーム (v1.0.0): 検証可能な TypeScript コア (配列、翻訳、ORF、バリアント、G-quadruplexes)、ScientificResult コントラクト、FASTA/GFF3/VCF リーダー、Scientific CLI、PWA Web ラボおよび教育用ゲーム。臨床診断を行うものではありません。
 
 ### ヴァイオリンアドベンチャー・プロジェクト
 
@@ -506,15 +522,13 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 ⚡ このポートフォリオのいくつかのプロジェクトは、AI 支援フロー (Claude Code、ChatGPT Plus、Antigravity) と独自の技術検証およびアーキテクチャの方向性を組み合わせて開発されました。
 
+### 最近のリポジトリ (自動)
+
+パブリック GitHub および GitLab API からロードされます (更新順に並べ替えられています)。星★とフォーク⑂を示します。
+
+### 最近のアクティビティ (自動)
+
 ⬆ コミット · 🔀 PR / MR · 🚀 リリース — GitHub および GitLab をリアルタイムで実行します。
-
-### ライブデモ
-
-実際の展開を確認す​​るためのパブリック リンク (該当する場合)。
-
-### Web ポートフォリオ · GitHub ページ
-
-GitHub Actions を介して GitHub Pages にデプロイされた 22 言語の Web ポートフォリオ。インストール可能な PWA、Lighthouse 100、パイプラインおよび JSON i18n API によって生成された 154 PDF。
 
 [参照を参照](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ GitHub Actions を介して GitHub Pages にデプロイされた 22 言語の W
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[レポ(GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [リリース v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -646,7 +662,9 @@ GitHub Actions を介して GitHub Pages にデプロイされた 22 言語の W
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
-[リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+[レポ(GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ GitHub Actions を介して GitHub Pages にデプロイされた 22 言語の W
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[ヒトゲノム研究所](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[レポ(GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub) の](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[最近のリポジトリ (自動)](https://github.com/vladimiracunadev-create/violin-adventure)
+[リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## サイトを参照
+## ライブデモ
 
 <!-- portfolio-section:demos -->
 
-GitHub
+実際の展開を確認す​​るためのパブリック リンク (該当する場合)。
+
+### Web ポートフォリオ · GitHub ページ
+
+GitHub Actions を介して GitHub Pages にデプロイされた 22 言語の Web ポートフォリオ。インストール可能な PWA、Lighthouse 100、パイプラインおよび JSON i18n API によって生成された 154 PDF。
 
 ### AWS S3 + GitHub アクション
 
@@ -734,113 +758,143 @@ Glassmorphism PWA は、GitLab から OIDC および OAC 経由でデプロイ�
 
 スタックごとにラボを探索するためのローカル「ハブ」。技術面接に最適です。
 
-### 2025 年 – 現在
+[サイトを参照](https://vladimiracunadev-create.github.io/)
 
-移行 (研究室 + ポートフォリオ)
-
-[デモを見る](https://vladimiracunadev-create.github.io/)
-
-[GitHub リポジトリ](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [デモを見る](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab リポジトリ](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub リポジトリ](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[デモメイン](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[デモを見る](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[デモ開発者](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab リポジトリ](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[経験](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[デモメイン](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[マイルストーンごとの概要 (詳細については「詳細」ビューを使用してください)。](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[デモ開発者](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## 環境の標準化、Docker/AWS ラボ、自動化、可観測性、ローカル AI によるプロトタイピング。
+## 経験
 
 <!-- portfolio-section:experiencia -->
 
-プロファイルごとに再現可能なドキュメント (採用担当者、開発者、ケーススタディ)。
+マイルストーンごとの概要 (詳細については「詳細」ビューを使用してください)。
 
-### 14年
+### 移行 (研究室 + ポートフォリオ)
 
-CEIS マリスト財団
+環境の標準化、Docker/AWS ラボ、自動化、可観測性、ローカル AI によるプロトタイピング。
 
-- 教育/心理測定 Web プラットフォームのアーキテクチャ、開発、運用。 SQL/パフォーマンスの最適化。運用セキュリティ: 攻撃のフォレンジック分析、ログ管理、OWASP ZAP と JMeter によるテスト。
+- プロファイルごとに再現可能なドキュメント (採用担当者、開発者、ケーススタディ)。
 
-- セキュリティ:
+- ブランチ、PR、CI/CD、ページ、リリースなどの実践に焦点を当てます。
 
-### サーバーと PHP 環境のログの管理と分析: コードのデバッグと未知の IP からの異常なアクティビティの検出。
+### CEIS マリスト財団
 
-システムの強化
+教育/心理測定 Web プラットフォームのアーキテクチャ、開発、運用。 SQL/パフォーマンスの最適化。運用セキュリティ: 攻撃のフォレンジック分析、ログ管理、OWASP ZAP と JMeter によるテスト。
 
-- オワスプ ザップ (攻撃シミュレーション) と負荷テスト
+- セキュリティ: 複数回にわたるサーバーへの攻撃のフォレンジック分析を行い、発信元、侵入ベクトル、範囲を特定します。
 
-- Apache JMeter
+- サーバーと PHP 環境のログの管理と分析: コードのデバッグと未知の IP からの異常なアクティビティの検出。
 
-- パンデミック中のサイバーセキュリティ研修とその後の組織的なサイバーセキュリティに関する講演。 ハイブリッドプロファイル ビジネス + IT 経営管理における技術トレーニング: プロセス、効率、マーケティング、測定。 .
+- システムの強化 オワスプ ザップ (攻撃シミュレーション) と負荷テスト Apache JMeter .
 
-- AI 支援開発フロー
+- パンデミック中のサイバーセキュリティ研修とその後の組織的なサイバーセキュリティに関する講演。
 
-### アクティブに使用されているツール
+職務経歴証明書（2026年11月30日） · Fundación CEIS Orientación
 
-ChatGPT プラス
+証明された職位：プログラミング分析・開発担当者（2011年5月1日～2025年10月30日）。
 
-## (2023 年以降)
+- Web アプリケーションおよび組織内システムの要件収集、分析、設計、プログラミング、テスト、導入、文書化、保守。
+
+- PCA プラットフォーム（学習評価）と心理教育検査バッテリー（Batería Online）の開発、更新、サポート。
+
+- リレーショナルデータベース、ストアドプロシージャ、クエリ、データ整合性の設計・管理と性能の最適化。
+
+- データのインポート、移行、クレンジング、検証。情報の取り込み・処理・集約プロセスの自動化。
+
+- 指標、パーセンタイル、学級・学年・学校別の結果を含む PDF および Excel 帳票の開発。
+
+- 既存システムの近代化、PHP・ライブラリ・Web コンポーネントの更新。コードと応答時間の最適化。
+
+- プログレッシブ Web アプリ（PWA）、ローカルストレージ、オフライン動作と同期の仕組みの実装。
+
+- Web サービスの技術管理、Apache と PHP のログ解析、障害の診断と業務継続。
+
+- 入力検証、セキュリティ対策、インシデント分析、OWASP ZAP と Apache JMeter による脆弱性・性能テスト。
+
+- 組織の Web サイトの保守と、送信の自動化を含む一斉メール配信の支援。
+
+- 財団のチームおよび学校の利用者への技術・機能面のサポート。要件の調整と問題解決。
+
+- パンデミック期間中の教育サービスの適応とデジタル化により、対面からオンラインへの移行に貢献。
+
+### ビジネス + IT
+
+経営管理における技術トレーニング: プロセス、効率、マーケティング、測定。
+
+[CEIS 職務経歴証明書](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## AI 支援開発フロー
 
 <!-- portfolio-section:flujo-ia -->
 
-分析、アーキテクチャ、反復、およびドキュメント
+私は AI ツールを自分自身の判断の代替としてではなく、プロジェクトの実際の技術アクセラレータとして使用しています。
 
-### コーデックス
+### アクティブに使用されているツール
 
-- コードの生成とリファクタリング クロード・コード · アーキテクチャのレビュー、実装、および技術文書
+- ChatGPT プラス (2023 年以降) · 分析、アーキテクチャ、反復、およびドキュメント
+
+- コーデックス · コードの生成とリファクタリング
+
+- クロード・コード · アーキテクチャのレビュー、実装、および技術文書
 
 - 反重力 · 開発と自動化フローの加速
 
 - VS Code / OpenCode · 統合された AI サポートを備えた開発環境
 
-- AI をフロー内のどこに適用するか · 技術診断とアーキテクチャ分析
+### AI をフロー内のどこに適用するか
 
-- ソリューションの設計と意思決定の検証 · 実装、リファクタリング、テスト
+- 技術診断とアーキテクチャ分析
 
-### 技術文書とプロファイル別
+- ソリューションの設計と意思決定の検証
+
+- 実装、リファクタリング、テスト
+
+- 技術文書とプロファイル別
 
 - プロジェクトの加速とリポジトリでのイテレーション
 
-- 「私は自分自身の技術的判断、人間による検証、アーキテクチャの方向性を組み合わせています。AI は技術的な能力、スピード、範囲を拡大します。経験に代わるものではありません。」
+「私は自分自身の技術的判断、人間による検証、アーキテクチャの方向性を組み合わせています。AI は技術的な能力、スピード、範囲を拡大します。経験に代わるものではありません。」
 
-- 実際の専門的範囲
-
-- 明確な階層: 最初にコアアイデンティティ、次に自然な拡張、最後に補完的な範囲。
-
-- 🎯 主要なアイデンティティ
-
-ソリューションアーキテクト
-
-## ソフトウェアアーキテクト
+## 実際の専門的範囲
 
 <!-- portfolio-section:roles -->
 
-レガシー近代化アーキテクト
+明確な階層: 最初にコアアイデンティティ、次に自然な拡張、最後に補完的な範囲。
 
-### シニア フルスタック開発者
+### 🎯 主要なアイデンティティ
+
+16 年以上にわたる実際のプラットフォームのアーキテクチャ、開発、運用。独自の技術基準と人間による検証を使用して、運用、システム統合、プロセス自動化、応用 AI を削減することなく、進歩的な最新化を実現します。
+
+### ↗ 自然な拡大 — 力を持って引き受けることができるポジション
+
+直接的な経験、検証可能なプロジェクト、AI 支援のフローに裏付けられています。
+
+### 技術リーダー / 技術リーダー
 
 技術プロジェクト管理、アーキテクチャ定義、重要な意思決定のレビュー、チームサポート、既存システムの最新化、ビジネス目標と保守可能な技術ソリューション間の接続。
 
-### 技術管理
+### AI オーケストレーション エンジニア
 
-技術基準
+LangGraph、FastAPI、MCP を使用したエージェント システムの設計。ステートフル エージェント、条件付きルート、復元力。
 
-### 運用の継続性
+### AI オートメーション エンジニア
 
-AI オーケストレーション エンジニア
+n8n、Python、回復力のあるオーケストレーターによるフローの自動化。サーキット ブレーカー、べき等性、可観測性。
 
-### MCP
+### ソリューション エンジニア
 
-AI オートメーション エンジニア
-
-### グラファナ
-
-ソリューション エンジニア
+実際のデモと PoC、技術とビジネスのコミュニケーション、要件、顧客指向のアーキテクチャ。
 
 ### テクニカルプロダクトビルダー
 
@@ -858,29 +912,29 @@ AI オートメーション エンジニア
 
 技術報告者として 445 時間以上教えられました (2003 ～ 2004 年、2011 年): Web プログラミング、HTML/CSS、Office、ハードウェア。ダウン症の子供のためのウェブ教育環境における大学の学位 (注 6.7)。コンピュータおよび情報学エンジニア (UTA) + 実際の教育評価プラットフォームを 16 年間運営。
 
-### 教育プラットフォーム
+### 🧭 私はどのような種類の技術的リーダーシップを提供しますか
 
-🧭 私はどのような種類の技術的リーダーシップを提供しますか
+- 管理だけでなく、実践的な技術的リーダーシップ。
 
-### チーム、採用担当者、継続性のための明確な文書。
+- 実際の制作経験に基づいた決定。
+
+- 運用を中断することなく段階的に近代化を進めます。
+
+- チーム、採用担当者、継続性のための明確な文書。
 
 - AI は専門的な判断の代替としてではなく、技術的な増幅器としてのものです。
 
 - 安定性、保守性、セキュリティ、技術的負債の削減に重点を置きます。
 
-- ⚙️ 補足範囲
+### ⚙️ 補足範囲
 
-- プロファイルの論理拡張子。私は、私の主要なアイデンティティとしてではなく、状況やプロジェクトが必要とするときにこれらの役割を引き受けます。
+プロファイルの論理拡張子。私は、私の主要なアイデンティティとしてではなく、状況やプロジェクトが必要とするときにこれらの役割を引き受けます。
 
-- プラットフォーム エンジニア
+### ✅ なぜこの範囲を想定できるのか
 
-- DevOps / CI-CD エンジニア
+- 技術的リーダーシップ — 機器、標準の定義、リスクのレビュー、および重要な決定におけるサポートに関する技術ガイド。
 
-### クラウド / AWS エンジニア
-
-技術報告者
-
-### — ルートから運用までのシステムの設計と進化。
+- ソリューション アーキテクチャ — ルートから運用までのシステムの設計と進化。
 
 - レガシーの最新化 — 16 年以上、運用を中断することなくレガシー システムを使用しています。
 
@@ -896,188 +950,188 @@ AI オートメーション エンジニア
 
 - コラボレーションと文書化 — プロファイルごとのドキュメント、RECRUITER.md、リポジトリ内の検証可能な証拠。
 
-- 🔗 コンテキストに応じた関連する役割 プロジェクトの種類、企業、または特定のニーズに応じて対応可能です。
+### 🔗 コンテキストに応じた関連する役割
 
-- AI エージェント開発者 プロンプトエンジニア
+プロジェクトの種類、企業、または特定のニーズに応じて対応可能です。
 
-### GenAI 製品ビルダー
-
-オートメーション / AI 導入責任者
-
-## 機能検証
+## サービス
 
 <!-- portfolio-section:servicios -->
 
-技術監査
+実際のアーキテクチャ、近代化、持続可能な技術進化に合わせた段階的な介入。
 
-### クリーニングと回復
+### AI 生成コード監査
 
-AI ガバナンス
+すでにアシスタントやエージェントを使用して開発しているチーム向けの機能検証、技術監査、技術的負債のクリーンアップと削減、AI ガバナンス。
 
-### CI/CD
+### レガシー システムの最新化
 
-QA
+プログレッシブ リファクタリング、PHP/スタックのレガシー移行、CI/CD、自動テスト、および運用を中断することなく安全なデプロイメント。
 
-### 回復力
+### プロセスとワークフローの自動化
 
-応用 AI 統合
+n8n、Python、復元力のあるオーケストレーターを使用した自動フローの設計と実装。サーキット ブレーカー、べき等性、可観測性が含まれます。
 
-### オラマ
+### 応用 AI 統合
 
-FastAPI
+エージェント、LLM、AI 支援フローを実際の製品やプロセスに組み込む。 LangGraph、MCP、Ollama、および FastAPI。
 
-### OIDC
+### クラウド アーキテクチャ、CI/CD、可観測性
 
-ラムダ/SAM
+AWS (ECS/EKS、Lambda/SAM、DynamoDB、Cognito、EventBridge/SQS/SNS、CloudWatch/X-Ray、S3/CloudFront)、Terraform、OIDC、FinOps、GitHub/GitLab CI、および Prometheus/Grafana。
 
-### 早い勝利
+### 技術的診断と進化計画
 
-フリーランス · コラボレーションの様式
+総合的な評価: リスク、技術的負債、パフォーマンス、コスト、すぐに実行可能な優先順位の高いロードマップ。
 
-[リファクタリング](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[サービス全体を見る](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## レガシー
+## フリーランス · コラボレーションの様式
 
 <!-- portfolio-section:modalidades -->
 
-統合
+私は、問題、重要度、必要な関与の範囲およびレベルに応じて、柔軟な形式で作業します。
 
-### 自動化
+### 限定企画
 
-時間単位 / 専門家によるサポート
+特定の最新化、統合、特定の自動化、重要な改善、または特定の成果物。
 
-### シニアサポート
+### 時間単位 / 専門家によるサポート
 
-月々サポート
+技術的な意思決定を加速し、アーキテクチャを解放し、実装を検証し、ボトルネックを解決する必要があるチーム向け。
 
-### 可観測性
+### 月々サポート
 
-診断 + ロードマップ
+持続的な進化、上級サポート、技術ロードマップ、運用の継続性、および漸進的な改善のために。
 
-### 早い勝利
+### 診断 + ロードマップ
 
-技術と商業のコラボレーション
+コンテキストを整理し、リスクを特定し、意思決定に優先順位を付け、現実的な実装戦略を定義します。
 
-### ステークホルダー
+### 技術と商業のコラボレーション
 
-近代化、救助、応用 AI
+クライアントや関係者との会話をサポートするには、要件を実行可能なソリューションに変換し、プリセールスまたは技術的な定義を添付します。
 
-### 応用 AI
+### 近代化、救助、応用 AI
 
-適切なモダリティを定義するにはどうすればよいですか
+脆弱なシステム、ライブ運用、保留中の自動化、アーキテクチャの決定、クラウド/CI-CD、可観測性、または実用的な AI 導入がある場合のサポート。
 
-### 期待されるリーダーシップレベル
+### 適切なモダリティを定義するにはどうすればよいですか
 
-スコープについて話しましょう
+実際には、発見、アーキテクチャ、実行、テスト、文書化、調整、およびその後のサポートを分離しています。注文が複数の層に分かれている場合は、期待が拡散することを避けるために、フェーズごと、または月ごとの生産量ごとに注文します。
 
-### ダウンロード センター
+### 公開された固定金利はありません
 
-ネイティブ バージョンと公開されている専門文書にアクセスします。
+各介入は複雑さ、リスク、緊急性、関与のレベルに応じて変化するため、固定料金は公表しません。まずは目的と範囲を確認して、適切な方法を提案したいと思います。
 
-スマートモード
+プロジェクト、専門家のサポート、または特定のコラボレーション?状況について話し合い、最適な作業形式を検討してみましょう。
 
-[推奨](https://vladimiracunadev-create.github.io/#contacto)
+[スコープについて話しましょう](https://vladimiracunadev-create.github.io/#contacto)
 
-## 検出装置...
+## ダウンロード センター
 
 <!-- portfolio-section:descargas -->
 
-手動選択
+ネイティブ バージョンと公開されている専門文書にアクセスします。
 
-### アンドロイド (APK)
+### 推奨
 
-PWA をインストールする
+検出装置...
 
-### 公開アーティファクト
+### 他のバージョン
 
-履歴書
+自動検出がお使いのデバイスと一致しない場合は、これらのリンクを使用してください。
 
-### CV ATS
+### PDF ドキュメント
 
-技術ファイル
+言語セレクターは、各ダウンロードをアクティブな言語の同等の PDF に変更します。
 
-robots.txt
+有効性通知書は、CEIS マリスト財団ではなく、専門家によって発行されたサポート文書です。 2026 年の権限変更を文脈的に説明しており、歴史的な勧告書と併せて検討する必要があります。
 
-サイトマップ.xml
+成果報告書は、観察可能な結果を​​要約し、履歴書やポートフォリオを置き換えることなく外部検証を容易にするために、個別に公開されます。
 
-llm.txt
+履歴書は一般的な文書です。古典的で完全な形式であり、特定の役職に指示されることはありません。これは、ポジションに珍しい名前が付いている場合でも、あらゆる選考プロセスに役立ちます。
 
-### サイトルート内の検出ファイル (SEO + AI)。
+### 技術ファイル
 
-Hasta
+サイトルート内の検出ファイル (SEO + AI)。
 
-[PDF ドキュメント](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[アンドロイド (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[推薦状](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[ポートフォリオ](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[CEIS 有効性に関する注記](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[履歴書](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[業績報告書](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[履歴書採用担当者](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[言語セレクターは、各ダウンロードをアクティブな言語の同等の PDF に変更します。](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[有効性通知書は、CEIS マリスト財団ではなく、専門家によって発行されたサポート文書です。 2026 年の権限変更を文脈的に説明しており、歴史的な勧告書と併せて検討する必要があります。](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[推薦状](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[成果報告書は、観察可能な結果を​​要約し、履歴書やポートフォリオを置き換えることなく外部検証を容易にするために、個別に公開されます。](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[CEIS 有効性に関する注記](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[履歴書は一般的な文書です。古典的で完全な形式であり、特定の役職に指示されることはありません。これは、ポジションに珍しい名前が付いている場合でも、あらゆる選考プロセスに役立ちます。](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[CEIS 職務経歴証明書](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[ジョブリファレンス](https://vladimiracunadev-create.github.io/robots.txt)
+[就業制限の照会](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[機関プロジェクトの場合、検証は参照によって実行されます。](https://vladimiracunadev-create.github.io/sitemap.xml)
+[業績報告書](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[成果と検証の概要](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## 重要なプロセスとレポートの生成における改善の推定値。
+[サイトマップ.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## ジョブリファレンス
 
 <!-- portfolio-section:referencias -->
 
-に近い減少
+機関プロジェクトの場合、検証は参照によって実行されます。
 
-### は運用上の摩擦と Battery Online でのサポートに問題があります。
+### 成果と検証の概要
 
-- Optimización aproximada de 80% データベースコンポーネントとコード内。
+- Hasta 80% 重要なプロセスとレポートの生成における改善の推定値。
 
-- 最大で同時注目 90% 5 frentes
+- に近い減少 90% は運用上の摩擦と Battery Online でのサポートに問題があります。
 
-- 特定の期間の仕事のこと。 45% これらの数値は、業務の状況と一般的な範囲を検証するために外部参照とともに、専門家によって発行された正式な声明として提示されています。
+- Optimización aproximada de 45% データベースコンポーネントとコード内。
 
-- ステートメントを参照 ジャン・クロード・デュプリ 最後の直属のボス
+- 最大で同時注目 5 frentes 特定の期間の仕事のこと。
 
-携帯電話
+これらの数値は、業務の状況と一般的な範囲を検証するために外部参照とともに、専門家によって発行された正式な声明として提示されています。
 
-### 名刺 · 私の職業上の詳細を保存するか、QR コードを使用してこのポートフォリオを共有してください。裏面には、Web アプリケーション、クラウド アーキテクチャ、データ、API、AI、自動化、サイバーセキュリティなど、私のサービス分野をまとめています。
+### ジャン・クロード・デュプリ · 最後の直属のボス
 
-正面・連絡先とQRコード : +56 9 9415 6984
+携帯電話 : +56 9 9415 6984
 
-Reverso · 技術ソリューションとサービス
+必要であれば、書面による概要と影響例をお送りします。
 
-[必要であれば、書面による概要と影響例をお送りします。](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[ステートメントを参照](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## ダウンロードフロント
+## 名刺
 
 <!-- portfolio-section:tarjeta -->
 
-逆ダウンロード
+私の職業上の詳細を保存するか、QR コードを使用してこのポートフォリオを共有してください。裏面には、Web アプリケーション、クラウド アーキテクチャ、データ、API、AI、自動化、サイバーセキュリティなど、私のサービス分野をまとめています。
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[メール](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[ダウンロードフロント](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev@gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[逆ダウンロード](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## アプリをインストールする
+## お問い合わせ
 
 <!-- portfolio-section:contacto -->
 
-メールをコピー
+AI の最新化、自動化、アーキテクチャ、または統合を適用しますか?私に書いてください。
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Slack などの共同チャネルを通じてチームや技術コミュニティに迅速に統合できます。
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[HTML + CSS + JS で作成されています。](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[AI コード監査](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

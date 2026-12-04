@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "vi",
     "language_name": "Vietnamese",
     "native_name": "Tiếng Việt",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Xem trang web",
+      "title": "Bản demo trực tiếp",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Tiêu chuẩn hóa môi trường, phòng thí nghiệm Docker/AWS, tự động hóa, khả năng quan sát và tạo mẫu bằng AI cục bộ.",
+      "title": "Kinh nghiệm",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(kể từ năm 2023)",
+      "title": "Quy trình phát triển được hỗ trợ bởi AI",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Kiến trúc sư phần mềm",
+      "title": "Phạm vi chuyên môn thực tế",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Xác minh chức năng",
+      "title": "Dịch vụ",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Di sản",
+      "title": "Làm việc tự do · Phương thức hợp tác",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Thiết bị phát hiện...",
+      "title": "Trung tâm tải xuống",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "về mức cải thiện ước tính trong các quy trình quan trọng và tạo báo cáo.",
+      "title": "Tài liệu tham khảo công việc",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Tải xuống phía trước",
+      "title": "Danh thiếp",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Cài đặt ứng dụng",
+      "title": "Liên hệ",
       "min_level": 0,
       "freelance_hidden": false
     }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "ko",
     "language_name": "Korean",
     "native_name": "한국어",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "사이트 보기",
+      "title": "라이브 데모",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "환경 표준화, Docker/AWS 실험실, 자동화, 관찰 가능성 및 로컬 AI를 통한 프로토타입 제작.",
+      "title": "경험치",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(2023년부터)",
+      "title": "AI 지원 개발 흐름",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "소프트웨어 설계자",
+      "title": "실제 전문 범위",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "기능 검증",
+      "title": "서비스",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "레거시",
+      "title": "프리랜서 · 협업 양식",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "장비 감지 중...",
+      "title": "다운로드 센터",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "중요한 프로세스 및 보고서 생성의 개선이 예상됩니다.",
+      "title": "채용정보",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "전면 다운로드",
+      "title": "명함",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "앱 설치",
+      "title": "연락처",
       "min_level": 0,
       "freelance_hidden": false
     }

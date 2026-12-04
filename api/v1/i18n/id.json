@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "id",
     "language_name": "Indonesian",
     "native_name": "Bahasa Indonesia",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Lihat situs",
+      "title": "Mari kita pergi hidup.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Standardisasi lingkungan, laboratorium Docker / AWS, otomatisasi, pengamatan dan prototipe dengan lokal IA.",
+      "title": "Pengalaman",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(sejak 2023)",
+      "title": "Aliran pembangunan dibantu oleh IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Arsitek Perangkat Lunak",
+      "title": "Ruang lingkup profesional yang sebenarnya",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Verifikasi fungsional",
+      "title": "Layanan",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Warisan",
+      "title": "Pemulihan",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Mendeteksi peralatan...",
+      "title": "Pusat Pengosongan",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "diperkirakan peningkatan dalam proses kritis dan pelaporan.",
+      "title": "Referensi Buruh",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Unduh Depan",
+      "title": "Kartu presentasi",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Pasang App",
+      "title": "Kontak",
       "min_level": 0,
       "freelance_hidden": false
     }

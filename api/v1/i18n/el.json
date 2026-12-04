@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "el",
     "language_name": "Greek",
     "native_name": "Ελληνικά",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Δείτε το site",
+      "title": "Πάμε να ζήσουμε.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Τυποποίηση περιβαλλόντων, εργαστήρια Docker / AWS, αυτοματοποίηση, παρατηρησιμότητα και πρωτότυπα με τοπικές IA.",
+      "title": "Εμπειρία",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(από 2023)",
+      "title": "Ροή ανάπτυξης που ενισχύεται από τις IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Αρχιτέκτονας λογισμικού",
+      "title": "Πραγματικό επαγγελματικό πεδίο εφαρμογής",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Λειτουργική επαλήθευση",
+      "title": "Υπηρεσίες",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Κληρονομιά",
+      "title": "Ελεύθερη παροχή · Μορφές συνεργασίας",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Ανιχνευτής εξοπλισμού...",
+      "title": "Κέντρο Εκφόρτισης",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "εκτιμώμενη βελτίωση των κρίσιμων διαδικασιών και υποβολή εκθέσεων.",
+      "title": "Αριθμός αναφοράς εργασίας",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Λήψη πρόσθιου",
+      "title": "Κάρτα παρουσίασης",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Εγκατάσταση εφαρμογής",
+      "title": "Επαφή",
       "min_level": 0,
       "freelance_hidden": false
     }

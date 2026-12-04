@@ -14,7 +14,7 @@ Ontwikkelingsstroom bijgestaan door IA - ChatGPT Plus · Claude Code · Antizwaa
 
 Interface voorbereid voor meerdere talen , weergave Reclute / Normal / Deep / Freelance , thema licht / donker en inzet web, PWA en APK .
 
-Informatie over de bijgewerkte portefeuille tot en met de 2026-11-09, 15:38 (Amerika/Santiago).
+Informatie over de bijgewerkte portefeuille tot en met de 2026-12-04, 11:49 (Amerika/Santiago).
 
 ### Wie ben ik professioneel?
 
@@ -342,6 +342,10 @@ Een video, lijst of een YouTube VOLLE CANAL → tekst met tijdsaanduidingen. Flu
 
 Federaal kompas dat 30 echte tours in 6 gebieden verbindt met visuele kaarten en een toegankelijk offline portaal; het wordt niet gerekend als een aanvullend programma.
 
+### Universele Api Orchestrator · Project
+
+Gateway autoalojado en FastAPI para conectar correo, mensajería y collaborción: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza encar
+
 ### Technische laboratoria
 
 ### Docker Labs · Infra Hub
@@ -401,6 +405,10 @@ Open database engineering programma · 74 klassen in 15 delen · 230 h · Van co
 ### Kader Ecosystemen Labs · Project
 
 Vergelijkend klasselaboratorium: hetzelfde uitvoerbaar contract, zonder adapters, tegen Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte en meer. 149 klassen in 12 delen (70 gebouwd, 397 gevallen geverifieerd in CI) · 210 bronnen met ISBN / DOI · security, data, interface
+
+### Toegepaste gegevensanalyse en beoordelingslab · Project
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos validación cruzada y límites explícitos
 
 ### IA toegepast
 
@@ -494,11 +502,19 @@ Psychometrie en evaluatieprogramma · 5 instrumenten · 344 items · 81 schalen 
 
 480 klassen, 40 delen en 8 fasen · foundations → product, architectuur, beveiliging, DevOps, SRE, SPEC, IA en multiagent systemen · redactionele staat verklaard door de repository.
 
-### Zie de anderen
+### Astronomie Astrofysica Ruimtewetenschappen Luchtvaarttechniek Leerprogramma · Project
 
-Wetenschap en onderwijs
+Programma integraal en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomie, astrofísica, ciencias espacials e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · Licenseias diferenciadas
 
-### Repo (GitHub)
+### Leerpad Datasets · Project
+
+Datasets multiconocimiento en JSONL con procesdencia, licencia y evaluationación + base vectorial local (NumPy · Qdrant) · primerpack: 1° básico chileno 16.386 registros · Python 3.11+
+
+### Wetenschap en onderwijs
+
+### Menselijk genoomlabs
+
+Evolutionair en reproduceerbaar wetenschappelijk platform voor moleculaire en genoomgenetische (v1.0.0): verifieerbare TypeScript kern (effecten, vertaling, ORF, varianten, G-quádruplex), Wetenschappelijke resultaten contracten, FASTA / GF3 / VCF lezers, wetenschappelijke CLI, PWA weblaboratorium en educatief spel.
 
 ### Viool avontuur · Project
 
@@ -506,15 +522,13 @@ Mijn avontuur met de Viool · Onderwijs app om viool te leren vanaf de leeftijd 
 
 ⚡ Verschillende projecten van deze portefeuille werden ontwikkeld met de stroom bijgestaan door IA (Claude Code · ChatGPT Plus · Antigravity) gecombineerd met technische validatie en architectuur richting.
 
+### Recente beoordelingen (auto)
+
+Het wordt geladen van de openbare API's van GitHub en GitLab (geordend door update). Het toont sterren en vorken.
+
+### Recente activiteit (zelf)
+
 ⬆ verplichtingen · hs / MRs · releases - GitHub en GitLab in real time.
-
-### Laten we live gaan.
-
-Openbare links om de feitelijke inzet te zien (indien van toepassing).
-
-### Portfolio Web · GitHub pagina's
-
-Webportfolio in 22 talen in GitHub Pagina's via GitHub Acties. PWA kan worden geïnstalleerd, Lightthouse 100, 154 PDF's gegenereerd door pijpleiding en JSON i18n API.
 
 [Zie referentie](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Webportfolio in 22 talen in GitHub Pagina's via GitHub Acties. PWA kan worden ge
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Loslaten v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -647,6 +663,8 @@ Webportfolio in 22 talen in GitHub Pagina's via GitHub Acties. PWA kan worden ge
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Webportfolio in 22 talen in GitHub Pagina's via GitHub Acties. PWA kan worden ge
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[Menselijk genoomlabs](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Recente beoordelingen (auto)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Zie site
+## Laten we live gaan.
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Openbare links om de feitelijke inzet te zien (indien van toepassing).
+
+### Portfolio Web · GitHub pagina's
+
+Webportfolio in 22 talen in GitHub Pagina's via GitHub Acties. PWA kan worden geïnstalleerd, Lightthouse 100, 154 PDF's gegenereerd door pijpleiding en JSON i18n API.
 
 ### AWS S3 + GitHub-acties
 
@@ -734,113 +758,143 @@ Continue implementatie met automatische bouw, SSL en geïsoleerde omgevingen (ma
 
 Een lokale "hub" om de labs te verkennen door stack. Ideaal voor technische interviews.
 
-### 2025-Current
+[Zie site](https://vladimiracunadev-create.github.io/)
 
-Overgang (laboratoria + portefeuille)
-
-[Zie demo](https://vladimiracunadev-create.github.io/)
-
-[GitHub Repo](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Zie demo](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Voornaamste vraag](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Zie demo](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Demo dev](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab Repo](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Ervaring](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Voornaamste vraag](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Samenvatting per mijlpalen (gebruik de "Deep" view voor details).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Demo dev](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Standaardisatie van omgevingen, Docker / AWS laboratoria, automatisering, opmerkzaamheid en prototypes met lokale IA.
+## Ervaring
 
 <!-- portfolio-section:experiencia -->
 
-Reproduceerbare documentatie per profiel (recruiter, ontwikkelaar en praktische gevallen).
+Samenvatting per mijlpalen (gebruik de "Deep" view voor details).
 
-### 14 jaar
+### Overgang (laboratoria + portefeuille)
 
-Stichting CEIS Maristas
+Standaardisatie van omgevingen, Docker / AWS laboratoria, automatisering, opmerkzaamheid en prototypes met lokale IA.
 
-- Architectuur, ontwikkeling en werking van educatieve / psychometrische webplatforms. Optimalisatie SQL / prestaties. Operationele beveiliging: forensische analyse van aanvallen, beheer van log en testen met OWASP ZAP en JMeter.
+- Reproduceerbare documentatie per profiel (recruiter, ontwikkelaar en praktische gevallen).
 
-- Beveiliging:
+- Focus op de praktijk: branches, PR's, CI / CD, Pagina's en releases.
 
-### Beheer en analyse van server en PHP omgeving log: code reiniging en detectie van abnormale activiteit van onbekende IP.
+### Stichting CEIS Maristas
 
-Systeembreed
+Architectuur, ontwikkeling en werking van educatieve / psychometrische webplatforms. Optimalisatie SQL / prestaties. Operationele beveiliging: forensische analyse van aanvallen, beheer van log en testen met OWASP ZAP en JMeter.
 
-- OWASP ZAP (simulatie van aanvallen) en belastingstests met
+- Beveiliging: forensische analyse van serveraanvallen bij meer dan één gelegenheid, bepalen oorsprong, invoer vector en bereik.
 
-- Apache JMeter
+- Beheer en analyse van server en PHP omgeving log: code reiniging en detectie van abnormale activiteit van onbekende IP.
 
-- Training in cybersecurity tijdens de pandemie en daaropvolgende institutionele gesprekken over cybersecurity. Hybride profiel Bedrijfsleven + IT Technische opleiding in bedrijfsmanagement: processen, efficiëntie, marketing en meting. .
+- Systeembreed OWASP ZAP (simulatie van aanvallen) en belastingstests met Apache JMeter .
 
-- Ontwikkelingsstroom ondersteund door IA
+- Training in cybersecurity tijdens de pandemie en daaropvolgende institutionele gesprekken over cybersecurity.
 
-### Gereedschappen voor actief gebruik
+Ervaringsverklaring (30 november 2026) · Fundación CEIS Orientación
 
-ChatGPT Plus
+Verklaarde functie: analist en programmaontwikkelaar, van 1 mei 2011 tot en met 30 oktober 2025.
 
-## (sinds 2023)
+- Inventarisatie van eisen, analyse, ontwerp, programmeren, testen, implementatie, documentatie en onderhoud van webapplicaties en instellingssystemen.
+
+- Ontwikkeling, actualisering en ondersteuning van de PCA-platforms (leertoetsen) en de psycho-educatieve testbatterijen (Batería Online).
+
+- Ontwerp en beheer van relationele databases, opgeslagen procedures, query's, gegevensintegriteit en prestatie-optimalisatie.
+
+- Import, migratie, opschoning en validatie van gegevens; automatisering van het verzamelen, verwerken en samenvoegen van informatie.
+
+- Ontwikkeling van PDF- en Excel-rapporten met indicatoren, percentielen en resultaten per klas, niveau en school.
+
+- Modernisering van bestaande systemen, upgrade van PHP, bibliotheken en webcomponenten; optimalisatie van code en responstijden.
+
+- Implementatie van progressive web apps (PWA), lokale opslag en mechanismen voor offline werken en synchronisatie.
+
+- Technisch beheer van webdiensten, analyse van Apache- en PHP-logboeken, incidentdiagnose en operationele continuïteit.
+
+- Invoervalidatie, beveiligingsmaatregelen, incidentanalyse en kwetsbaarheids- en prestatietests met OWASP ZAP en Apache JMeter.
+
+- Onderhoud van de website van de instelling en ondersteuning van massale e-mailcommunicatie, inclusief geautomatiseerde verzending.
+
+- Technische en functionele ondersteuning van teams van de stichting en gebruikers op scholen; afstemming van eisen en probleemoplossing.
+
+- Aanpassing en digitalisering van onderwijsdiensten tijdens de pandemie, als bijdrage aan de overgang van fysiek naar online.
+
+### Bedrijfsleven + IT
+
+Technische opleiding in bedrijfsmanagement: processen, efficiëntie, marketing en meting.
+
+[CEIS-ervaringsverklaring](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Ontwikkelingsstroom ondersteund door IA
 
 <!-- portfolio-section:flujo-ia -->
 
-analyse, architectuur, iteratie en documentatie
+Ik gebruik IA-tools als echte technische acceleratoren in projecten, niet als vervanging voor het eigen criterium.
 
-### Codex
+### Gereedschappen voor actief gebruik
 
-- codegeneratie en refactorisatie Claude Code · architectuuranalyse, uitvoering en technische documentatie
+- ChatGPT Plus (sinds 2023) · analyse, architectuur, iteratie en documentatie
+
+- Codex · codegeneratie en refactorisatie
+
+- Claude Code · architectuuranalyse, uitvoering en technische documentatie
 
 - Antizwaartekracht · versnelling van de ontwikkeling en automatiseringsstromen
 
 - VS Code / OpenCode · ontwikkelingsomgevingen met geïntegreerde IA-steun
 
-- Waar ik IA in de stroom toepas · Technische diagnose en architectuuranalyse
+### Waar ik IA in de stroom toepas
 
-- Ontwerp van oplossingen en validatie van besluiten · Implementatie, refactorisatie en testen
+- Technische diagnose en architectuuranalyse
 
-### Technische en profieldocumentatie
+- Ontwerp van oplossingen en validatie van besluiten
+
+- Implementatie, refactorisatie en testen
+
+- Technische en profieldocumentatie
 
 - Projectversnelling en iteratie van de repository
 
-- "Ik combineer technische criteria van mijn eigen, menselijke validatie en architectuur richting. De IA versterkt capaciteit, snelheid en technisch bereik - het vervangt ervaring niet."
+"Ik combineer technische criteria van mijn eigen, menselijke validatie en architectuur richting. De IA versterkt capaciteit, snelheid en technisch bereik - het vervangt ervaring niet."
 
-- De werkelijke beroepsomschrijving
-
-- Duidelijke Hierarchie: eerste hoofdidentiteit, dan natuurlijke expansie, complementaire reikwijdte aan het einde.
-
-- 🎯 Hoofdidentiteit
-
-Architect van Oplossingen
-
-## Software-architect
+## De werkelijke beroepsomschrijving
 
 <!-- portfolio-section:roles -->
 
-Legacy Modernization Architect
+Duidelijke Hierarchie: eerste hoofdidentiteit, dan natuurlijke expansie, complementaire reikwijdte aan het einde.
 
-### Senior Full-Stack Developer
+### 🎯 Hoofdidentiteit
+
+16 + jaar architectuur, ontwikkeling en exploitatie van echte platforms. Progressieve modernisering zonder snijbewerking, integratie van systemen, procesautomatisering en toegepaste IA - met technisch criterium en menselijke validatie.
+
+### ↗ Natuurlijke expansie - lasten die ik met kracht kan aannemen
+
+ondersteund door directe ervaring, controleerbare projecten en IA-gesteunde stroom.
+
+### Technologisch leider/technologisch leider
 
 Technische projectrichting, definitie van architectuur, herziening van kritische beslissingen, apparatuur begeleiding, modernisering van bestaande systemen en verbinding tussen bedrijfsdoelstellingen en duurzame technologische oplossingen.
 
-### Technisch Directoraat
+### AI Orchestra Ingenieur
 
-Technische normen
+Ontwerp van een agenic systeem met LangGraph, FastAPI en MCP. Agenten met state, voorwaardelijke routes en veerkracht.
 
-### Operationele continuïteit
+### AI-automatiseringsingenieur
 
-AI Orchestra Ingenieur
+Automatisering van stromen met n8n, Python en veerkrachtige orkestratoren. Circuit Breaker, Idempotentie en opmerkzaamheid.
 
-### MCP
+### Oplossingen ingenieur
 
-AI-automatiseringsingenieur
-
-### Grafana
-
-Oplossingen ingenieur
+Wij geven en PoCs echte, technische communicatie - zakelijke, eisen en klantgerichte architectuur.
 
 ### Technische productbouwer
 
@@ -858,29 +912,29 @@ Werking, continuïteit en evolutie van platforms met focus op wrijvingsreductie,
 
 445 + uren als technisch rapporteur (2003-2004, 2011): webprogramming, HTML / CSS, Office en hardware. Universitaire graad op web onderwijsomgeving voor kinderen met Down Syndrome (noot 6.7) Ing. in Computing and Informatics (UTA) + 16 jaar operationele echte educatieve evaluatieplatforms.
 
-### Onderwijsplatforms
+### 🧭 Wat voor soort technologisch leiderschap ik bied
 
-🧭 Wat voor soort technologisch leiderschap ik bied
+- Praktisch technisch leiderschap, niet alleen administratief.
 
-### Duidelijke documentatie voor teams, recruiters en continuïteit.
+- Besluiten op basis van echte productie-ervaring.
+
+- Geleidelijke modernisering zonder onderbreking van de exploitatie.
+
+- Duidelijke documentatie voor teams, recruiters en continuïteit.
 
 - IA als technische versterker, niet als vervanging voor het professionele criterium.
 
 - Aanpak van stabiliteit, duurzaamheid, zekerheid en technische schuldreductie.
 
-- ⚙️ Aanvullend toepassingsgebied
+### ⚙️ Aanvullend toepassingsgebied
 
-- De logische uitbreiding van het profiel. Ik neem deze rollen aan wanneer de context of het project het vereist, niet als hoofdidentiteit.
+De logische uitbreiding van het profiel. Ik neem deze rollen aan wanneer de context of het project het vereist, niet als hoofdidentiteit.
 
-- Platform ingenieur
+### ✅ Waarom kan ik dit bereik nemen?
 
-- DevOps / Cic-CD Engineer
+- Technologisch leiderschap — Technische handleiding voor apparatuur, definitie van normen, risicobeoordeling en follow-up bij kritische beslissingen.
 
-### Cloud / AWS Engineer
-
-Technische rapporteur
-
-### — Ontwerp en evolutie van systemen van de wortel tot productie.
+- Het ontwerp van oplossingen — Ontwerp en evolutie van systemen van de wortel tot productie.
 
 - Modernisering van het recht — 16 + jaar met geërfde systemen zonder snijbewerking.
 
@@ -896,188 +950,188 @@ Technische rapporteur
 
 - Samenwerking en documentatie — DC's op profiel, RECRUITER.md, bewijsverifieerbaar in repo's.
 
-- 🔗 Verwante rollen per context Afwijkend per projecttype, bedrijf of specifieke behoefte.
+### 🔗 Verwante rollen per context
 
-- AI Agent Developer Waarschuwings-engineer
+Afwijkend per projecttype, bedrijf of specifieke behoefte.
 
-### GenAI-productbouwer
-
-Hoofd Automatisering / AI-adoptie
-
-## Functionele verificatie
+## Diensten
 
 <!-- portfolio-section:servicios -->
 
-Technische controle
+Interventies in fasen die zijn afgestemd op de werkelijke architectuur, modernisering en duurzame technische evolutie.
 
-### Reiniging en herstel
+### Code audit gegenereerd door IA
 
-Bestuur van IA
+Functionele verificatie, technische audit, technische schuldafhandeling en -reductie, en IA-governance voor teams die reeds met assistenten en agenten zijn ontwikkeld.
 
-### CI / CD
+### Modernisering van de legacysystemen
 
-QA
+Progressieve Refactor, PHP / stop legacy migratie, CI / CD, geautomatiseerd testen en veilige implementatie zonder snijden operatie.
 
-### Resilience
+### Proces- en workflowautomatisering
 
-Integratie van toegepaste effectbeoordeling
+Ontwerp en implementatie van automatische stromen met n8n, Python en veerkrachtige orkestrators. Circuit Breaker, Idempotency en observeerbaarheid inbegrepen.
 
-### Olama
+### Integratie van toegepaste effectbeoordeling
 
-FastAPI
+Integratie van agenten, LLM's en IA-geassisteerde stromen in echte producten en processen. LangGraph, MCP, Olama en FastAPI.
 
-### ODIC
+### Cloud Architecture, CI / CD en Observability
 
-Lambda / SAM
+AWS (ECS / EKS, Lambda / SAM, DynamoDB, Cognito, EventBridge / SQS / SNS, CloudWatch / X-Ray, S3 / CloudFront), Terraform, OIDC, FinOps, GitHub / GitLab CI en Prometheus / Grafana.
 
-### Snelle overwinningen
+### Technische diagnose en evolutieplan
 
-Freelance · Modaliteiten van samenwerking
+Uitgebreide beoordeling: risico's, technische schulden, prestaties, kosten en prioritaire routekaart met snelle winsten kunnen worden gemaakt.
 
-[Refactor](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Zie de volledige service](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Legacy
+## Freelance · Modaliteiten van samenwerking
 
 <!-- portfolio-section:modalidades -->
 
-Integraties
+Ik werk in flexibele formaten volgens het probleem, de kritische houding, de reikwijdte en het vereiste niveau van betrokkenheid.
 
-### Automatisering
+### Project afgesloten
 
-Expert support / uur tas
+Voor tijdige modernisering, integratie, specifieke automatisering, kritische verbetering of concrete uitvoering.
 
-### Ondersteuning door hoge ambtenaren
+### Expert support / uur tas
 
-Maandelijkse bijstand
+Voor teams die technische beslissingen moeten versnellen, architectuur moeten ontgrendelen, implementaties moeten valideren of knelpunten moeten oplossen.
 
-### Waarneming
+### Maandelijkse bijstand
 
-Diagnose + routekaart
+Voor duurzame ontwikkeling, senior ondersteuning, technische routekaart, operationele continuïteit en progressieve verbetering.
 
-### Snelle overwinningen
+### Diagnose + routekaart
 
-Technische en commerciële samenwerking
+Om de context te ordenen, risico's te identificeren, beslissingen prioriteit te geven en een realistische uitvoeringsstrategie te bepalen.
 
-### Belanghebbenden
+### Technische en commerciële samenwerking
 
-Modernisering, redding en toepassing van IA
+Om gesprekken met klanten of belanghebbenden te ondersteunen, moeten de vereisten worden vertaald naar levensvatbare oplossingen en predata of technische definitie worden begeleid.
 
-### IA toegepast
+### Modernisering, redding en toepassing van IA
 
-Hoe ik de juiste modaliteit bepaal
+Ondersteuning bij kwetsbare systemen, leefbaarheid, in afwachting van automatisering, architectonische beslissingen, cloud / Cic@-@ CD, opmerkzaamheid of pragmatische goedkeuring van IA.
 
-### Verwacht niveau van leiderschap
+### Hoe ik de juiste modaliteit bepaal
 
-Laten we het over de scope hebben.
+In de praktijk, aparte ontdekking, architectuur, uitvoering, testen, documentatie, coördinatie en later ondersteuning. Als de bestelling meerdere lagen mengt, bestel ik het in fasen of maandelijks capaciteit om diffuse verwachtingen te vermijden.
 
-### Kwijtingscentrum
+### Geen vaste koersen gepubliceerd
 
-Toegang tot de eigen versies en openbare professionele documenten.
+Ik publiceer geen vaste tarieven omdat elke interventie verandert op basis van complexiteit, risico, urgentie en mate van betrokkenheid. Ik zou liever eerst de doelstelling en de reikwijdte van de voorstellen voor de passende modaliteit herzien.
 
-Slimme modus
+¿Project, deskundige ondersteuning of tijdige samenwerking? We bespreken de context en bekijken het beste werkformaat.
 
-[Aanbevolen](https://vladimiracunadev-create.github.io/#contacto)
+[Laten we het over de scope hebben.](https://vladimiracunadev-create.github.io/#contacto)
 
-## Detecteren van apparatuur...
+## Kwijtingscentrum
 
 <!-- portfolio-section:descargas -->
 
-Handmatige selectie
+Toegang tot de eigen versies en openbare professionele documenten.
 
-### Android (APK)
+### Aanbevolen
 
-PWA installeren
+Detecteren van apparatuur...
 
-### Openbare apparaten
+### Andere versies
 
-Levensblad
+Gebruik deze links als de automatische detectie niet overeenkomt met uw apparaat.
 
-### CV ATS
+### PDF-documenten
 
-Technische dossiers
+De taalkeuze verandert elke download naar de gelijkwaardige PDF in de actieve taal.
 
-robots.txt
+De geldige nota is een ondersteuningsdocument dat is afgegeven door de professional, niet door Fundación CEIS Marista. Het is een getextualiseerde verandering van autoriteit in 2026 en moet worden herzien samen met de brief van historische aanbeveling.
 
-sitemap.xml
+De prestatieverklaring wordt afzonderlijk afgegeven om waarneembare resultaten samen te vatten en externe validatie te vergemakkelijken zonder het CV of de portefeuille te vervangen.
 
-lm.txt
+Het Life Sheet is het algemene document: een klassiek en compleet formaat, zonder dat het naar een specifieke lading wordt gestuurd. Het dient een selectieproces, zelfs als het bericht een ongebruikelijke naam heeft.
 
-### Ontdekkingsbestanden aan de basis van de site (SEO + IA).
+### Technische dossiers
 
-Omhoog
+Ontdekkingsbestanden aan de basis van de site (SEO + IA).
 
-[PDF-documenten](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[Aanbevelingsbrief](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Portefeuille](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[CEIS-achtnotitie](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Levensblad](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Verklaring van verwezenlijkingen](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[CV-recursor](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[De taalkeuze verandert elke download naar de gelijkwaardige PDF in de actieve taal.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[De geldige nota is een ondersteuningsdocument dat is afgegeven door de professional, niet door Fundación CEIS Marista. Het is een getextualiseerde verandering van autoriteit in 2026 en moet worden herzien samen met de brief van historische aanbeveling.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[Aanbevelingsbrief](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[De prestatieverklaring wordt afzonderlijk afgegeven om waarneembare resultaten samen te vatten en externe validatie te vergemakkelijken zonder het CV of de portefeuille te vervangen.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[CEIS-achtnotitie](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[Het Life Sheet is het algemene document: een klassiek en compleet formaat, zonder dat het naar een specifieke lading wordt gestuurd. Het dient een selectieproces, zelfs als het bericht een ongebruikelijke naam heeft.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[CEIS-ervaringsverklaring](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[Referentiewerkgelegenheid](https://vladimiracunadev-create.github.io/robots.txt)
+[Raadpleging beroepsverboden](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[Voor institutionele projecten wordt de validatie via referentie uitgevoerd.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Verklaring van verwezenlijkingen](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Samenvatting van de resultaten en validering](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## de geraamde verbetering van kritieke processen en rapportage.
+[sitemap.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[lm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## Referentiewerkgelegenheid
 
 <!-- portfolio-section:referencias -->
 
-Vermindering bijna
+Voor institutionele projecten wordt de validatie via referentie uitgevoerd.
 
-### in operationele wrijving en ondersteuning over Online Batterij.
+### Samenvatting van de resultaten en validering
 
-- Geschatte optimalisatie van 80% in database- en codecomponenten.
+- Omhoog 80% de geraamde verbetering van kritieke processen en rapportage.
 
-- Gelijktijdige up-to- 90% 5 fronten
+- Vermindering bijna 90% in operationele wrijving en ondersteuning over Online Batterij.
 
-- werk in bepaalde perioden. 45% Deze cijfers worden gepresenteerd in een formele verklaring van de beroepsbeoefenaar, met externe verwijzing naar de validatie van de werkcontext en de algemene reikwijdte.
+- Geschatte optimalisatie van 45% in database- en codecomponenten.
 
-- Zie verklaring Jean Claude Dupry Laatste directe chef
+- Gelijktijdige up-to- 5 fronten werk in bepaalde perioden.
 
-Cel
+Deze cijfers worden gepresenteerd in een formele verklaring van de beroepsbeoefenaar, met externe verwijzing naar de validatie van de werkcontext en de algemene reikwijdte.
 
-### Presentatiekaart · Bewaar mijn professionele gegevens of deel deze portfolio met behulp van de QR-code. Omgekeerd vat mijn servicegebieden samen: webapplicaties, cloudarchitectuur, data, API's, IA, automatisering en cybersecurity.
+### Jean Claude Dupry · Laatste directe chef
 
-Contactcode voor · en QR-code : +56 9 9415 6984
+Cel : +56 9 9415 6984
 
-Omgekeerde technologische oplossingen en diensten
+Ik kan een schriftelijke samenvatting en impact voorbeelden sturen als je het nodig hebt.
 
-[Ik kan een schriftelijke samenvatting en impact voorbeelden sturen als je het nodig hebt.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Zie verklaring](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Downloaden voorkant
+## Presentatiekaart
 
 <!-- portfolio-section:tarjeta -->
 
-Omgekeerd downloaden
+Bewaar mijn professionele gegevens of deel deze portfolio met behulp van de QR-code. Omgekeerd vat mijn servicegebieden samen: webapplicaties, cloudarchitectuur, data, API's, IA, automatisering en cybersecurity.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[E-mail](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Downloaden voorkant](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev @ gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Omgekeerd downloaden](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## App installeren
+## Contact
 
 <!-- portfolio-section:contacto -->
 
-E-mail kopiëren
+¿Modernisering, automatisering, architectuur of integratie van toegepaste IA? Schrijf naar mij.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Beschikbaar om mezelf snel te integreren in technische teams en gemeenschappen via samenwerkingskanalen zoals Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev @ gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[Gemaakt met HTML + CSS + JS.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[AI code-audit](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

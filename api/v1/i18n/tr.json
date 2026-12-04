@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "tr",
     "language_name": "Turkish",
     "native_name": "Türkçe",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Siteye bakın",
+      "title": "Canlı demolar",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Ortamların standardizasyonu, Docker/AWS laboratuvarları, otomasyon, gözlemlenebilirlik ve yerel yapay zeka ile prototip oluşturma.",
+      "title": "Deneyim",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(2023'ten beri)",
+      "title": "Yapay zeka destekli geliştirme akışı",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Yazılım Mimarı",
+      "title": "Gerçek mesleki kapsam",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "İşlevsel doğrulama",
+      "title": "Hizmetler",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Eski",
+      "title": "Serbest Çalışan · İşbirliği yöntemleri",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Ekipman algılanıyor...",
+      "title": "İndirme Merkezi",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "kritik süreçlerde ve rapor oluşturmada tahmini iyileşme.",
+      "title": "İş referansları",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Önden indir",
+      "title": "Kartvizit",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Uygulamayı Yükle",
+      "title": "İletişim",
       "min_level": 0,
       "freelance_hidden": false
     }

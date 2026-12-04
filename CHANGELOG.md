@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-04 — completado manual del sync
+
+- 4 repos nuevos categorizados en `generate-all-languages.py` (`universal_api`, `applied`, `learning`, `spherex`); sin categoría fallaba la generación de los CV.
+- CV de reclutador: con los proyectos nuevos las versiones es/pt/it/fr pasaban a 5 páginas; se ajustó el interlineado en `generate-unified-cv.py` y vuelven a 4.
+- PDF de los 16 idiomas adicionales regenerados tras realinear el catálogo de traducciones (1011 unidades). Los PDF de inhabilidades y del certificado CEIS no se tocaron.
+- Cards nuevas de `#proyectos` traducidas (el sync las dejaba en español en todos los idiomas).
+- `service-worker.js`: `CACHE_NAME` → `vladi-portfolio-v29-sync-20261204`.
+- Pendiente de revisión: versiones en `projects.json` que difieren del README de su repo (`python-data-science-program`, `microsistemas`, `gabysql`).
+- `[BACKUP]` (solo local) `assets/backups/2026-12-04/`: 198 PDF.
+
+## 2026-12-04
+
+### sync-portfolio (automático — 2026-12-04)
+
+- `api/v1/`: generated_at → 2026-12-04
+- Repos nuevos integrados: universal-api-orchestrator, applied-data-analysis-and-assessment-lab, learning-path-datasets, spherex-releases
+- Cards HTML agregados en `#proyectos` (index.html)
+- Scripts PDF y api/v1/projects.json actualizados
+- 154 PDFs regenerados (7 tipos × 22 idiomas)
+- Backup en `assets/backups/2026-12-04/`
+
 ## 2026-11-30
 
 ### feat(pdf): certificado de experiencia profesional CEIS (9.ª familia, 22 idiomas)

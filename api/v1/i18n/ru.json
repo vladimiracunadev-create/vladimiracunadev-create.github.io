@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "ru",
     "language_name": "Russian",
     "native_name": "Русский",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "См. сайт",
+      "title": "Живые демонстрации",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Стандартизация сред, лаборатории Docker/AWS, автоматизация, наблюдаемость и прототипирование с помощью локального ИИ.",
+      "title": "Опыт",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(с 2023 г.)",
+      "title": "Процесс разработки с помощью ИИ",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Архитектор программного обеспечения",
+      "title": "Фактический профессиональный объем",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Функциональная проверка",
+      "title": "Услуги",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Наследие",
+      "title": "Фриланс · Условия сотрудничества",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Детекторное оборудование...",
+      "title": "Центр загрузки",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "предполагаемого улучшения критических процессов и формирования отчетов.",
+      "title": "Ссылки на вакансии",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Загрузка спереди",
+      "title": "Визитная карточка",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Установить приложение",
+      "title": "Контакт",
       "min_level": 0,
       "freelance_hidden": false
     }

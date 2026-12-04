@@ -14,7 +14,7 @@ Yapay zeka destekli geliştirme akışı — ChatGPT Plus · Claude Kodu · Anti
 
 Arayüz şunun için hazırlandı: birden fazla dil , görüntülemeler İşveren / Normal / Derin / Serbest Çalışan , tema açık / karanlık ve dağıtım web, PWA ve APK .
 
-Portföy bilgileri şu tarihten itibaren güncellendi: 2026-11-09, 15:38 (Amerika/Santiago).
+Portföy bilgileri şu tarihten itibaren güncellendi: 2026-12-04, 11:49 (Amerika/Santiago).
 
 ### Profesyonel olarak ben kimim
 
@@ -342,6 +342,10 @@ Bir YouTube videosu, listesi veya KANALIN TAMAMI → zaman damgalı metin. %100 
 
 6 bölgedeki 30 gerçek rotayı görsel haritalar ve erişilebilir bir çevrimdışı portalla birbirine bağlayan birleşik pusula; Ek program sayılmaz.
 
+### Universal Api Orkestrasıtor · Proje
+
+Gateway autoalojado en HızlıAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 köleler ve 69 operaları, OAuth cifrado, webhooks Addos y escrituras con aprobación e idempotencia: Tanık rahmanca otoriza enviar
+
 ### Mühendislik laboratuvarları
 
 ### Docker Laboratuvarları · Infra Hub
@@ -401,6 +405,10 @@ Açık veritabanı mühendisliği programı · 15 bölümde 74 sınıf · 230 sa
 ### Çerçeve Ekosistem Laboratuvarları · Proje
 
 Karşılaştırılan Sınıflar Laboratuvarı: Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte ve daha fazlasına karşı aynı yürütülebilir sözleşme, bağdaştırıcı yok. 12 bölümde 149 sınıf (70 yerleşik, CI'da doğrulanmış 397 vaka) · ISBN/DOI'li 210 kaynak · güvenlik, veri, arayüz
+
+### Uygulamalı Veri Analizi ve Değerlendirme Lab · Proje
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### Uygulamalı Yapay Zeka
 
@@ -494,11 +502,19 @@ psikometri ve değerlendirme programı · 5 araç · 344 öğe · 81 ölçek · 
 
 480 sınıf, 40 parça ve 8 aşama · temel bilgiler → ürün, mimari, güvenlik, DevOps, SRE, SPEC, yapay zeka ve çok aracılı sistemler · depo tarafından bildirilen düzenleme durumu.
 
-### Diğerlerini görün
+### Astronomi Astrofizik Uzay Bilimleri Havacılık Teknolojisi Programı · Proje
 
-Bilim ve eğitim
+Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 rutas profesionales · astronomiía, astrofísica, ciencias espacialler e ingeniería aeroespacial · · tragcogicogi, trazabilidad y accesibilidad · enderaz
 
-### Repo (GitHub)
+### Öğrenme Path Datasets · Proje
+
+Datasets multiconocimiento en JSONL con procedencia, bitncia y homealuación + temel vektörel yerel (NumPy · Qdrant) · ak: 1° básico chileno, 16.386 Kaydıos · Python 3.11+
+
+### Bilim ve eğitim
+
+### İnsan Genomu Laboratuvarları
+
+Moleküler genetik ve genomik için evrimsel ve tekrarlanabilir bilimsel platform (v1.0.0): Doğrulanabilir TypeScript çekirdeği (diziler, çeviri, ORF, varyantlar, G-dörtlüler), ScientificResult sözleşmeleri, FASTA/GFF3/VCF okuyucuları, Scientific CLI, PWA web laboratuvarı ve eğitici oyun. Klinik tanı koymaz.
 
 ### Keman Macerası · Proje
 
@@ -506,15 +522,13 @@ Kemanla Maceram · 10 yaşından itibaren keman öğrenmek için eğitici uygula
 
 ⚡ Bu portföydeki birçok proje, kendi teknik doğrulaması ve mimari yönetimiyle birlikte yapay zeka destekli akış (Claude Code · ChatGPT Plus · Antigravity) ile geliştirildi.
 
+### Son depolar (otomatik)
+
+Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralanmıştır). Yıldızları ★ ve çatalları ⑂ gösterir.
+
+### Son etkinlik (otomatik)
+
 ⬆ taahhütler · 🔀 Halkla İlişkiler / MR'ler · 🚀 yayınlar — GitHub ve GitLab gerçek zamanlı olarak.
-
-### Canlı demolar
-
-Gerçek dağıtımları görmek için genel bağlantılar (varsa).
-
-### Web Portföyü · GitHub Sayfaları
-
-GitHub Eylemleri aracılığıyla GitHub Sayfalarında dağıtılan 22 dilde web portföyü. Pipeline ve JSON i18n API tarafından oluşturulan yüklenebilir PWA, Lighthouse 100, 154 PDF'ler.
 
 [Bkz. referans](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ GitHub Eylemleri aracılığıyla GitHub Sayfalarında dağıtılan 22 dilde web
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Sürüm v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -647,6 +663,8 @@ GitHub Eylemleri aracılığıyla GitHub Sayfalarında dağıtılan 22 dilde web
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ GitHub Eylemleri aracılığıyla GitHub Sayfalarında dağıtılan 22 dilde web
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[İnsan Genomu Laboratuvarları](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Son depolar (otomatik)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Siteye bakın
+## Canlı demolar
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Gerçek dağıtımları görmek için genel bağlantılar (varsa).
+
+### Web Portföyü · GitHub Sayfaları
+
+GitHub Eylemleri aracılığıyla GitHub Sayfalarında dağıtılan 22 dilde web portföyü. Pipeline ve JSON i18n API tarafından oluşturulan yüklenebilir PWA, Lighthouse 100, 154 PDF'ler.
 
 ### AWS S3 + GitHub Eylemleri
 
@@ -734,113 +758,143 @@ Otomatik oluşturma, SSL ve yalıtılmış ortamlar (ana/geliştirme) ile Sürek
 
 Laboratuvarları yığın bazında keşfetmek için yerel bir "merkez". Teknik görüşmeler için idealdir.
 
-### 2025 – Günümüz
+[Siteye bakın](https://vladimiracunadev-create.github.io/)
 
-Geçiş (laboratuvarlar + portföy)
-
-[Demoya bakın](https://vladimiracunadev-create.github.io/)
-
-[GitHub Deposu](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Demoya bakın](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab Repo'su](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub Deposu](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Demo ana](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Demoya bakın](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Demo geliştirici](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab Repo'su](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Deneyim](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Demo ana](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Kilometre taşlarına göre özet (ayrıntılar için “Derin” görünümü kullanın).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Demo geliştirici](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Ortamların standardizasyonu, Docker/AWS laboratuvarları, otomasyon, gözlemlenebilirlik ve yerel yapay zeka ile prototip oluşturma.
+## Deneyim
 
 <!-- portfolio-section:experiencia -->
 
-Profil başına tekrarlanabilir belgeler (işe alan kişi, geliştirici ve örnek olay çalışmaları).
+Kilometre taşlarına göre özet (ayrıntılar için “Derin” görünümü kullanın).
 
-### 14 yıl
+### Geçiş (laboratuvarlar + portföy)
 
-CEIS Marist Vakfı
+Ortamların standardizasyonu, Docker/AWS laboratuvarları, otomasyon, gözlemlenebilirlik ve yerel yapay zeka ile prototip oluşturma.
 
-- Eğitimsel/psikometrik web platformlarının mimarisi, geliştirilmesi ve işletilmesi. SQL/performans optimizasyonu. Operasyonel güvenlik: OWASP ZAP ve JMeter ile saldırıların adli analizi, günlük yönetimi ve test edilmesi.
+- Profil başına tekrarlanabilir belgeler (işe alan kişi, geliştirici ve örnek olay çalışmaları).
 
-- Güvenlik:
+- Uygulamalara odaklanın: şubeler, PR'ler, CI/CD, Sayfalar ve yayınlar.
 
-### Sunucu ve PHP ortamı günlüklerinin yönetimi ve analizi: kod hata ayıklaması ve bilinmeyen IP'lerden gelen anormal etkinliklerin tespiti.
+### CEIS Marist Vakfı
 
-Sistem sertleştirmesi
+Eğitimsel/psikometrik web platformlarının mimarisi, geliştirilmesi ve işletilmesi. SQL/performans optimizasyonu. Operasyonel güvenlik: OWASP ZAP ve JMeter ile saldırıların adli analizi, günlük yönetimi ve test edilmesi.
 
-- OWASP ZAP (saldırı simülasyonu) ve yük testi
+- Güvenlik: Sunucuya birden fazla kez yapılan saldırıların adli analizi, kökeni, giriş vektörü ve kapsamı belirlenir.
 
-- Apache JMeter
+- Sunucu ve PHP ortamı günlüklerinin yönetimi ve analizi: kod hata ayıklaması ve bilinmeyen IP'lerden gelen anormal etkinliklerin tespiti.
 
-- Pandemi sırasında siber güvenlik eğitimi ve ardından gelen kurumsal siber güvenlik konuşmaları. Hibrit profil İş + BT İşletme yönetiminde teknik eğitim: süreçler, verimlilik, pazarlama ve ölçüm. .
+- Sistem sertleştirmesi OWASP ZAP (saldırı simülasyonu) ve yük testi Apache JMeter .
 
-- Yapay zeka destekli geliştirme akışı
+- Pandemi sırasında siber güvenlik eğitimi ve ardından gelen kurumsal siber güvenlik konuşmaları.
 
-### Aktif kullanımdaki araçlar
+Deneyim belgesi (30 Kasım 2026) · Fundación CEIS Orientación
 
-ChatGPT Plus
+Belgelenen görev: Programlama Analisti ve Geliştiricisi, 1 Mayıs 2011 – 30 Ekim 2025.
 
-## (2023'ten beri)
+- Web uygulamaları ve kurumsal sistemlerde gereksinim toplama, analiz, tasarım, programlama, test, devreye alma, belgeleme ve bakım.
+
+- PCA platformlarının (öğrenme değerlendirmeleri) ve Psiko-eğitimsel Test Bataryalarının (Batería Online) geliştirilmesi, güncellenmesi ve desteği.
+
+- İlişkisel veritabanları, saklı yordamlar, sorgular ve veri bütünlüğünün tasarımı ve yönetimi ile performans iyileştirmesi.
+
+- Veri içe aktarma, taşıma, temizleme ve doğrulama; bilgi toplama, işleme ve birleştirme süreçlerinin otomasyonu.
+
+- Sınıf, düzey ve okula göre göstergeler, yüzdelikler ve sonuçlar içeren PDF ve Excel raporlarının geliştirilmesi.
+
+- Mevcut sistemlerin modernleştirilmesi, PHP, kütüphaneler ve web bileşenlerinin güncellenmesi; kod ve yanıt sürelerinin iyileştirilmesi.
+
+- Aşamalı web uygulamaları (PWA), yerel depolama ile çevrimdışı çalışma ve eşitleme mekanizmalarının uygulanması.
+
+- Web hizmetlerinin teknik yönetimi, Apache ve PHP günlüklerinin analizi, olay teşhisi ve operasyonel süreklilik.
+
+- Girdi doğrulama, güvenlik kontrolleri, olay analizi ve OWASP ZAP ile Apache JMeter kullanılarak zafiyet ve performans testleri.
+
+- Kurumsal web sitesinin bakımı ve gönderim otomasyonu dahil toplu e-posta iletişiminin desteklenmesi.
+
+- Vakıf ekiplerine ve okul kullanıcılarına teknik ve işlevsel destek; gereksinimlerin koordinasyonu ve sorun çözümü.
+
+- Pandemi döneminde eğitim hizmetlerinin uyarlanması ve dijitalleştirilmesiyle yüz yüze modelden çevrimiçi modele geçişe katkı.
+
+### İş + BT
+
+İşletme yönetiminde teknik eğitim: süreçler, verimlilik, pazarlama ve ölçüm.
+
+[CEIS Deneyim Belgesi](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Yapay zeka destekli geliştirme akışı
 
 <!-- portfolio-section:flujo-ia -->
 
-analiz, mimari, yineleme ve dokümantasyon
+Yapay zeka araçlarını projelerde gerçek teknik hızlandırıcılar olarak kullanıyorum, kendi kararlarımın yerine geçmiyor.
 
-### Kodeks
+### Aktif kullanımdaki araçlar
 
-- kod oluşturma ve yeniden düzenleme Claude Kodu · mimari inceleme, uygulama ve teknik dokümantasyon
+- ChatGPT Plus (2023'ten beri) · analiz, mimari, yineleme ve dokümantasyon
+
+- Kodeks · kod oluşturma ve yeniden düzenleme
+
+- Claude Kodu · mimari inceleme, uygulama ve teknik dokümantasyon
 
 - Yerçekimine Karşı · geliştirme ve otomasyon akışlarının hızlandırılması
 
 - VS Code / OpenCode · entegre yapay zeka desteğine sahip geliştirme ortamları
 
-- Yapay zekayı akışta nereye uygularım · Teknik teşhis ve mimari analiz
+### Yapay zekayı akışta nereye uygularım
 
-- Çözüm tasarımı ve karar doğrulama · Uygulama, yeniden düzenleme ve test etme
+- Teknik teşhis ve mimari analiz
 
-### Teknik belgeler ve profile göre
+- Çözüm tasarımı ve karar doğrulama
+
+- Uygulama, yeniden düzenleme ve test etme
+
+- Teknik belgeler ve profile göre
 
 - Projelerin hızlandırılması ve depolarda yineleme
 
-- "Kendi teknik yargımı, insan doğrulamasını ve mimari yönlendirmemi birleştiriyorum. Yapay zeka teknik kapasiteyi, hızı ve kapsamı artırır; deneyimin yerini almaz."
+"Kendi teknik yargımı, insan doğrulamasını ve mimari yönlendirmemi birleştiriyorum. Yapay zeka teknik kapasiteyi, hızı ve kapsamı artırır; deneyimin yerini almaz."
 
-- Gerçek mesleki kapsam
-
-- Açık hiyerarşi: önce temel kimlik, sonra doğal genişleme, en son tamamlayıcı kapsam.
-
-- 🎯 Birincil Kimlik
-
-Çözüm Mimarı
-
-## Yazılım Mimarı
+## Gerçek mesleki kapsam
 
 <!-- portfolio-section:roles -->
 
-Eski Modernizasyon Mimarı
+Açık hiyerarşi: önce temel kimlik, sonra doğal genişleme, en son tamamlayıcı kapsam.
 
-### Kıdemli Tam Yığın Geliştirici
+### 🎯 Birincil Kimlik
+
+16 yılı aşkın mimari, gerçek platformların geliştirilmesi ve işletilmesi. Kendi teknik kriterleri ve insan doğrulaması ile kesme işlemleri, sistem entegrasyonu, süreç otomasyonu ve uygulamalı yapay zeka olmadan aşamalı modernizasyon.
+
+### ↗ Doğal genişleme — güçlü bir şekilde üstlenebileceğim pozisyonlar
+
+Doğrudan deneyim, doğrulanabilir projeler ve yapay zeka destekli akışla desteklenir.
+
+### Líder Tecnológico / Tech Lead
 
 Teknik proje yönetimi, mimari tanımı, kritik kararların gözden geçirilmesi, ekip desteği, mevcut sistemlerin modernizasyonu ve iş hedefleri ile sürdürülebilir teknolojik çözümler arasındaki bağlantı.
 
-### Teknik Yönetim
+### Yapay Zeka Düzenleme Mühendisi
 
-Teknik Standartlar
+LangGraph, FastAPI ve MCP ile etmenli sistemlerin tasarımı. Durum bilgisi olan aracılar, koşullu yollar ve esneklik.
 
-### Operasyonel Süreklilik
+### Yapay Zeka Otomasyon Mühendisi
 
-Yapay Zeka Düzenleme Mühendisi
+n8n, Python ve esnek orkestratörlerle akış otomasyonu. Devre Kesici, Idempotence ve gözlemlenebilirlik.
 
-### MCP
+### Çözüm Mühendisi
 
-Yapay Zeka Otomasyon Mühendisi
-
-### Grafana
-
-Çözüm Mühendisi
+Gerçek demolar ve PoC'ler, teknik-iş iletişimi, gereksinimler ve müşteri odaklı mimari.
 
 ### Teknik Ürün Oluşturucu
 
@@ -858,29 +912,29 @@ Sürtünmeyi azaltma, gözlemlenebilirlik ve sürekli iyileştirme odaklı platf
 
 Teknik raportör olarak 445+ saat eğitim (2003–2004, 2011): web programlama, HTML/CSS, Ofis ve donanım. Down Sendromlu çocuklara yönelik web eğitim ortamında üniversite diploması (not 6.7). Bilgisayar ve Bilişim Mühendisi (UTA) + 16 yıl gerçek eğitimsel değerlendirme platformlarını işletiyor.
 
-### Eğitim platformları
+### 🧭 Ne tür bir teknolojik liderlik sunuyorum
 
-🧭 Ne tür bir teknolojik liderlik sunuyorum
+- Sadece idari değil, pratik teknik liderlik.
 
-### Ekipler, işe alım görevlileri ve süreklilik için anlaşılır belgeler.
+- Gerçek üretim deneyimine dayanan kararlar.
+
+- Çalışmayı kesintiye uğratmadan kademeli modernizasyon.
+
+- Ekipler, işe alım görevlileri ve süreklilik için anlaşılır belgeler.
 
 - Teknik bir amplifikatör olarak yapay zeka, mesleki muhakemenin yerini alacak şekilde değil.
 
 - İstikrar, sürdürülebilirlik, güvenlik ve teknik borcun azaltılmasına odaklanın.
 
-- ⚙️ Ek kapsam
+### ⚙️ Ek kapsam
 
-- Profilin mantıksal uzantısı. Bu rolleri ana kimliğim olarak değil, bağlam veya proje gerektirdiğinde üstleniyorum.
+Profilin mantıksal uzantısı. Bu rolleri ana kimliğim olarak değil, bağlam veya proje gerektirdiğinde üstleniyorum.
 
-- Platform Mühendisi
+### ✅ Neden bu kapsamı varsayabilirim?
 
-- DevOps / CI-CD Mühendisi
+- Teknolojik liderlik — Ekipmana ilişkin teknik kılavuz, standartların tanımı, risk incelemesi ve kritik kararlarda destek.
 
-### Bulut / AWS Mühendisi
-
-Teknik Raportör
-
-### — Kökten üretime kadar sistemlerin tasarımı ve geliştirilmesi.
+- Çözüm mimarisi — Kökten üretime kadar sistemlerin tasarımı ve geliştirilmesi.
 
 - Eski modernizasyon — Kesme işlemi gerektirmeyen eski sistemlerle 16+ yıl.
 
@@ -896,188 +950,188 @@ Teknik Raportör
 
 - İşbirliği ve dokümantasyon — Profil başına dokümanlar, RECRUITER.md, depolarda doğrulanabilir kanıtlar.
 
-- 🔗 Bağlama göre ilgili roller Proje türüne, şirkete veya özel ihtiyaca göre adreslenebilir.
+### 🔗 Bağlama göre ilgili roller
 
-- AI Aracı Geliştiricisi İstem Mühendisi
+Proje türüne, şirkete veya özel ihtiyaca göre adreslenebilir.
 
-### GenAI Ürün Oluşturucu
-
-Otomasyon Başkanı / Yapay Zekanın Benimsenmesi
-
-## İşlevsel doğrulama
+## Hizmetler
 
 <!-- portfolio-section:servicios -->
 
-Teknik denetim
+Gerçek mimari, modernizasyon ve sürdürülebilir teknik evrimle uyumlu aşamalar halinde müdahaleler.
 
-### Temizleme ve kurtarma
+### Yapay zeka tarafından oluşturulan kod denetimi
 
-Yapay Zeka Yönetişimi
+Asistanlar ve temsilcilerle halihazırda gelişmekte olan ekipler için işlevsel doğrulama, teknik denetim, teknik borç temizleme ve azaltma ve yapay zeka yönetimi.
 
-### CI/CD
+### Eski Sistem Modernizasyonu
 
-KG
+Aşamalı yeniden düzenleme, PHP/yığın eski geçişi, CI/CD, otomatik test ve kesme işlemleri olmadan güvenli dağıtım.
 
-### Dayanıklılık
+### Süreç ve İş Akışı Otomasyonu
 
-Uygulamalı Yapay Zeka Entegrasyonu
+N8n, Python ve esnek orkestratörlerle otomatik akışların tasarlanması ve uygulanması. Devre Kesici, Idempotence ve gözlemlenebilirlik dahildir.
 
-### Ollama
+### Uygulamalı Yapay Zeka Entegrasyonu
 
-FastAPI
+Temsilcilerin, LLM'lerin ve yapay zeka destekli akışların gerçek ürün ve süreçlere dahil edilmesi. LangGraph, MCP, Ollama ve FastAPI.
 
-### OIDC
+### Bulut Mimarisi, CI/CD ve Gözlemlenebilirlik
 
-Lambda/SAM
+AWS (ECS/EKS, Lambda/SAM, DynamoDB, Cognito, EventBridge/SQS/SNS, CloudWatch/X-Ray, S3/CloudFront), Terraform, OIDC, FinOps, GitHub/GitLab CI ve Prometheus/Grafana.
 
-### Hızlı galibiyetler
+### Teknik Teşhis ve Gelişim Planı
 
-Serbest Çalışan · İşbirliği yöntemleri
+Kapsamlı değerlendirme: riskler, teknik borç, performans, maliyetler ve eyleme geçirilebilir hızlı kazanımlarla öncelikli yol haritası.
 
-[Yeniden Düzenleyici](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Hizmetin tamamını görün](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Eski
+## Serbest Çalışan · İşbirliği yöntemleri
 
 <!-- portfolio-section:modalidades -->
 
-Entegrasyonlar
+Soruna, kritikliğe, kapsam ve gerekli katılım düzeyine bağlı olarak esnek formatlarda çalışıyorum.
 
-### Otomasyon
+### Sınırlı proje
 
-Çalışma saatleri / uzman desteği
+Belirli modernizasyon, entegrasyonlar, özel otomasyon, kritik iyileştirme veya belirli teslimatlar için.
 
-### Kıdemli Destek
+### Çalışma saatleri / uzman desteği
 
-Aylık destek
+Teknik kararları hızlandırması, mimarinin kilidini açması, uygulamaları doğrulaması veya darboğazları çözmesi gereken ekipler için.
 
-### Gözlemlenebilirlik
+### Aylık destek
 
-Teşhis + yol haritası
+Sürekli gelişim, kıdemli destek, teknik yol haritası, operasyonel süreklilik ve aşamalı iyileştirme için.
 
-### Hızlı galibiyetler
+### Teşhis + yol haritası
 
-Teknik-ticari işbirliği
+Bağlamı düzenlemek, riskleri belirlemek, kararları önceliklendirmek ve gerçekçi bir uygulama stratejisi tanımlamak.
 
-### Paydaşlar
+### Teknik-ticari işbirliği
 
-Modernizasyon, kurtarma ve uygulamalı yapay zeka
+Müşteriler veya paydaşlarla yapılan görüşmeleri desteklemek için gereksinimleri uygulanabilir çözümlere dönüştürün ve satış öncesi veya teknik tanımlara eşlik edin.
 
-### Uygulamalı Yapay Zeka
+### Modernizasyon, kurtarma ve uygulamalı yapay zeka
 
-Uygun yöntemi nasıl tanımlarım
+Kırılgan sistemler, canlı operasyon, bekleyen otomasyonlar, mimari kararlar, bulut/CI-CD, gözlemlenebilirlik veya pragmatik yapay zekanın benimsenmesi olduğunda destek.
 
-### Beklenen liderlik düzeyi
+### Uygun yöntemi nasıl tanımlarım
 
-Kapsam hakkında konuşalım
+Uygulamada keşif, mimari, yürütme, test etme, belgeleme, koordinasyon ve sonraki desteği ayırıyorum. Sipariş birkaç katmanı karıştırıyorsa, dağınık beklentilerden kaçınmak için aşamalara göre veya aylık kapasiteye göre sipariş veririm.
 
-### İndirme Merkezi
+### Yayınlanmış sabit oran yok
 
-Yerel sürümlere ve genel profesyonel belgelere erişin.
+Sabit oranları yayınlamıyorum çünkü her müdahale karmaşıklığa, riske, aciliyete ve katılım düzeyine göre değişir. Uygun yöntemi önermek için öncelikle amaç ve kapsamı gözden geçirmeyi tercih ederim.
 
-Akıllı mod
+Proje mi, uzman desteği mi yoksa özel işbirliği mi? Bağlamı tartışalım ve en iyi çalışma formatını gözden geçirelim.
 
-[Önerilen](https://vladimiracunadev-create.github.io/#contacto)
+[Kapsam hakkında konuşalım](https://vladimiracunadev-create.github.io/#contacto)
 
-## Ekipman algılanıyor...
+## İndirme Merkezi
 
 <!-- portfolio-section:descargas -->
 
-Manuel seçim
+Yerel sürümlere ve genel profesyonel belgelere erişin.
 
-### Android (APK)
+### Önerilen
 
-PWA'yı yükleyin
+Ekipman algılanıyor...
 
-### Kamuya açık eserler
+### Diğer Sürümler
 
-Devam Et
+Otomatik algılama cihazınızla eşleşmiyorsa bu bağlantıları kullanın.
 
-### CV ATS
+### PDF Belgeleri
 
-Teknik dosyalar
+Dil seçici, her indirmeyi etkin dildeki eşdeğer PDF'ye değiştirir.
 
-robots.txt
+Geçerlilik notu, CEIS Marist Vakfı tarafından değil, profesyonel tarafından verilen bir destek belgesidir. 2026'daki yetki değişikliğini bağlamsallaştırır ve tarihi tavsiye mektubuyla birlikte gözden geçirilmelidir.
 
-site haritası.xml
+Başarı beyanı, gözlemlenebilir sonuçları özetlemek ve özgeçmişi veya portföyü değiştirmeden harici doğrulamayı kolaylaştırmak için ayrı olarak yayınlanır.
 
-llm.txt
+Özgeçmiş genel bir belgedir: belirli bir konuma yönlendirilmeden klasik ve eksiksiz format. Pozisyonun alışılmadık bir adı olsa bile her türlü seçim süreci için kullanışlıdır.
 
-### Site kökündeki keşif dosyaları (SEO + AI).
+### Teknik dosyalar
 
-Kadar
+Site kökündeki keşif dosyaları (SEO + AI).
 
-[PDF Belgeleri](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[Tavsiye Mektubu](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Portföy](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[CEIS Geçerlilik Notu](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Devam Et](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Başarıların Bildirisi](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[CV İşe Alma Aracı](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[Dil seçici, her indirmeyi etkin dildeki eşdeğer PDF'ye değiştirir.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[Geçerlilik notu, CEIS Marist Vakfı tarafından değil, profesyonel tarafından verilen bir destek belgesidir. 2026'daki yetki değişikliğini bağlamsallaştırır ve tarihi tavsiye mektubuyla birlikte gözden geçirilmelidir.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[Tavsiye Mektubu](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[Başarı beyanı, gözlemlenebilir sonuçları özetlemek ve özgeçmişi veya portföyü değiştirmeden harici doğrulamayı kolaylaştırmak için ayrı olarak yayınlanır.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[CEIS Geçerlilik Notu](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[Özgeçmiş genel bir belgedir: belirli bir konuma yönlendirilmeden klasik ve eksiksiz format. Pozisyonun alışılmadık bir adı olsa bile her türlü seçim süreci için kullanışlıdır.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[CEIS Deneyim Belgesi](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[İş referansları](https://vladimiracunadev-create.github.io/robots.txt)
+[Yasak Sorgusu](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[Kurumsal projeler için doğrulama referans yoluyla gerçekleştirilir.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Başarıların Bildirisi](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Özet başarıları ve doğrulama](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## kritik süreçlerde ve rapor oluşturmada tahmini iyileşme.
+[site haritası.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## İş referansları
 
 <!-- portfolio-section:referencias -->
 
-Reducción cercana al
+Kurumsal projeler için doğrulama referans yoluyla gerçekleştirilir.
 
-### Battery Online'da operasyonel sürtünme ve destek.
+### Özet başarıları ve doğrulama
 
-- Optimización aproximada de 80% veritabanı bileşenleri ve kodunda.
+- Kadar 80% kritik süreçlerde ve rapor oluşturmada tahmini iyileşme.
 
-- En fazla eşzamanlı dikkat 90% 5 cephe
+- Reducción cercana al 90% Battery Online'da operasyonel sürtünme ve destek.
 
-- belirli dönemlerde çalışma. 45% Bu rakamlar, iş bağlamını ve genel kapsamı doğrulamak için harici referanslarla birlikte profesyonel tarafından yayınlanan resmi bir beyanda sunulmaktadır.
+- Optimización aproximada de 45% veritabanı bileşenleri ve kodunda.
 
-- Açıklamaya bakın Jean Claude Dupry Son doğrudan patron
+- En fazla eşzamanlı dikkat 5 cephe belirli dönemlerde çalışma.
 
-Cep telefonu
+Bu rakamlar, iş bağlamını ve genel kapsamı doğrulamak için harici referanslarla birlikte profesyonel tarafından yayınlanan resmi bir beyanda sunulmaktadır.
 
-### Kartvizit · Mesleki bilgilerimi kaydedin veya bu portföyü QR kodunu kullanarak paylaşın. Arka kısım hizmet alanlarımı özetliyor: web uygulamaları, bulut mimarisi, veriler, API'ler, yapay zeka, otomasyon ve siber güvenlik.
+### Jean Claude Dupry · Son doğrudan patron
 
-Ön · kişi ve QR kodu : +56 9 9415 6984
+Cep telefonu : +56 9 9415 6984
 
-Reverso · teknolojik çözümler ve hizmetler
+İhtiyacınız olursa yazılı bir özet ve etki örnekleri gönderebilirim.
 
-[İhtiyacınız olursa yazılı bir özet ve etki örnekleri gönderebilirim.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Açıklamaya bakın](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Önden indir
+## Kartvizit
 
 <!-- portfolio-section:tarjeta -->
 
-Tersten indir
+Mesleki bilgilerimi kaydedin veya bu portföyü QR kodunu kullanarak paylaşın. Arka kısım hizmet alanlarımı özetliyor: web uygulamaları, bulut mimarisi, veriler, API'ler, yapay zeka, otomasyon ve siber güvenlik.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[E-posta](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Önden indir](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev@gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Tersten indir](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## Uygulamayı Yükle
+## İletişim
 
 <!-- portfolio-section:contacto -->
 
-E-postayı kopyala
+Uygulamalı yapay zeka modernizasyonu, otomasyonu, mimarisi veya entegrasyonu? Bana yaz.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Slack gibi işbirliğine dayalı kanallar aracılığıyla ekiplere ve teknik topluluklara hızla entegre olmaya uygundur.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[HTML + CSS + JS ile yapılmıştır.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[AI Kod Denetimi](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

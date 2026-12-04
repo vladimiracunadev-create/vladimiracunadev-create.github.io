@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "zh-TW",
     "language_name": "Traditional Chinese",
     "native_name": "繁體中文",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "請參閱網站",
+      "title": "現場演示",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "環境標準化、Docker/AWS 實驗室、自動化、可觀察性和本地人工智慧原型設計。",
+      "title": "經驗",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "（自 2023 年起）",
+      "title": "AI輔助開發流程",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "軟體架構師",
+      "title": "實際專業範圍",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "功能驗證",
+      "title": "服務",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "遺產",
+      "title": "自由業·協作方式",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "檢測設備...",
+      "title": "下載中心",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "關鍵流程和報告產生的估計改進。",
+      "title": "工作參考",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "下載前面",
+      "title": "名片",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "安裝應用程式",
+      "title": "聯絡方式",
       "min_level": 0,
       "freelance_hidden": false
     }

@@ -163,6 +163,10 @@ PROJECTS_URLS = {
     "lifelong": "https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem",
     "modern_software": "https://github.com/vladimiracunadev-create/modern-software-engineering-program",
     "astronomy": "https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+    "universal_api": "https://github.com/vladimiracunadev-create/universal-api-orchestrator",
+    "applied": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+    "learning": "https://github.com/vladimiracunadev-create/learning-path-datasets",
+    "spherex": "https://github.com/vladimiracunadev-create/spherex-releases",
 }
 
 PREVIOUS_CAREER = {
@@ -338,6 +342,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS y FinOps — GitHub (demos y documentación):", "aws_gh"),
@@ -405,6 +413,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible:", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·:", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas:", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar:", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
 ],
             "training": [
                 "Formaci\u00f3n continua en automatizaci\u00f3n pr\u00e1ctica, ML/NLP y herramientas de desarrollo.",
@@ -534,6 +546,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS and FinOps — GitHub (demos and documentation):", "aws_gh"),
@@ -601,6 +617,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible:", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·:", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas:", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar:", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
 ],
             "training": [
                 "Continuous training in practical automation, ML/NLP, and development tools.",
@@ -730,6 +750,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS e FinOps — GitHub (demos e documentação):", "aws_gh"),
@@ -797,6 +821,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible:", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·:", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas:", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar:", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
 ],
             "training": [
                 "Forma\u00e7\u00e3o cont\u00ednua em automa\u00e7\u00e3o pr\u00e1tica, ML/NLP e ferramentas de desenvolvimento.",
@@ -926,6 +954,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS e FinOps — GitHub (demo e documentazione):", "aws_gh"),
@@ -993,6 +1025,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible:", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·:", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas:", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar:", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
 ],
             "training": [
                 "Formazione continua in automazione pratica, ML/NLP e strumenti di sviluppo.",
@@ -1122,6 +1158,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS et FinOps — GitHub (démos et documentation) :", "aws_gh"),
@@ -1189,6 +1229,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible :", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages · :", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas :", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar :", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos :", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+ :", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 · :", "spherex"),
 ],
             "training": [
                 "Formation continue en automatisation pratique, ML/NLP et outils de d\u00e9veloppement.",
@@ -1318,6 +1362,10 @@ def get_content(lang):
                 "Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible",
                 "Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·",
                 "Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+                "Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar",
+                "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
+                "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+                "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
 ],
             "projects_ats": [
                 ("Cloud/AWS和FinOps — GitHub（演示和文档）：", "aws_gh"),
@@ -1385,6 +1433,10 @@ def get_content(lang):
                 ("Lifelong Learning Ecosystem — Brújula curricular federada para aprender durante toda la vida · 30 recorridos reales en 6 áreas · programas, laboratorios y apps conectados con mapas visuales, evidencia verificable y un portal offline accesible：", "lifelong"),
                 ("Modern Software Engineering Program — Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages ·：", "modern_software"),
                 ("Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program — Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas：", "astronomy"),
+                ("Universal Api Orchestrator — Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar：", "universal_api"),
+                ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos：", "applied"),
+                ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+：", "learning"),
+                ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·：", "spherex"),
 ],
             "training": [
                 "\u6301\u7eed\u5b66\u4e60\u5b9e\u7528\u81ea\u52a8\u5316\u3001ML/NLP\u548c\u5f00\u53d1\u5de5\u5177\u3002",
@@ -1537,13 +1589,14 @@ PROJECT_GROUPS = [
                   "decentraland", "commerce", "video"]),
     ("labs", ["problem", "social", "micro", "docker", "wsl", "unikernel", "sandbox",
               "aws_gh", "aws_gl", "universal_payments", "aws", "rootcause_blockchain",
-              "rootcause_bitcoin", "qemu", "framework"]),
-    ("ai", ["langgraph", "operational", "mcp", "agentic", "claude", "codex", "ai"]),
+              "rootcause_bitcoin", "qemu", "framework", "applied"]),
+    ("ai", ["langgraph", "operational", "mcp", "agentic", "claude", "codex", "ai", "learning",
+            "universal_api"]),
     ("curricula", ["modern_cyber", "modern", "python", "multi", "artificial", "blockchain",
                    "computational", "modern_business", "finance", "executive", "marketing",
                     "education", "polyglot", "neural", "machine", "architecture", "database",
                     "lifelong", "modern_software", "astronomy"]),
-    ("science", ["human", "chilean", "psychometrics", "panuelo"]),
+    ("science", ["human", "chilean", "psychometrics", "panuelo", "spherex"]),
 ]
 
 GROUP_LABELS = {
@@ -1623,6 +1676,8 @@ PROJECT_NAMES = {
     "rootcause_qr": "RootCause QR Inspector", "chilean": "Chilean School Learning Path",
     "architecture": "Architecture & Built Environment", "pdf": "PDF Reader",
     "astronomy": "Astronomy & Aerospace Engineering",
+    "universal_api": "Universal API Orchestrator", "applied": "Applied Data Analysis Lab",
+    "learning": "Learning Path Datasets", "spherex": "AstroTrack (SPHEREx)",
     "universal_payments": "Universal Payments Engineering Lab",
     "psychometrics": "Psychometrics & Assessment", "rootcause_server": "RootCause Server",
     "aws": "AWS Desktop Studio", "ai": "AI Dataset Foundry",
@@ -1664,6 +1719,8 @@ PROJECT_STACK = {
     "framework": "12 ecosystems, CI", "software": "Python, GitHub Pages",
     "lifelong": "30 paths, 6 areas", "modern_software": "Python, GitHub Pages",
     "astronomy": "Python, Markdown",
+    "universal_api": "FastAPI, OAuth", "applied": "Pandas, Polars, SQL",
+    "learning": "Python, JSONL", "spherex": "Tauri 2, Capacitor",
 }
 
 

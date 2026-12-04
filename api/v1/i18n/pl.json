@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "pl",
     "language_name": "Polish",
     "native_name": "Polski",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Patrz strona",
+      "title": "Chodźmy na żywo.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Normalizacja środowisk, laboratoriów Docker / AWS, automatyzacja, obserwacja i prototypy z lokalnym IA.",
+      "title": "Doświadczenie",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(od 2023 r.)",
+      "title": "Przepływy rozwojowe wspierane przez IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Architekt oprogramowania",
+      "title": "Zakres stosowania w praktyce zawodowej",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Weryfikacja funkcjonalna",
+      "title": "Usługi",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Dziedzictwo",
+      "title": "Freelance · Modele współpracy",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Wykrywam sprzęt...",
+      "title": "Centrum zrzutu",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "szacowana poprawa procesów krytycznych i sprawozdawczości.",
+      "title": "Odniesienia do pracy",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Pobierz przód",
+      "title": "Karta prezentacyjna",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Zainstaluj aplikację",
+      "title": "Kontakt",
       "min_level": 0,
       "freelance_hidden": false
     }

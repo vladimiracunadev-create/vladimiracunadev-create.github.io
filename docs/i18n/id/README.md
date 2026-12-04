@@ -14,7 +14,7 @@ Aliran pembangunan dibantu oleh IA - ChatgPT Plus
 
 Antarmuka disiapkan untuk multiple bahasa , tampilan Rekrut / Normal / Dalam / Bantuan , tema terang / gelap dan penyebaran web, PWA dan APK .
 
-Informasi tentang portofolio terbaru sampai ke 2026-11-09, 15:38 (Amerika / Santiago).
+Informasi tentang portofolio terbaru sampai ke 2026-12-04, 11:49 (Amerika / Santiago).
 
 ### Siapa aku secara profesional
 
@@ -342,6 +342,10 @@ Video, daftar, atau YouTube COMPLETE CLAL dengan tanda waktu. Berbisik 100% loka
 
 Kompas Federal yang menghubungkan 30 tur nyata di 6 area dengan peta visual dan portal offline yang dapat diakses; tidak dihitung sebagai program tambahan.
 
+### Proyek Orchestrator Api Universal
+
+Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks horizdos y escrituras con aprobación e idempotencia: Avertar nunca autorize enviar
+
 ### Lab Teknik
 
 ### Lab Dok
@@ -401,6 +405,10 @@ Programa abierto de ingeniería de bases de datos · 74 clases en 15 partes · 2
 ### Framework Ekosistem Labs
 
 Laboratorium kelas komparatif: kontrak executable yang sama, tanpa adaptor, Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, Reavel, Vue, Svote dan yang lainnya. 149 kelas di 12 bagian (70 dibangun, 397 kasus yang diverifikasi dalam CI)
+
+### Analisis Data Terapan Dan Lab Assembly
+
+Laboratorium de análisis aplicado: 14 cuadernos y 20 problems DTPM con Pangas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites excitos
 
 ### IA diterapkan
 
@@ -494,11 +502,19 @@ Psychometrics dan program penilaian
 
 480 kelas, 40 bagian dan 8 tahap produk-produk suci, arsitektur, keamanan, DevOps, SRE, SPEC, IA dan sistem multiagent yang dinyatakan oleh repositori.
 
-### Lihat yang lain
+### Astronomi Ilmu Luar Angkasa Aerospace Engineering Program Pembelajaran
 
-Ilmu pengetahuan dan pendidikan
+Programa integral en español 2.077 clases planificadas
 
-### Repo (GitHub)
+### Mempelajari Tata Data
+
+Dataset multiconocimiento en JSONL con prosedencia, licencia y evaluación + base vectorial lokal (NumPy) 16.386 registros
+
+### Ilmu pengetahuan dan pendidikan
+
+### Lab Genome Manusia
+
+Platform ilmiah dan evolusi untuk genetika molekuler dan genomik (v1.0.0): terverifikasi TypeScript core (urutan, terjemahan, ORF, varian, G -quádruplex), kontrak Hasil Ilmiah, FASTA / GF3 / VCF pembaca ilmiah, CPI, PWA web lab dan permainan pendidikan.
 
 ### Petualangan biola
 
@@ -506,15 +522,13 @@ Petualangan saya dengan App Viokasional untuk mempelajari biola dari usia 10 tah
 
 ⚡ Beberapa proyek portofolio ini dikembangkan dengan aliran yang dibantu oleh IA (Claude Code)
 
+### Ulasan terbaru (mobil)
+
+Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan bintang dan garpu.
+
+### Aktivitas baru-baru ini (diri)
+
 ⬆ komitmen / MRI - GitHub dan GitLab secara langsung.
-
-### Mari kita pergi hidup.
-
-Link publik untuk melihat pengiriman aktual (ketika diterapkan).
-
-### Portfolio Web
-
-Portofolio web dalam 22 bahasa yang dikerahkan di GitHub Pages melalui GitHub Actions. PWA dapat dipasang, Lightthouse 100, 154 PDFs yang dihasilkan oleh pipeline dan JSON i18n API.
 
 [Lihat referensi](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Portofolio web dalam 22 bahasa yang dikerahkan di GitHub Pages melalui GitHub Ac
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Rilis v1.5,0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -647,6 +663,8 @@ Portofolio web dalam 22 bahasa yang dikerahkan di GitHub Pages melalui GitHub Ac
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Portofolio web dalam 22 bahasa yang dikerahkan di GitHub Pages melalui GitHub Ac
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[Lab Genome Manusia](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Ulasan terbaru (mobil)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Lihat situs
+## Mari kita pergi hidup.
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Link publik untuk melihat pengiriman aktual (ketika diterapkan).
+
+### Portfolio Web
+
+Portofolio web dalam 22 bahasa yang dikerahkan di GitHub Pages melalui GitHub Actions. PWA dapat dipasang, Lightthouse 100, 154 PDFs yang dihasilkan oleh pipeline dan JSON i18n API.
 
 ### AWS S3 + GitHub Aksi
 
@@ -734,113 +758,143 @@ Penyebaran terus-menerus dengan bangunan otomatis, SSL dan lingkungan terisolasi
 
 "Pusat" lokal untuk menjelajahi laboratorium secara bertumpukan, kesepakatan untuk wawancara teknis.
 
-### 2025- Saat Ini
+[Lihat situs](https://vladimiracunadev-create.github.io/)
 
-Transition (laboratories + portofolio)
-
-[Lihat demo](https://vladimiracunadev-create.github.io/)
-
-[GitHub Repo](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Lihat demo](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Permintaan utama](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Lihat demo](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Demo dev](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab Repo](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Pengalaman](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Permintaan utama](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Ringkasan oleh tonggak (gunakan "Deep" tampilan untuk rincian).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Demo dev](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Standardisasi lingkungan, laboratorium Docker / AWS, otomatisasi, pengamatan dan prototipe dengan lokal IA.
+## Pengalaman
 
 <!-- portfolio-section:experiencia -->
 
-Dokumentasi reproduksi berdasarkan profil (perekrut, pengembang, dan kasus praktis).
+Ringkasan oleh tonggak (gunakan "Deep" tampilan untuk rincian).
 
-### 14 tahun
+### Transition (laboratories + portofolio)
 
-Yayasan CEIS Marista
+Standardisasi lingkungan, laboratorium Docker / AWS, otomatisasi, pengamatan dan prototipe dengan lokal IA.
 
-- Arsitektur, pengembangan dan operasi platform web pendidikan / psikometric. Optimasi SQL / kinerja. Keamanan operasional: analisis forensik dari serangan, manajemen log dan pengujian dengan OWASP ZAP dan JMeter.
+- Dokumentasi reproduksi berdasarkan profil (perekrut, pengembang, dan kasus praktis).
 
-- Keamanan:
+- Fokus pada praktek: percabangan, PRs, CI / CD, Halaman dan rilis.
 
-### Manajemen dan analisis dari server dan log lingkungan PHP: pembersihan kode dan deteksi aktivitas abnormal dari IP yang tidak diketahui.
+### Yayasan CEIS Marista
 
-System- wide
+Arsitektur, pengembangan dan operasi platform web pendidikan / psikometric. Optimasi SQL / kinerja. Keamanan operasional: analisis forensik dari serangan, manajemen log dan pengujian dengan OWASP ZAP dan JMeter.
 
-- OWASP ZAP (simulasi serangan) dan tes beban dengan
+- Keamanan: Analisis forensik terhadap serverserge pada lebih dari satu kesempatan, menentukan asal, vektor masukan dan jangkauan.
 
-- Apache JMeter
+- Manajemen dan analisis dari server dan log lingkungan PHP: pembersihan kode dan deteksi aktivitas abnormal dari IP yang tidak diketahui.
 
-- Pelatihan keamanan cyber selama wabah dan pembicaraan institusi berikutnya tentang keamanan cyber. Profil Hybrid Bisnis + IT Pelatihan teknis dalam manajemen bisnis: proses, efisiensi, pemasaran dan pengukuran. .
+- System- wide OWASP ZAP (simulasi serangan) dan tes beban dengan Apache JMeter .
 
-- Aliran pembangunan dibantu oleh IA
+- Pelatihan keamanan cyber selama wabah dan pembicaraan institusi berikutnya tentang keamanan cyber.
 
-### Perkakas dalam penggunaan aktif
+Surat keterangan pengalaman (30 November 2026) · Fundación CEIS Orientación
 
-CATGPT Plus
+Jabatan yang diterangkan: Analis dan Pengembang Pemrograman, 1 Mei 2011 – 30 Oktober 2025.
 
-## (sejak 2023)
+- Penggalian kebutuhan, analisis, perancangan, pemrograman, pengujian, implementasi, dokumentasi, dan pemeliharaan aplikasi web serta sistem lembaga.
+
+- Pengembangan, pembaruan, dan dukungan platform PCA (asesmen pembelajaran) dan Baterai Tes Psikoedukasi (Batería Online).
+
+- Perancangan dan pengelolaan basis data relasional, prosedur tersimpan, kueri, integritas data, dan optimasi kinerja.
+
+- Impor, migrasi, pembersihan, dan validasi data; otomatisasi proses pengumpulan, pengolahan, dan konsolidasi informasi.
+
+- Pengembangan laporan PDF dan Excel berisi indikator, persentil, dan hasil menurut kelas, jenjang, dan sekolah.
+
+- Modernisasi sistem yang ada, pembaruan PHP, pustaka, dan komponen web; optimasi kode dan waktu respons.
+
+- Implementasi aplikasi web progresif (PWA), penyimpanan lokal, serta mekanisme operasi luring dan sinkronisasi.
+
+- Administrasi teknis layanan web, analisis log Apache dan PHP, diagnosis insiden, dan kesinambungan operasional.
+
+- Validasi masukan, kontrol keamanan, analisis insiden, serta uji kerentanan dan kinerja dengan OWASP ZAP dan Apache JMeter.
+
+- Pemeliharaan situs web lembaga dan dukungan pengiriman surel massal, termasuk otomatisasi pengiriman.
+
+- Dukungan teknis dan fungsional bagi tim Yayasan dan pengguna di sekolah; koordinasi kebutuhan dan pemecahan masalah.
+
+- Adaptasi dan digitalisasi layanan pendidikan selama pandemi, turut mendukung peralihan dari tatap muka ke daring.
+
+### Bisnis + IT
+
+Pelatihan teknis dalam manajemen bisnis: proses, efisiensi, pemasaran dan pengukuran.
+
+[Surat Keterangan Pengalaman CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Aliran pembangunan dibantu oleh IA
 
 <!-- portfolio-section:flujo-ia -->
 
-analisis, arsitektur, iterasi dan dokumentasi
+Saya menggunakan alat-alat IA sebagai pemercepat teknis nyata dalam proyek-proyek, bukan sebagai pengganti untuk kriteria sendiri.
 
-### Codex
+### Perkakas dalam penggunaan aktif
 
-- pembuatan kode dan refaktorisasi Kode Claude · Ulasan arsitektur, implementasi dan dokumentasi teknis
+- CATGPT Plus (sejak 2023) · analisis, arsitektur, iterasi dan dokumentasi
+
+- Codex · pembuatan kode dan refaktorisasi
+
+- Kode Claude · Ulasan arsitektur, implementasi dan dokumentasi teknis
 
 - Antigravity · percepatan dari pengembangan dan arus otomatisasi
 
 - Kode VS / OpenCode · lingkungan pengembangan dengan bantuan terintegrasi IA
 
-- Dimana aku menerapkan IA dalam aliran · Analisis teknis dan arsitektur
+### Dimana aku menerapkan IA dalam aliran
 
-- Desain Solusi dan validasi keputusan · Implikasi, menata ulang dan pengujian
+- Analisis teknis dan arsitektur
 
-### Dokumentasi teknis dan profil
+- Desain Solusi dan validasi keputusan
+
+- Implikasi, menata ulang dan pengujian
+
+- Dokumentasi teknis dan profil
 
 - Percepatan projek dan iterasi repositori
 
-- "Saya menggabungkan kriteria teknis saya sendiri, validasi manusia dan arah arsitektur.
+"Saya menggabungkan kriteria teknis saya sendiri, validasi manusia dan arah arsitektur.
 
-- Ruang lingkup profesional yang sebenarnya
-
-- Clear Hierarchy: identitas utama pertama, kemudian ekspansi alam, jangkauan komplementer di akhir.
-
-- 🎯 Identitas utama
-
-Arsitek Solusi
-
-## Arsitek Perangkat Lunak
+## Ruang lingkup profesional yang sebenarnya
 
 <!-- portfolio-section:roles -->
 
-Arsitek Modernisasi Legacy
+Clear Hierarchy: identitas utama pertama, kemudian ekspansi alam, jangkauan komplementer di akhir.
 
-### Pengembang Senior-Stack
+### 🎯 Identitas utama
+
+16 tahun arsitektur, pengembangan dan operasi platform nyata. Modernisasi progresif tanpa operasi pemotongan, integrasi sistem, proses otomatisasi dan diterapkan IA - dengan kriteria teknis dan validasi manusia.
+
+### ↗ Ekspansi alami - biaya saya bisa berasumsi dengan kekuatan
+
+didukung oleh pengalaman langsung, diverifikasi proyek dan IA- bantuan aliran.
+
+### Líder Tecnológico / Tech Lead
 
 Arah proyek teknis, definisi arsitektur, ulasan dari keputusan kritis, fasilitas, modernisasi sistem dan koneksi yang ada antara tujuan bisnis dan solusi teknologi berkelanjutan.
 
-### Direktorat Teknis
+### Insinyur AI Orchestra
 
-Standar teknis
+Desain sistem genik dengan LangGraph, FastAPI dan MCP.
 
-### Kelangsungan operasional
+### Insinyur Audisi AI
 
-Insinyur AI Orchestra
+Audisi arus n8n, Python dan realistrator yang tangguh.
 
-### MCP
+### Insinyur Solusi
 
-Insinyur Audisi AI
-
-### Grafana
-
-Insinyur Solusi
+Kami memberi dan Poc nyata, komunikasi teknis - bisnis, persyaratan dan arsitektur yang diorientasi pelanggan.
 
 ### Pembangun Produk Teknis
 
@@ -858,29 +912,29 @@ Operasi, kelanjutan dan evolusi dari platform dengan fokus pada pengurangan gese
 
 445 + jam diberikan sebagai raporteur teknis (2003-2004): pemrograman web, HTML / CSS, Office and hardware. Gelar Universitas pada lingkungan pendidikan web untuk anak-anak dengan Down Syndrome (catatan 6.7). Input dalam Computing dan Informatik (UTA) + 16 tahun mengoperasi platform evaluasi pendidikan nyata.
 
-### Platform pendidikan
+### 🧭 Kepemimpinan teknologi macam apa yang kutawarkan.
 
-🧭 Kepemimpinan teknologi macam apa yang kutawarkan.
+- Praktis kepemimpinan teknis, bukan hanya administratif.
 
-### Hapus dokumentasi untuk tim, perekrut, dan kelanjutan.
+- Keputusan berdasarkan pengalaman produksi yang sebenarnya.
+
+- Modernisasi Gradual tanpa interupsi operasi.
+
+- Hapus dokumentasi untuk tim, perekrut, dan kelanjutan.
 
 - IA sebagai penguat teknis, bukan sebagai pengganti untuk kriteria profesional.
 
 - Pendekatan dengan stabilitas, keberlanjutan, keamanan dan pengurangan utang teknis.
 
-- ⚙️ Skup tambahan
+### ⚙️ Skup tambahan
 
-- Ekstensi logis dari profil. Saya mengambil peran ini ketika konteks atau projek memerlukannya, bukan sebagai identitas utama.
+Ekstensi logis dari profil. Saya mengambil peran ini ketika konteks atau projek memerlukannya, bukan sebagai identitas utama.
 
-- Insinyur Platform
+### ✅ Mengapa aku bisa mengambil jarak ini
 
-- DevOps / Cic- CD Engineer
+- Kepemimpinan teknologi — Pemandu teknis untuk peralatan, definisi standar, ulasan resiko dan mengikuti dalam keputusan kritis.
 
-### Cloud / AWS Engineer
-
-Rapporteur Teknis
-
-### — Desain dan evolusi sistem dari akar ke produksi.
+- Desain solusi — Desain dan evolusi sistem dari akar ke produksi.
 
 - Modernisasi Hukum — 16 tahun dengan sistem yang diwariskan tanpa operasi pemotongan.
 
@@ -896,188 +950,188 @@ Rapporteur Teknis
 
 - Kolaborasi dan dokumentasi — DC menurut profil, RECRUITER.md, bukti diverifikasi dalam repos.
 
-- 🔗 Peran terkait dengan konteks Dibatalkan oleh tipe proyek, perusahaan atau kebutuhan khusus.
+### 🔗 Peran terkait dengan konteks
 
-- Pengembang Agen AI Prompt Engineer
+Dibatalkan oleh tipe proyek, perusahaan atau kebutuhan khusus.
 
-### Pembangun Produk GenAI
-
-Kepala Adopsi Automatisasi / AI
-
-## Verifikasi fungsional
+## Layanan
 
 <!-- portfolio-section:servicios -->
 
-Audit teknis
+Intervensi dalam beberapa tahap selaras dengan arsitektur yang nyata, modernisasi dan evolusi teknis yang berkelanjutan.
 
-### Membersihkan dan pemulihan
+### Audit kode yang dihasilkan oleh IA
 
-Pemerintah IA
+Pemeriksaan fungsional, audit teknis, ijin utang teknis dan pengurangan, dan pemerintahan IA bagi tim yang telah dikembangkan dengan asisten dan agen.
 
-### CI / CD
+### Modernisasi Sistem Legacy
 
-QA
+Refactor Progresif, migrasi warisan PHP / stop, CI / CD, pengujian otomatis dan penyebaran aman tanpa operasi pemotongan.
 
-### Ketahanan
+### Autoasi Proses dan Workflow
 
-Integrasi dari Diapan IA
+Desain dan implementasi otomatis mengalir dengan n8n, Python dan realistrator yang tangguh. Circuit Breaker, Idempotabilitas dan observabilitas disertakan.
 
-### Olama
+### Integrasi dari Diapan IA
 
-FastAPI
+Inkorporasi agen, LLM dan IA- membantu mengalir ke produk dan proses yang nyata.
 
-### ODIC
+### Cloud Architecture, CI / CD dan Observbility
 
-Lambda / SAM
+AWS (ECS / EKS, Lambda / SAM, DynamoDB, Cogito, EventBridge / SQS / SNS, CloudWatch / X- Ray, S3 / CloudFrond), Terraform, OIDC, FinOps, GitHub / GitLab CI dan Prometheus / Grafana.
 
-### Cepat menang
+### Diagnosis Teknis dan Rencana Evolusi
 
-Pemulihan
+Penilaian yang komprehensif: resiko, utang teknis, kinerja, biaya dan peta jalan prioritas dengan kemenangan cepat dapat dibuat.
 
-[Reaktor](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Lihat layanan penuh](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Warisan
+## Pemulihan
 
 <!-- portfolio-section:modalidades -->
 
-Integrasiunit-format
+Saya bekerja dalam format fleksibel sesuai dengan masalah, kritik, lingkup dan tingkat keterlibatan yang diperlukan.
 
-### Automatisasi
+### Proyek terputus
 
-Kantong dukungan / jam ahli
+Untuk modernisasi, integrasi, otomatisasi spesifik, peningkatan kritis atau pengantaran beton.
 
-### Dukungan Senior
+### Kantong dukungan / jam ahli
 
-Bantuan bulanan
+Bagi tim yang perlu mempercepat keputusan teknis, membuka arsitektur, implementasi validasi atau memecahkan bottlenecks.
 
-### Observasi
+### Bantuan bulanan
 
-Diagnosis + peta jalan
+Untuk evolusi yang berkelanjutan, dukungan senior, peta jalan teknis, peningkatan operasional dan progresif.
 
-### Cepat menang
+### Diagnosis + peta jalan
 
-Kolaborasi teknis-komersial
+Untuk memesan konteks, mengidentifikasi risiko, memprioritaskan keputusan dan mendefinisikan strategi implementasi realistis.
 
-### Pemegang barang
+### Kolaborasi teknis-komersial
 
-Modernisasi, penyelamatan dan diterapkan IA
+Untuk mendukung percakapan dengan pelanggan atau pemegang saham, menerjemahkan persyaratan untuk solusi yang layak dan menemani predata atau definisi teknis.
 
-### IA diterapkan
+### Modernisasi, penyelamatan dan diterapkan IA
 
-Bagaimana saya mendefinisikan modalitas yang sesuai
+Dukungan ketika ada sistem yang rapuh, operasi hidup, otomatisasi yang tertunda, keputusan arsitektur, awan / Cic @ - @ CD, pengamatan atau pengadotangan pragmatis dari IA.
 
-### Diduga tingkat kepemimpinan
+### Bagaimana saya mendefinisikan modalitas yang sesuai
 
-Mari kita bicara tentang ruang lingkup.
+Dalam praktek, penemuan terpisah, arsitektur, eksekusi, pengujian, dokumentasi, koordinasi dan dukungan selanjutnya. Jika urutan mencampurkan beberapa lapisan, saya memesan dalam fase atau kapasitas bulanan untuk menghindari difusi ekspetasi.
 
-### Pusat Pengosongan
+### Tidak ada tingkat tetap yang diterbitkan
 
-Akses versi asli dan dokumen profesional publik.
+Saya tidak menerbitkan tingkat tetap karena setiap intervensi berubah sesuai dengan kompleksitas, resiko, mendesak dan tingkat keterlibatan.
 
-Mode cerdas
+¿Proyek, dukungan ahli atau kolaborasi tepat waktu? Kita mendiskusikan konteks dan meninjau format kerja terbaik.
 
-[Disarankan](https://vladimiracunadev-create.github.io/#contacto)
+[Mari kita bicara tentang ruang lingkup.](https://vladimiracunadev-create.github.io/#contacto)
 
-## Mendeteksi peralatan...
+## Pusat Pengosongan
 
 <!-- portfolio-section:descargas -->
 
-Pilihan manual
+Akses versi asli dan dokumen profesional publik.
 
-### Android (APK)
+### Disarankan
 
-Pasang PWA
+Mendeteksi peralatan...
 
-### Peralatan publik
+### Versi lain
 
-Buku kehidupan
+Gunakan link ini jika deteksi otomatis tidak cocok dengan perangkat Anda.
 
-### CV ATS
+### Dokumen PDF
 
-Berkas teknis
+Selektor bahasa mengubah setiap download ke PDF ekuivalen dalam bahasa aktif.
 
-bots.txt
+Catatan yang valid adalah dokumen dukungan yang dikeluarkan oleh profesional, bukan oleh Fundación CEIS Marista. Ini adalah perubahan tekstualisasikan otoritas pada tahun 2026 dan harus ditinjau bersama dengan surat rekomendasi sejarah.
 
-sitemap.xml
+Pernyataan prestasi dikeluarkan secara terpisah untuk merangkum hasil yang dapat diamati dan memfasilitasi validasi eksternal tanpa mengganti CV atau portofolio.
 
-llm.txt
+Sheet Hidup adalah dokumen generik: format klasik dan lengkap, tanpa diarahkan ke muatan spesifik. Ini melayani proses seleksi, bahkan jika posting memiliki nama yang tidak biasa.
 
-### Berkas discovery di akar situs (SEO + IA).
+### Berkas teknis
 
-Naik
+Berkas discovery di akar situs (SEO + IA).
 
-[Dokumen PDF](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[Surat Rekomendasi](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Portfolio](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[Catatan Watch CEIS](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Buku kehidupan](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Deklarasi Pencapaian](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[CV Rekursi](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[Selektor bahasa mengubah setiap download ke PDF ekuivalen dalam bahasa aktif.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[Catatan yang valid adalah dokumen dukungan yang dikeluarkan oleh profesional, bukan oleh Fundación CEIS Marista. Ini adalah perubahan tekstualisasikan otoritas pada tahun 2026 dan harus ditinjau bersama dengan surat rekomendasi sejarah.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[Surat Rekomendasi](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[Pernyataan prestasi dikeluarkan secara terpisah untuk merangkum hasil yang dapat diamati dan memfasilitasi validasi eksternal tanpa mengganti CV atau portofolio.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[Catatan Watch CEIS](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[Sheet Hidup adalah dokumen generik: format klasik dan lengkap, tanpa diarahkan ke muatan spesifik. Ini melayani proses seleksi, bahkan jika posting memiliki nama yang tidak biasa.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Surat Keterangan Pengalaman CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[Referensi Buruh](https://vladimiracunadev-create.github.io/robots.txt)
+[Cek Larangan Kerja](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[Untuk proyek institusional, validasi dilakukan melalui referensi.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Deklarasi Pencapaian](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Pencapaian dan validasi](https://vladimiracunadev-create.github.io/llm.txt)
+[bots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## diperkirakan peningkatan dalam proses kritis dan pelaporan.
+[sitemap.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## Referensi Buruh
 
 <!-- portfolio-section:referencias -->
 
-Reduksi dekat dengan
+Untuk proyek institusional, validasi dilakukan melalui referensi.
 
-### dalam gesekan operasional dan dukungan atas Baterai Online.
+### Pencapaian dan validasi
 
-- Perkiraan optimasi dari 80% dalam basis data dan komponen kode.
+- Naik 80% diperkirakan peningkatan dalam proses kritis dan pelaporan.
 
-- Simultane- ke 90% 5 front
+- Reduksi dekat dengan 90% dalam gesekan operasional dan dukungan atas Baterai Online.
 
-- bekerja di periode tertentu. 45% Angka-angka ini disajikan dalam pernyataan formal yang dikeluarkan oleh profesional, dengan referensi eksternal untuk memvalidasi konteks kerja dan lingkup umum.
+- Perkiraan optimasi dari 45% dalam basis data dan komponen kode.
 
-- Lihat pernyataan Jean Claude Dupry Kepala langsung terakhir
+- Simultane- ke 5 front bekerja di periode tertentu.
 
-Sel
+Angka-angka ini disajikan dalam pernyataan formal yang dikeluarkan oleh profesional, dengan referensi eksternal untuk memvalidasi konteks kerja dan lingkup umum.
 
-### Kartu presentasi · Simpan data profesional saya atau bagikan portofolio ini menggunakan kode QR. Sebaliknya rangkum area layanan saya: aplikasi web, arsitektur awan, data, APIs, IA, otomatisasi dan keamanan cyber.
+### Jean Claude Dupry · Kepala langsung terakhir
 
-Depan : +56 9 9415 6984
+Sel : +56 9 9415 6984
 
-Kebalikan
+Saya bisa mengirim ringkasan tertulis dan contoh dampak jika Anda membutuhkannya.
 
-[Saya bisa mengirim ringkasan tertulis dan contoh dampak jika Anda membutuhkannya.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Lihat pernyataan](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Unduh Depan
+## Kartu presentasi
 
 <!-- portfolio-section:tarjeta -->
 
-Unduh terbalik
+Simpan data profesional saya atau bagikan portofolio ini menggunakan kode QR. Sebaliknya rangkum area layanan saya: aplikasi web, arsitektur awan, data, APIs, IA, otomatisasi dan keamanan cyber.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[Surel](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Unduh Depan](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev @ gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Unduh terbalik](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## Pasang App
+## Kontak
 
 <!-- portfolio-section:contacto -->
 
-Salin Surel
+¿Modernisasi, otomatisasi, arsitektur atau integrasi terapan IA? tulis padaku.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Tersedia untuk dengan cepat mengintegrasikan diri menjadi tim teknis dan komunitas melalui saluran kolaboratif seperti Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev @ gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[Dibuat dengan HTML + CSS + JS.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[Audit kode AI](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

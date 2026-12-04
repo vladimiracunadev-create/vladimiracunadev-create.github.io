@@ -14,7 +14,7 @@ Flux de développement assisté par IA - ChatGPT Plus · Claude Code · Antigrav
 
 Interface préparée pour plusieurs langues , vue Reclue / Normal / Deep / Freelance , thème lumière / foncé et déploiement Web, PWA et APK .
 
-Informations sur le portefeuille actualisé jusqu'à la date de la 2026-11-09, 15:38 (Amérique / Santiago).
+Informations sur le portefeuille actualisé jusqu'à la date de la 2026-12-04, 11:49 (Amérique / Santiago).
 
 ### Qui suis-je professionnellement
 
@@ -342,6 +342,10 @@ Une vidéo, une liste ou un texte de YouTube COMPLET CANAL → avec des marques 
 
 Boussole fédérale qui relie 30 visites réelles dans 6 zones avec des cartes visuelles et un portail hors ligne accessible; il n'est pas compté comme un programme supplémentaire.
 
+### Universal Api Orchestrator · Projet
+
+Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+
 ### Laboratoires d'ingénierie
 
 ### Docker Labs · Infra Hub
@@ -401,6 +405,10 @@ Programme d'ingénierie de base de données ouverte · 74 classes en 15 parties 
 ### Cadre de travail des laboratoires des écosystèmes · Projet
 
 Laboratoire de classe comparé : même contrat exécutable, sans adaptateurs, contre Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte et plus. 149 classes en 12 parties (70 construites, 397 cas vérifiés en CI) · 210 sources avec ISBN / DOI · sécurité, données, interface
+
+### Applied Data Analysis And Assessment Lab · Projet
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### IA appliquée
 
@@ -494,11 +502,19 @@ Programme de psychométrie et d'évaluation · 5 instruments · 344 éléments �
 
 480 classes, 40 pièces et 8 étapes · fondations → produit, architecture, sécurité, DevOps, SRE, SPEC, IA et systèmes multiactifs · état éditorial déclaré par le dépôt.
 
-### Voir les autres
+### Astronomy Astrophysics Space Sciences Aerospace Engineering Learning Program · Projet
 
-Science et éducation
+Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas
 
-### Dépôt (GitHub)
+### Learning Path Datasets · Projet
+
+Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+
+
+### Science et éducation
+
+### Laboratoires de génome humain
+
+Plateforme scientifique évolutive et reproductible pour la génétique moléculaire et génomique (v1.0.0): noyau de type script vérifiable (séquences, traduction, ORF, variantes, G-quádruplex), contrats de résultats scientifiques, FASTA / GF3 / VCF lecteurs, scientifique CLI, laboratoire web PWA et jeu éducatif.
 
 ### Aventure violon · Projet
 
@@ -506,15 +522,13 @@ Mon aventure avec le violon · App pédagogique pour apprendre le violon à part
 
 ⚡ Plusieurs projets de ce portefeuille ont été développés avec le flux assisté par l'IA (Claude Code · ChatGPT Plus · Antigravity) combiné avec la validation technique et la direction architecturale.
 
+### Revues récentes (voiture)
+
+Il est chargé à partir des API publiques de GitHub et GitLab (ordonné par mise à jour). Il montre les étoiles et les fourchettes.
+
+### Activité récente (auto)
+
 ⬆ engagements · hs / MRs · sorties - GitHub et GitLab en temps réel.
-
-### Allons vivre.
-
-Liens publics pour voir les déploiements réels (le cas échéant).
-
-### Portfolio Web · Pages GitHub
-
-Portefeuille Web en 22 langues déployées dans les pages GitHub via les actions GitHub. PWA peut être installé, Lightthouse 100, 154 PDF générés par pipeline et API JSON i18n.
 
 [Voir référence](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Portefeuille Web en 22 langues déployées dans les pages GitHub via les actions
 
 [Dépôt (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Sortie v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -646,7 +662,9 @@ Portefeuille Web en 22 langues déployées dans les pages GitHub via les actions
 
 [Dépôt (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
-[Dépôt (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Dépôt (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Portefeuille Web en 22 langues déployées dans les pages GitHub via les actions
 
 [Dépôt (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[Laboratoires de génome humain](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Dépôt (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Revues récentes (voiture)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Dépôt (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Voir site
+## Allons vivre.
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Liens publics pour voir les déploiements réels (le cas échéant).
+
+### Portfolio Web · Pages GitHub
+
+Portefeuille Web en 22 langues déployées dans les pages GitHub via les actions GitHub. PWA peut être installé, Lightthouse 100, 154 PDF générés par pipeline et API JSON i18n.
 
 ### Actions AWS S3 + GitHub
 
@@ -734,113 +758,143 @@ Déploiement continu avec construction automatique, SSL et environnements isolé
 
 Un « hub » local pour explorer les laboratoires par pile. Idéal pour les entretiens techniques.
 
-### 2025-Actuel
+[Voir site](https://vladimiracunadev-create.github.io/)
 
-Transition (laboratoires + portefeuille)
-
-[Voir la démo](https://vladimiracunadev-create.github.io/)
-
-[Dépôt GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Voir la démo](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[Dépôt GitLab](https://github.com/vladimiracunadev-create/proyectos-aws)
+[Dépôt GitHub](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Demande principale](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Voir la démo](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Démo dev](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[Dépôt GitLab](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Expérience](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Demande principale](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Sommaire par étapes (pour plus de détails, utilisez la vue « Deep »).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Démo dev](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Normalisation des environnements, laboratoires Docker / AWS, automatisation, observabilité et prototypes avec IA local.
+## Expérience
 
 <!-- portfolio-section:experiencia -->
 
-Documentation reproductible par profil (recruteur, développeur et cas pratiques).
+Sommaire par étapes (pour plus de détails, utilisez la vue « Deep »).
 
-### 14 ans
+### Transition (laboratoires + portefeuille)
 
-Fondation Mariste CEIS
+Normalisation des environnements, laboratoires Docker / AWS, automatisation, observabilité et prototypes avec IA local.
 
-- Architecture, développement et fonctionnement de plateformes web éducatives / psychométriques. Optimisation SQL / performance. Sécurité opérationnelle: analyse médico-légale des attaques, gestion du log et des tests avec OWASP ZAP et JMeter.
+- Documentation reproductible par profil (recruteur, développeur et cas pratiques).
 
-- Sécurité :
+- Se concentrer sur la pratique : directions générales, PR, IC / CD, Pages et versions.
 
-### Gestion et analyse des logs du serveur et de l'environnement PHP : débogage de code et détection d'activité anormale provenant d'IP inconnues.
+### Fondation Mariste CEIS
 
-Renforcement du système avec
+Architecture, développement et fonctionnement de plateformes web éducatives / psychométriques. Optimisation SQL / performance. Sécurité opérationnelle: analyse médico-légale des attaques, gestion du log et des tests avec OWASP ZAP et JMeter.
 
-- OWASPZAP (simulation d'attaque) et tests de charge avec
+- Sécurité : analyse médico-légale des attaques de serveurs à plus d'une occasion, déterminant l'origine, le vecteur d'entrée et la portée.
 
-- Apache JMeter
+- Gestion et analyse des logs du serveur et de l'environnement PHP : débogage de code et détection d'activité anormale provenant d'IP inconnues.
 
-- Formation sur la cybersécurité pendant la pandémie et discussions institutionnelles ultérieures sur la cybersécurité. Profil hybride Entreprises + TI Formation technique en gestion d'entreprise: processus, efficacité, marketing et mesure. .
+- Renforcement du système avec OWASPZAP (simulation d'attaque) et tests de charge avec Apache JMeter .
 
-- Flux de développement assistés par l'AI
+- Formation sur la cybersécurité pendant la pandémie et discussions institutionnelles ultérieures sur la cybersécurité.
 
-### Outils en usage actif
+Certificat d'expérience (30 novembre 2026) · Fundación CEIS Orientación
 
-ChatGPT Plus
+Poste certifié : Analyste et Développeur en programmation, du 1er mai 2011 au 30 octobre 2025.
 
-## (depuis 2023)
+- Recueil des besoins, analyse, conception, programmation, tests, mise en œuvre, documentation et maintenance d'applications web et de systèmes institutionnels.
+
+- Développement, mise à jour et assistance des plateformes PCA (évaluations des apprentissages) et des Batteries psychoéducatives (Batería Online).
+
+- Conception et gestion de bases de données relationnelles, procédures stockées, requêtes, intégrité des données et optimisation des performances.
+
+- Import, migration, nettoyage et validation des données ; automatisation des processus de saisie, de traitement et de consolidation de l'information.
+
+- Développement de rapports PDF et Excel avec indicateurs, percentiles et résultats par classe, niveau et établissement.
+
+- Modernisation des systèmes existants, mise à niveau de PHP, des bibliothèques et des composants web ; optimisation du code et des temps de réponse.
+
+- Mise en œuvre d'applications web progressives (PWA), stockage local et mécanismes de fonctionnement hors ligne et de synchronisation.
+
+- Administration technique des services web, analyse des journaux Apache et PHP, diagnostic des incidents et continuité d'exploitation.
+
+- Validation des saisies, contrôles de sécurité, analyse d'incidents et tests de vulnérabilité et de performance avec OWASP ZAP et Apache JMeter.
+
+- Maintenance du site web institutionnel et soutien aux communications de masse par courriel, y compris l'automatisation des envois.
+
+- Assistance technique et fonctionnelle aux équipes de la Fondation et aux utilisateurs des établissements scolaires ; coordination des besoins et résolution des problèmes.
+
+- Adaptation et numérisation des services éducatifs pendant la pandémie, contribuant à leur transition du présentiel vers l'enseignement en ligne.
+
+### Entreprises + TI
+
+Formation technique en gestion d'entreprise: processus, efficacité, marketing et mesure.
+
+[Certificat d'Expérience CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Flux de développement assistés par l'AI
 
 <!-- portfolio-section:flujo-ia -->
 
-analyse, architecture, itération et documentation
+J'utilise les outils IA comme accélérateurs techniques réels dans les projets, et non comme substituts au propre critère.
 
-### Codex
+### Outils en usage actif
 
-- génération de code et refactorisation Claude Code · Examen, mise en œuvre et documentation technique
+- ChatGPT Plus (depuis 2023) · analyse, architecture, itération et documentation
+
+- Codex · génération de code et refactorisation
+
+- Claude Code · Examen, mise en œuvre et documentation technique
 
 - Antigravité · accélération des flux de développement et d'automatisation
 
 - VSCode/OpenCode · environnement de développement avec une assistance intégrée aux fins de l ' évaluation
 
-- Lorsque j'applique IA dans le flux · Diagnostic technique et analyse de l'architecture
+### Lorsque j'applique IA dans le flux
 
-- Conception de la solution et validation de la décision · Mise en œuvre, refactorisation et essais
+- Diagnostic technique et analyse de l'architecture
 
-### Documentation technique et profil
+- Conception de la solution et validation de la décision
+
+- Mise en œuvre, refactorisation et essais
+
+- Documentation technique et profil
 
 - Accélération du projet et itération du dépôt
 
-- "Je combine des critères techniques propres, la validation humaine et la direction architecturale. L'IA amplifie la capacité, la vitesse et la portée technique - il ne remplace pas l'expérience. "
+"Je combine des critères techniques propres, la validation humaine et la direction architecturale. L'IA amplifie la capacité, la vitesse et la portée technique - il ne remplace pas l'expérience. "
 
-- Champ d'application professionnel réel
-
-- Hiérarchie claire : première identité principale, puis expansion naturelle, portée complémentaire à la fin.
-
-- 🎯 Identité principale
-
-Architecte de solutions
-
-## Architecte logiciel
+## Champ d'application professionnel réel
 
 <!-- portfolio-section:roles -->
 
-Architecte de modernisation héritée
+Hiérarchie claire : première identité principale, puis expansion naturelle, portée complémentaire à la fin.
 
-### Développeur Full-Stack Sénior
+### 🎯 Identité principale
+
+16 ans + d'architecture, de développement et de fonctionnement de plates-formes réelles. Modernisation progressive sans opération de coupe, intégration de systèmes, automatisation des processus et application IA - avec critère technique et validation humaine.
+
+### ↗ Dilatation naturelle - charges que je peux assumer avec force
+
+avec l'expérience directe, des projets vérifiables et des flux assistés par l'IV.
+
+### Leader Technologique / Tech Lead
 
 Direction technique du projet, définition de l'architecture, examen des décisions critiques, accompagnement de l'équipement, modernisation des systèmes existants et connexion entre les objectifs opérationnels et les solutions technologiques durables.
 
-### Direction technique
+### Ingénieur en orchestration IA
 
-Normes techniques
+Conception de systèmes agéniques avec LangGraph, FastAPI et MCP. Agents avec état, voies conditionnelles et résilience.
 
-### Continuité opérationnelle
+### Ingénieur en automatisation IA
 
-Ingénieur en orchestration IA
+Automatisation des flux avec n8n, Python et orchestres résilients. Disjoncteur, Idempotence et observabilité.
 
-### MCP
+### Ingénieur Solutions
 
-Ingénieur en automatisation IA
-
-### Grafana
-
-Ingénieur Solutions
+Nous donnons et poc. de vraies communications techniques - affaires, exigences et l'architecture orientée client.
 
 ### Constructeur de produits techniques
 
@@ -858,29 +912,29 @@ Fonctionnement, continuité et évolution des plates-formes, en mettant l'accent
 
 445 heures + données en tant que rapporteur technique (2003-2004, 2011): programmation web, HTML / CSS, Bureau et matériel. Diplôme universitaire sur l'environnement éducatif web pour les enfants atteints de syndrome de Down (note 6.7). Ing. en Informatique et Informatique (UTA) + 16 ans d'exploitation de véritables plates-formes d'évaluation éducative.
 
-### Plates-formes éducatives
+### 🧭 Quel genre de leadership technologique je vous offre
 
-🧭 Quel genre de leadership technologique je vous offre
+- Un leadership technique pratique, pas seulement administratif.
 
-### Documentation claire pour les équipes, les recruteurs et la continuité.
+- Décisions fondées sur l'expérience réelle de production.
+
+- Modernisation progressive sans interruption de fonctionnement.
+
+- Documentation claire pour les équipes, les recruteurs et la continuité.
 
 - IA comme amplificateur technique, pas comme un substitut au critère professionnel.
 
 - Enfoque en estabilidad, mantenibilidad, seguridad y reducción de deuda técnica.
 
-- ⚙️ Champ d'application supplémentaire
+### ⚙️ Champ d'application supplémentaire
 
-- L'extension logique du profil. Je prends ces rôles lorsque le contexte ou le projet l'exige, pas comme une identité principale.
+L'extension logique du profil. Je prends ces rôles lorsque le contexte ou le projet l'exige, pas comme une identité principale.
 
-- Ingénieur Plateforme
+### ✅ Pourquoi je peux prendre cette gamme
 
-- Ingénieur DevOps / CI-CD
+- Leadership technologique — Guide technique des équipements, définition des normes, revue des risques et accompagnement dans les décisions critiques.
 
-### Ingénieur Cloud/AWS
-
-Rapporteur technique
-
-### — Conception et évolution de systèmes de la racine à la production.
+- Architecture des solutions — Conception et évolution de systèmes de la racine à la production.
 
 - Modernisation héritée — Plus de 16 ans d'expérience avec des systèmes existants sans opération de découpe.
 
@@ -896,188 +950,188 @@ Rapporteur technique
 
 - Collaboration et documentation — Documents par profil, RECRUITER.md, preuves vérifiables dans les dépôts.
 
-- 🔗 Rôles connexes par contexte Abordable par type de projet, entreprise ou besoin spécifique.
+### 🔗 Rôles connexes par contexte
 
-- Développeur d'agents IA Ingénieur rapide
+Abordable par type de projet, entreprise ou besoin spécifique.
 
-### Générateur de produits GenAI
-
-Responsable de l'automatisation / adoption de l'IA
-
-## Vérification fonctionnelle
+## Services
 
 <!-- portfolio-section:servicios -->
 
-Vérification technique
+Interventions en étapes alignées sur l'architecture réelle, la modernisation et l'évolution technique durable.
 
-### Nettoyage et récupération
+### Audit de code généré par l'IV
 
-Gouvernance de l'IV
+Vérification fonctionnelle, audit technique, allègement et réduction de la dette technique et gouvernance de l'IV pour les équipes déjà développées avec des assistants et des agents.
 
-### CI/CD
+### Modernisation des systèmes hérités
 
-Assurance qualité
+Refactor progressif, PHP / arrêt de la migration de l'héritage, CI / CD, tests automatisés et déploiement sûr sans opération de coupe.
 
-### Résilience
+### Automatisation des processus et des flux de travail
 
-Intégration de l'IA appliquée
+Conception et mise en œuvre de flux automatisés avec n8n, Python et orchestres résilients. Disjoncteur, Idempotency et observabilité inclus.
 
-### Ollama
+### Intégration de l'IA appliquée
 
-API rapide
+L'incorporation d'agents, de LLM et d'IA se fait dans des produits et des procédés réels. LangGraph, MCP, Olama et FastAPI.
 
-### OIDC
+### Architecture Cloud, CI / CD et Observabilité
 
-Lambda/SAM
+AWS (ECS / EKS, Lambda / SAM, DynamoDB, Cognito, EventBridge / SQS / SNS, CloudWatch / X-Ray, S3 / CloudFront), Terraform, OIDC, FinOps, GitHub / GitLab CI et Prometheus / Grafana.
 
-### Gains rapides
+### Diagnostic technique et plan évolutif
 
-Libre circulation · Modalités de collaboration
+Évaluation globale : risques, dette technique, performance, coûts et feuille de route prioritaire avec gains rapides peuvent être faits.
 
-[Refactoriser](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Voir le service complet](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Héritage
+## Libre circulation · Modalités de collaboration
 
 <!-- portfolio-section:modalidades -->
 
-Intégrations
+Je travaille dans des formats flexibles en fonction du problème, de la criticité, de la portée et du niveau d'implication requis.
 
-### Automatisation
+### Projet coupé
 
-Support expert / sac d'heure
+Pour une modernisation, une intégration, une automatisation spécifique, une amélioration critique ou des produits concrets en temps opportun.
 
-### Appui de haut niveau
+### Support expert / sac d'heure
 
-Assistance mensuelle
+Pour les équipes qui doivent accélérer les décisions techniques, déverrouiller l'architecture, valider les implémentations ou résoudre les goulets d'étranglement.
 
-### Observabilité
+### Assistance mensuelle
 
-Diagnostic + feuille de route
+Pour une évolution soutenue, un soutien supérieur, une feuille de route technique, une continuité opérationnelle et une amélioration progressive.
 
-### Gains rapides
+### Diagnostic + feuille de route
 
-Collaboration technique et commerciale
+Pour commander le contexte, identifier les risques, hiérarchiser les décisions et définir une stratégie de mise en œuvre réaliste.
 
-### Parties prenantes
+### Collaboration technique et commerciale
 
-Modernisation, sauvetage et application de l'IV
+Pour soutenir les conversations avec les clients ou les parties prenantes, traduire les exigences en solutions viables et accompagner les prédonnées ou la définition technique.
 
-### IA appliquée
+### Modernisation, sauvetage et application de l'IV
 
-Comment je définis la modalité appropriée
+Support quand il y a des systèmes fragiles, fonctionnement vivant, en attente d'automatisation, décisions architecturales, cloud / Cic@-@ CD, observabilité ou adoption pragmatique de l'IV.
 
-### Niveau de direction attendu
+### Comment je définis la modalité appropriée
 
-Parlons de la portée.
+En pratique, découverte séparée, architecture, exécution, test, documentation, coordination et support ultérieur. Si l'ordre mélange plusieurs couches, je l'ordonne en phases ou en capacité mensuelle pour éviter des attentes diffuses.
 
-### Centre de décharge
+### Pas de taux fixes publiés
 
-Accédez aux versions natives et aux documents professionnels publics.
+Je ne publie pas de taux fixes parce que chaque intervention change en fonction de la complexité, du risque, de l'urgence et du niveau de participation.
 
-Mode intelligent
+¿Projet, appui d'experts ou collaboration en temps opportun? Nous discutons du contexte et nous examinons le meilleur format de travail.
 
-[Recommandé](https://vladimiracunadev-create.github.io/#contacto)
+[Parlons de la portée.](https://vladimiracunadev-create.github.io/#contacto)
 
-## Détecter l'équipement...
+## Centre de décharge
 
 <!-- portfolio-section:descargas -->
 
-Sélection manuelle
+Accédez aux versions natives et aux documents professionnels publics.
 
-### Android (APK)
+### Recommandé
 
-Installer PWA
+Détecter l'équipement...
 
-### Appareils publics
+### Autres versions
 
-Feuille de sauvetage
+Utilisez ces liens si la détection automatique ne correspond pas à votre appareil.
 
-### ATS CV
+### Documents PDF
 
-Dossiers techniques
+Le sélecteur de langue change chaque téléchargement vers le PDF équivalent dans la langue active.
 
-robots.txt
+La note valide est un document de soutien émis par le professionnel, et non par la Fundación CEIS Marista. Il s'agit d'un changement de pouvoir textualisé en 2026 et doit être examiné avec la lettre de recommandation historique.
 
-plan du site.xml
+L'énoncé de réalisation est publié séparément pour résumer les résultats observables et faciliter la validation externe sans remplacer le CV ou le portefeuille.
 
-llm.txt
+La feuille de vie est le document générique : un format classique et complet, sans être dirigé vers une charge spécifique. Elle sert tout processus de sélection, même si le message a un nom inhabituel.
 
-### Fichiers de découverte à la racine du site (SEO + IA).
+### Dossiers techniques
 
-En haut
+Fichiers de découverte à la racine du site (SEO + IA).
 
-[Documents PDF](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[Lettre de recommandation](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Portefeuille](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[Note de surveillance CEIS](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Feuille de sauvetage](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Déclaration de résultats](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[Reclutor CV](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[Le sélecteur de langue change chaque téléchargement vers le PDF équivalent dans la langue active.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[ATS CV](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[La note valide est un document de soutien émis par le professionnel, et non par la Fundación CEIS Marista. Il s'agit d'un changement de pouvoir textualisé en 2026 et doit être examiné avec la lettre de recommandation historique.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[Lettre de recommandation](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[L'énoncé de réalisation est publié séparément pour résumer les résultats observables et faciliter la validation externe sans remplacer le CV ou le portefeuille.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[Note de surveillance CEIS](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[La feuille de vie est le document générique : un format classique et complet, sans être dirigé vers une charge spécifique. Elle sert tout processus de sélection, même si le message a un nom inhabituel.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Certificat d'Expérience CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[Références de main-d'œuvre](https://vladimiracunadev-create.github.io/robots.txt)
+[Consultation d'Interdictions](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[Pour les projets institutionnels, la validation est effectuée par référence.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Déclaration de résultats](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Résumé des réalisations et validation](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## l'amélioration prévue des processus critiques et des rapports.
+[plan du site.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## Références de main-d'œuvre
 
 <!-- portfolio-section:referencias -->
 
-Réduction proche de
+Pour les projets institutionnels, la validation est effectuée par référence.
 
-### en friction opérationnelle et le soutien sur batterie en ligne.
+### Résumé des réalisations et validation
 
-- Optimisation approximative des 80% dans les composants de base de données et de code.
+- En haut 80% l'amélioration prévue des processus critiques et des rapports.
 
-- Simultanément jusqu'à... 90% 5 fronts
+- Réduction proche de 90% en friction opérationnelle et le soutien sur batterie en ligne.
 
-- travail dans certaines périodes. 45% Ces chiffres sont présentés dans une déclaration officielle publiée par le professionnel, avec référence externe pour valider le contexte de travail et la portée générale.
+- Optimisation approximative des 45% dans les composants de base de données et de code.
 
-- Voir la déclaration Jean-Claude Dupry Dernier chef direct
+- Simultanément jusqu'à... 5 fronts travail dans certaines périodes.
 
-Cellule
+Ces chiffres sont présentés dans une déclaration officielle publiée par le professionnel, avec référence externe pour valider le contexte de travail et la portée générale.
 
-### Carte de présentation · Sauvegardez mes données professionnelles ou partagez ce portefeuille en utilisant le code QR. L'inverse résume mes domaines de service : applications web, architecture cloud, données, API, IA, automatisation et cybersécurité.
+### Jean-Claude Dupry · Dernier chef direct
 
-Front · contact et code QR : +56 9 9415 6984
+Cellule : +56 9 9415 6984
 
-Inverser · solutions et services technologiques
+Je peux envoyer un résumé écrit et des exemples d'impact si vous en avez besoin.
 
-[Je peux envoyer un résumé écrit et des exemples d'impact si vous en avez besoin.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Voir la déclaration](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Télécharger Front
+## Carte de présentation
 
 <!-- portfolio-section:tarjeta -->
 
-Télécharger l'inverse
+Sauvegardez mes données professionnelles ou partagez ce portefeuille en utilisant le code QR. L'inverse résume mes domaines de service : applications web, architecture cloud, données, API, IA, automatisation et cybersécurité.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[E-mail](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Télécharger Front](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev@gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Télécharger l'inverse](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## Installer l'application
+## Contact
 
 <!-- portfolio-section:contacto -->
 
-Copier le courriel
+¿Modernisation, automatisation, architecture ou intégration de l'IV appliquée? Écrivez-moi.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Disponible pour m'intégrer rapidement dans les équipes techniques et les communautés par des canaux collaboratifs comme Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[Fabriqué avec HTML + CSS + JS.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[Audit de code IA](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

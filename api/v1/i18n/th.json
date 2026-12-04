@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "th",
     "language_name": "Thai",
     "native_name": "ไทย",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "ดูเว็บไซต์",
+      "title": "ไปถ่ายทอดสดกัน",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "การปรับสภาพสิ่งแวดล้อมแบบมาตรฐาน Doger / AWS Codiography, อัตโนมัติ, observable และต้นแบบร่วมกับ IA ท้องถิ่น",
+      "title": "ประสบการณ์",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(2023)",
+      "title": "การ ไหล เวียนของการพัฒนาโดย IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "สถาปัตยกรรมซอฟต์แวร์",
+      "title": "ขอบเขตงานจริง",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "การตรวจสอบการทํางาน",
+      "title": "บริการ",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "มรดก",
+      "title": "ความสามารถในการร่วมงานอิสระ",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "กําลังตรวจจับอุปกรณ์...",
+      "title": "ยกเลิกการชาร์จ",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "ประมาณ กัน ว่า มี การ ปรับ ปรุง กระบวนการ ฉุกเฉิน และ รายงาน.",
+      "title": "อ้างอิงจาก Lobour",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "ดาวน์โหลดหน้า",
+      "title": "การนําเสนอ",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "ติดตั้ง แอป",
+      "title": "ติดต่อ",
       "min_level": 0,
       "freelance_hidden": false
     }

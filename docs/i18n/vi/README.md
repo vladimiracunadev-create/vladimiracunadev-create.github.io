@@ -14,7 +14,7 @@ Quy trình phát triển được hỗ trợ bởi AI — ChatGPT Plus · Mã Cl
 
 Giao diện được chuẩn bị cho nhiều ngôn ngữ , lượt xem Nhà tuyển dụng / Bình thường / Chuyên sâu / Freelancer , chủ đề sáng / tối và triển khai web, PWA và APK .
 
-Thông tin danh mục đầu tư được cập nhật kể từ 2026-11-09, 15:38 (Mỹ/Santiago).
+Thông tin danh mục đầu tư được cập nhật kể từ 2026-12-04, 11:49 (Mỹ/Santiago).
 
 ### Tôi là ai một cách chuyên nghiệp
 
@@ -342,6 +342,10 @@ Một video trên YouTube, danh sách hoặc TOÀN BỘ KÊNH → văn bản có
 
 La bàn liên kết kết nối 30 tuyến đường thực ở 6 khu vực bằng bản đồ trực quan và cổng ngoại tuyến có thể truy cập; Nó không được tính là một chương trình bổ sung.
 
+### Một dự án toàn cầu
+
+Gateway Autoalojado en FastAI Conctar cereo, Mensajía y conación: Gmail, Out look, Whats App, Telegram, Slack, Teams, Discord, Twilio yás. 13 phục vụ y 69 operaciones, OAuth cifrado, webhooks colatos y escritas con aprobación e idempotcia: Tham vấn nữ tu tự động
+
 ### Phòng thí nghiệm kỹ thuật
 
 ### Docker Labs · Trung tâm hồng ngoại
@@ -401,6 +405,10 @@ Chương trình kỹ thuật cơ sở dữ liệu mở · 74 lớp trong 15 ph�
 ### Phòng thí nghiệm hệ sinh thái khung · Dự án
 
 Phòng thí nghiệm các lớp được so sánh: Cùng một hợp đồng thực thi, không có bộ điều hợp, chống lại Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte, v.v. 149 lớp trong 12 phần (70 được xây dựng, 397 trường hợp được xác minh trong CI) · 210 nguồn có ISBN/DOI · bảo mật, dữ liệu, giao diện
+
+### Phân tích dữ liệu ứng dụng và phòng thí nghiệm nghiên cứu dự án ·
+
+Lao độngatorio de análisis aplicado: 14 cuadernos y 20 vấn đề là con con Pandas, Polars, R, loby y Push; gráficos, hợp pháp cruzada y ímites explícitos
 
 ### Ứng dụng AI
 
@@ -494,11 +502,19 @@ chương trình tâm lý học và đánh giá · 5 công cụ · 344 mục · 8
 
 480 lớp, 40 phần và 8 giai đoạn · nguyên tắc cơ bản → sản phẩm, kiến trúc, bảo mật, DevOps, SRE, SPEC, AI và hệ thống đa tác nhân · trạng thái biên tập do kho lưu trữ khai báo.
 
-### Xem những người khác
+### Chương trình học kỹ thuật không gian vũ trụ lớp thiên văn học. Chương trình nghiên cứu phi hành gia .
 
-Khoa học và giáo dục
+Chương trình tích hợp của · 2. 2.077 clas plansifialiss· 12 áres · 133 bloques · 24 rutas profesionales · atronomía, atrofísica, Ciencias e ingenes aerosecial · · eestándangógi, trazabidadada da acibul daubad.
 
-### Kho lưu trữ (GitHub)
+### Học dữ liệu đường dẫn · Project
+
+Dữ liệu bộ bộ đa phương tiện en JSONL con procedencia, Lvalcia y evalución + cơ sở địa phương (NumPy· Qdrant) · Thủ tướng: 1° básico chileno, 16.386 registros e· Python 3. 11+
+
+### Khoa học và giáo dục
+
+### Phòng thí nghiệm bộ gen người
+
+Nền tảng khoa học tiến hóa và có thể tái tạo cho di truyền phân tử và genom (v1.0.0): Lõi TypeScript có thể xác minh (trình tự, bản dịch, ORF, biến thể, G-quadruplexes), hợp đồng ScientificResult, trình đọc FASTA/GFF3/VCF, CLI khoa học, phòng thí nghiệm web PWA và trò chơi giáo dục. Không chẩn đoán lâm sàng.
 
 ### Cuộc phiêu lưu violin · Dự án
 
@@ -506,15 +522,13 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 
 ⚡ Một số dự án trong danh mục này được phát triển với quy trình được hỗ trợ bởi AI (Claude Code · ChatGPT Plus · AntiGravity) kết hợp với xác nhận kỹ thuật và định hướng kiến trúc của riêng mình.
 
+### Các kho lưu trữ gần đây (tự động)
+
+Được tải từ API GitHub và GitLab công khai (được sắp xếp theo bản cập nhật). Hiển thị các ngôi sao ★ và nĩa ⑂.
+
+### Hoạt động gần đây (tự động)
+
 ⬆ cam kết · 🔀 PR / MR · 🚀 phát hành — GitHub và GitLab trong thời gian thực.
-
-### Bản demo trực tiếp
-
-Các liên kết công khai để xem các hoạt động triển khai thực tế (nếu có).
-
-### Danh mục web · Trang GitHub
-
-Danh mục web bằng 22 ngôn ngữ được triển khai trên Trang GitHub thông qua GitHub Actions. PWA có thể cài đặt, Lighthouse 100, 154 tệp PDF được tạo bằng đường dẫn và API JSON i18n.
 
 [Xem tài liệu tham khảo](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Danh mục web bằng 22 ngôn ngữ được triển khai trên Trang GitHub th
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Phát hành v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -646,7 +662,9 @@ Danh mục web bằng 22 ngôn ngữ được triển khai trên Trang GitHub th
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
-[Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Danh mục web bằng 22 ngôn ngữ được triển khai trên Trang GitHub th
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[Phòng thí nghiệm bộ gen người](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Các kho lưu trữ gần đây (tự động)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Xem trang web
+## Bản demo trực tiếp
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Các liên kết công khai để xem các hoạt động triển khai thực tế (nếu có).
+
+### Danh mục web · Trang GitHub
+
+Danh mục web bằng 22 ngôn ngữ được triển khai trên Trang GitHub thông qua GitHub Actions. PWA có thể cài đặt, Lighthouse 100, 154 tệp PDF được tạo bằng đường dẫn và API JSON i18n.
 
 ### Hành động AWS S3 + GitHub
 
@@ -734,113 +758,143 @@ Triển khai liên tục với bản dựng tự động, SSL và môi trường
 
 Một “trung tâm” cục bộ để khám phá các phòng thí nghiệm theo từng nhóm. Lý tưởng cho các cuộc phỏng vấn kỹ thuật.
 
-### 2025–nay
+[Xem trang web](https://vladimiracunadev-create.github.io/)
 
-Chuyển đổi (phòng thí nghiệm + danh mục đầu tư)
-
-[Xem bản demo](https://vladimiracunadev-create.github.io/)
-
-[Kho lưu trữ GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Xem bản demo](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[Kho lưu trữ GitLab](https://github.com/vladimiracunadev-create/proyectos-aws)
+[Kho lưu trữ GitHub](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Bản demo chính](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Xem bản demo](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Nhà phát triển demo](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[Kho lưu trữ GitLab](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Kinh nghiệm](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Bản demo chính](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Tóm tắt theo các mốc quan trọng (sử dụng chế độ xem “Sâu” để biết chi tiết).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Nhà phát triển demo](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Tiêu chuẩn hóa môi trường, phòng thí nghiệm Docker/AWS, tự động hóa, khả năng quan sát và tạo mẫu bằng AI cục bộ.
+## Kinh nghiệm
 
 <!-- portfolio-section:experiencia -->
 
-Tài liệu có thể tái tạo cho mỗi hồ sơ (nhà tuyển dụng, nhà phát triển và nghiên cứu trường hợp).
+Tóm tắt theo các mốc quan trọng (sử dụng chế độ xem “Sâu” để biết chi tiết).
 
-### 14 năm
+### Chuyển đổi (phòng thí nghiệm + danh mục đầu tư)
 
-Quỹ CEIS Marist
+Tiêu chuẩn hóa môi trường, phòng thí nghiệm Docker/AWS, tự động hóa, khả năng quan sát và tạo mẫu bằng AI cục bộ.
 
-- Kiến trúc, phát triển và vận hành nền tảng web giáo dục/tâm lý. Tối ưu hóa hiệu suất/SQL. Bảo mật hoạt động: phân tích điều tra các cuộc tấn công, quản lý và kiểm tra nhật ký bằng OWASP ZAP và JMeter.
+- Tài liệu có thể tái tạo cho mỗi hồ sơ (nhà tuyển dụng, nhà phát triển và nghiên cứu trường hợp).
 
-- Bảo mật:
+- Tập trung vào thực tiễn: chi nhánh, PR, CI/CD, Trang và bản phát hành.
 
-### Quản lý và phân tích nhật ký máy chủ và môi trường PHP: gỡ lỗi mã và phát hiện hoạt động bất thường từ các IP không xác định.
+### Quỹ CEIS Marist
 
-Làm cứng hệ thống bằng
+Kiến trúc, phát triển và vận hành nền tảng web giáo dục/tâm lý. Tối ưu hóa hiệu suất/SQL. Bảo mật hoạt động: phân tích điều tra các cuộc tấn công, quản lý và kiểm tra nhật ký bằng OWASP ZAP và JMeter.
 
-- OWASP ZAP (mô phỏng tấn công) và kiểm tra tải với
+- Bảo mật: phân tích pháp y về các cuộc tấn công vào máy chủ nhiều lần, xác định nguồn gốc, vectơ mục nhập và phạm vi.
 
-- Apache JMeter
+- Quản lý và phân tích nhật ký máy chủ và môi trường PHP: gỡ lỗi mã và phát hiện hoạt động bất thường từ các IP không xác định.
 
-- Đào tạo về an ninh mạng trong thời kỳ đại dịch và buổi nói chuyện về an ninh mạng của tổ chức sau đó. Cấu hình kết hợp Kinh doanh + CNTT Đào tạo kỹ thuật quản trị kinh doanh: quy trình, hiệu quả, tiếp thị và đo lường. .
+- Làm cứng hệ thống bằng OWASP ZAP (mô phỏng tấn công) và kiểm tra tải với Apache JMeter .
 
-- Quy trình phát triển được hỗ trợ bởi AI
+- Đào tạo về an ninh mạng trong thời kỳ đại dịch và buổi nói chuyện về an ninh mạng của tổ chức sau đó.
 
-### Công cụ đang được sử dụng
+Giấy xác nhận kinh nghiệm (30/11/2026) · Fundación CEIS Orientación
 
-ChatGPT Plus
+Chức vụ được xác nhận: Chuyên viên phân tích và phát triển lập trình, từ 01/05/2011 đến 30/10/2025.
 
-## (kể từ năm 2023)
+- Thu thập yêu cầu, phân tích, thiết kế, lập trình, kiểm thử, triển khai, lập tài liệu và bảo trì ứng dụng web và hệ thống của đơn vị.
+
+- Phát triển, cập nhật và hỗ trợ các nền tảng PCA (đánh giá học tập) và Bộ trắc nghiệm tâm lý giáo dục (Batería Online).
+
+- Thiết kế và quản lý cơ sở dữ liệu quan hệ, thủ tục lưu trữ, truy vấn, tính toàn vẹn dữ liệu và tối ưu hiệu năng.
+
+- Nhập, di chuyển, làm sạch và kiểm tra dữ liệu; tự động hóa quy trình thu thập, xử lý và tổng hợp thông tin.
+
+- Xây dựng báo cáo PDF và Excel với chỉ số, bách phân vị và kết quả theo lớp, cấp học và trường.
+
+- Hiện đại hóa hệ thống hiện có, nâng cấp PHP, thư viện và thành phần web; tối ưu mã và thời gian phản hồi.
+
+- Triển khai ứng dụng web tiến bộ (PWA), lưu trữ cục bộ và cơ chế hoạt động ngoại tuyến, đồng bộ hóa.
+
+- Quản trị kỹ thuật dịch vụ web, phân tích nhật ký Apache và PHP, chẩn đoán sự cố và duy trì hoạt động liên tục.
+
+- Kiểm tra dữ liệu đầu vào, kiểm soát bảo mật, phân tích sự cố và kiểm thử lỗ hổng, hiệu năng bằng OWASP ZAP và Apache JMeter.
+
+- Bảo trì trang web của đơn vị và hỗ trợ gửi thư điện tử hàng loạt, gồm tự động hóa việc gửi.
+
+- Hỗ trợ kỹ thuật và chức năng cho các nhóm của Quỹ và người dùng tại trường học; điều phối yêu cầu và giải quyết vấn đề.
+
+- Điều chỉnh và số hóa dịch vụ giáo dục trong đại dịch, góp phần chuyển đổi từ hình thức trực tiếp sang trực tuyến.
+
+### Kinh doanh + CNTT
+
+Đào tạo kỹ thuật quản trị kinh doanh: quy trình, hiệu quả, tiếp thị và đo lường.
+
+[Giấy xác nhận kinh nghiệm CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Quy trình phát triển được hỗ trợ bởi AI
 
 <!-- portfolio-section:flujo-ia -->
 
-phân tích, kiến trúc, lặp lại và tài liệu
+Tôi sử dụng các công cụ AI như một công cụ tăng tốc kỹ thuật thực sự cho các dự án chứ không phải để thay thế cho phán đoán của riêng tôi.
 
-### Codex
+### Công cụ đang được sử dụng
 
-- tạo và tái cấu trúc mã Mã Claude · đánh giá kiến trúc, triển khai và tài liệu kỹ thuật
+- ChatGPT Plus (kể từ năm 2023) · phân tích, kiến trúc, lặp lại và tài liệu
+
+- Codex · tạo và tái cấu trúc mã
+
+- Mã Claude · đánh giá kiến trúc, triển khai và tài liệu kỹ thuật
 
 - Phản hấp dẫn · tăng tốc các luồng phát triển và tự động hóa
 
 - Mã VS / Mã mở · môi trường phát triển có hỗ trợ AI tích hợp
 
-- Tôi áp dụng AI ở đâu trong quy trình · Chẩn đoán kỹ thuật và phân tích kiến trúc
+### Tôi áp dụng AI ở đâu trong quy trình
 
-- Thiết kế giải pháp và xác thực quyết định · Triển khai, tái cấu trúc và thử nghiệm
+- Chẩn đoán kỹ thuật và phân tích kiến trúc
 
-### Tài liệu kỹ thuật và theo hồ sơ
+- Thiết kế giải pháp và xác thực quyết định
+
+- Triển khai, tái cấu trúc và thử nghiệm
+
+- Tài liệu kỹ thuật và theo hồ sơ
 
 - Tăng tốc dự án và lặp lại trên kho lưu trữ
 
-- "Tôi kết hợp khả năng đánh giá kỹ thuật của riêng mình, xác nhận của con người và định hướng kiến trúc. AI khuếch đại năng lực kỹ thuật, tốc độ và phạm vi — nó không thay thế kinh nghiệm."
+"Tôi kết hợp khả năng đánh giá kỹ thuật của riêng mình, xác nhận của con người và định hướng kiến trúc. AI khuếch đại năng lực kỹ thuật, tốc độ và phạm vi — nó không thay thế kinh nghiệm."
 
-- Phạm vi chuyên môn thực tế
-
-- Phân cấp rõ ràng: nhận dạng cốt lõi trước, mở rộng tự nhiên tiếp theo, phạm vi bổ sung cuối cùng.
-
-- 🎯 Danh tính chính
-
-Kiến trúc sư giải pháp
-
-## Kiến trúc sư phần mềm
+## Phạm vi chuyên môn thực tế
 
 <!-- portfolio-section:roles -->
 
-Kiến trúc sư hiện đại hóa kế thừa
+Phân cấp rõ ràng: nhận dạng cốt lõi trước, mở rộng tự nhiên tiếp theo, phạm vi bổ sung cuối cùng.
 
-### Nhà phát triển Full-Stack cấp cao
+### 🎯 Danh tính chính
+
+Hơn 16 năm kiến trúc, phát triển và vận hành các nền tảng thực. Hiện đại hóa tiến bộ mà không cần cắt giảm hoạt động, tích hợp hệ thống, tự động hóa quy trình và ứng dụng AI — với các tiêu chí kỹ thuật riêng và sự xác nhận của con người.
+
+### ↗ Mở rộng tự nhiên — những vị trí mà tôi có thể đảm nhận bằng sức mạnh
+
+Được hỗ trợ bởi kinh nghiệm trực tiếp, các dự án có thể kiểm chứng và quy trình được AI hỗ trợ.
+
+### Líder Tecnológico / Tech Lead
 
 Quản lý dự án kỹ thuật, xác định kiến ​​trúc, xem xét các quyết định quan trọng, hỗ trợ nhóm, hiện đại hóa hệ thống hiện có và kết nối giữa các mục tiêu kinh doanh và các giải pháp công nghệ có thể bảo trì.
 
-### Quản lý kỹ thuật
+### Kỹ sư điều phối AI
 
-Tiêu chuẩn kỹ thuật
+Thiết kế hệ thống Agent với LangGraph, FastAPI và MCP. Đại lý có trạng thái, tuyến đường có điều kiện và khả năng phục hồi.
 
-### Hoạt động liên tục
+### Kỹ sư tự động hóa AI
 
-Kỹ sư điều phối AI
+Tự động hóa luồng với n8n, Python và các bộ điều phối linh hoạt. Bộ ngắt mạch, Idempotence và khả năng quan sát.
 
-### MCP
+### Kỹ sư giải pháp
 
-Kỹ sư tự động hóa AI
-
-### Grafana
-
-Kỹ sư giải pháp
+Các bản trình diễn và PoC thực, giao tiếp kỹ thuật-kinh doanh, các yêu cầu và kiến trúc hướng tới khách hàng.
 
 ### Trình tạo sản phẩm kỹ thuật
 
@@ -858,29 +912,29 @@ Hoạt động, tính liên tục và sự phát triển của các nền tảng
 
 Hơn 445 giờ giảng dạy với tư cách là báo cáo viên kỹ thuật (2003–2004, 2011): lập trình web, HTML/CSS, Office và phần cứng. Bằng đại học về môi trường giáo dục trực tuyến dành cho trẻ mắc Hội chứng Down (lưu ý 6.7). Kỹ sư Máy tính và Tin học (UTA) + 16 năm vận hành các nền tảng đánh giá giáo dục thực tế.
 
-### Nền tảng giáo dục
+### 🧭 Tôi cung cấp loại hình lãnh đạo công nghệ nào
 
-🧭 Tôi cung cấp loại hình lãnh đạo công nghệ nào
+- Lãnh đạo kỹ thuật thực tế, không chỉ hành chính.
 
-### Tài liệu rõ ràng cho các nhóm, nhà tuyển dụng và tính liên tục.
+- Quyết định dựa trên kinh nghiệm sản xuất thực tế.
+
+- Hiện đại hóa dần dần mà không làm gián đoạn hoạt động.
+
+- Tài liệu rõ ràng cho các nhóm, nhà tuyển dụng và tính liên tục.
 
 - AI với vai trò là bộ khuếch đại kỹ thuật, không phải là vật thay thế cho phán đoán chuyên môn.
 
 - Tập trung vào sự ổn định, khả năng bảo trì, bảo mật và giảm nợ kỹ thuật.
 
-- ⚙️ Phạm vi bổ sung
+### ⚙️ Phạm vi bổ sung
 
-- Phần mở rộng logic của cấu hình. Tôi đảm nhận những vai trò này khi bối cảnh hoặc dự án yêu cầu, không phải là danh tính chính của tôi.
+Phần mở rộng logic của cấu hình. Tôi đảm nhận những vai trò này khi bối cảnh hoặc dự án yêu cầu, không phải là danh tính chính của tôi.
 
-- Kỹ sư nền tảng
+### ✅ Tại sao tôi có thể đảm nhận phạm vi này
 
-- Kỹ sư DevOps / CI-CD
+- Lãnh đạo công nghệ — Hướng dẫn kỹ thuật về thiết bị, xác định tiêu chuẩn, xem xét rủi ro và hỗ trợ trong các quyết định quan trọng.
 
-### Kỹ sư đám mây / AWS
-
-Báo cáo viên kỹ thuật
-
-### — Thiết kế và phát triển hệ thống từ gốc đến sản xuất.
+- Kiến trúc giải pháp — Thiết kế và phát triển hệ thống từ gốc đến sản xuất.
 
 - Hiện đại hóa kế thừa — Hơn 16 năm hoạt động với các hệ thống cũ mà không cần cắt giảm hoạt động.
 
@@ -896,188 +950,188 @@ Báo cáo viên kỹ thuật
 
 - Hợp tác và tài liệu — Tài liệu trên mỗi hồ sơ, RECRUITER.md, bằng chứng có thể xác minh trong kho lưu trữ.
 
-- 🔗 Vai trò liên quan theo ngữ cảnh Có thể định địa chỉ tùy thuộc vào loại dự án, công ty hoặc nhu cầu cụ thể.
+### 🔗 Vai trò liên quan theo ngữ cảnh
 
-- Nhà phát triển đại lý AI Kỹ sư nhắc nhở
+Có thể định địa chỉ tùy thuộc vào loại dự án, công ty hoặc nhu cầu cụ thể.
 
-### Trình tạo sản phẩm GenAI
-
-Trưởng bộ phận Tự động hóa / Áp dụng AI
-
-## Xác minh chức năng
+## Dịch vụ
 
 <!-- portfolio-section:servicios -->
 
-Kiểm tra kỹ thuật
+Các can thiệp theo từng giai đoạn phù hợp với kiến trúc thực tế, hiện đại hóa và phát triển kỹ thuật bền vững.
 
-### Làm sạch và phục hồi
+### Kiểm tra mã do AI tạo
 
-Quản trị AI
+Xác minh chức năng, kiểm toán kỹ thuật, xử lý và giảm nợ kỹ thuật cũng như quản trị AI cho các nhóm đã phát triển với trợ lý và đại lý.
 
-### CI/CD
+### Hiện đại hóa hệ thống kế thừa
 
-Đảm bảo chất lượng
+Trình tái cấu trúc lũy tiến, di chuyển kế thừa PHP/stack, CI/CD, kiểm tra tự động và triển khai an toàn mà không cần cắt bớt thao tác.
 
-### Khả năng phục hồi
+### Tự động hóa quy trình và quy trình làm việc
 
-Ứng dụng tích hợp AI
+Thiết kế và triển khai các luồng tự động với n8n, Python và các bộ điều phối linh hoạt. Bao gồm Circuit Breaker, Idempotence và khả năng quan sát.
 
-### Ollama
+### Ứng dụng tích hợp AI
 
-FastAPI
+Việc kết hợp các đại lý, LLM và các luồng được hỗ trợ bởi AI vào các sản phẩm và quy trình thực tế. LangGraph, MCP, Ollama và FastAPI.
 
-### OIDC
+### Kiến trúc đám mây, CI/CD và khả năng quan sát
 
-Lambda/SAM
+AWS (ECS/EKS, Lambda/SAM, DynamoDB, Cognito, EventBridge/SQS/SNS, CloudWatch/X-Ray, S3/CloudFront), Terraform, OIDC, FinOps, GitHub/GitLab CI và Prometheus/Grafana.
 
-### Thắng nhanh
+### Chẩn đoán kỹ thuật và kế hoạch tiến hóa
 
-Làm việc tự do · Phương thức hợp tác
+Đánh giá toàn diện: rủi ro, nợ kỹ thuật, hiệu suất, chi phí và lộ trình ưu tiên với những chiến thắng nhanh chóng có thể hành động.
 
-[Trình tái cấu trúc](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Xem toàn bộ dịch vụ](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Di sản
+## Làm việc tự do · Phương thức hợp tác
 
 <!-- portfolio-section:modalidades -->
 
-Tích hợp
+Tôi làm việc ở các hình thức linh hoạt tùy thuộc vào vấn đề, mức độ nghiêm trọng, phạm vi và mức độ tham gia được yêu cầu.
 
-### Tự động hóa
+### Dự án giới hạn
 
-Số giờ / hỗ trợ của chuyên gia
+Để hiện đại hóa, tích hợp, tự động hóa cụ thể, cải tiến quan trọng hoặc các sản phẩm chuyển giao cụ thể.
 
-### Hỗ trợ cấp cao
+### Số giờ / hỗ trợ của chuyên gia
 
-Hỗ trợ hàng tháng
+Dành cho các nhóm cần đẩy nhanh các quyết định kỹ thuật, mở khóa kiến trúc, xác thực hoạt động triển khai hoặc giải quyết các điểm nghẽn.
 
-### Khả năng quan sát
+### Hỗ trợ hàng tháng
 
-Chẩn đoán + lộ trình
+Để phát triển bền vững, hỗ trợ cấp cao, lộ trình kỹ thuật, hoạt động liên tục và cải tiến lũy tiến.
 
-### Thắng nhanh
+### Chẩn đoán + lộ trình
 
-Hợp tác kỹ thuật-thương mại
+Để sắp xếp bối cảnh, xác định rủi ro, ưu tiên các quyết định và xác định chiến lược triển khai thực tế.
 
-### Các bên liên quan
+### Hợp tác kỹ thuật-thương mại
 
-Hiện đại hóa, cứu hộ và ứng dụng AI
+Để hỗ trợ các cuộc trò chuyện với khách hàng hoặc các bên liên quan, hãy chuyển các yêu cầu thành các giải pháp khả thi và đi kèm với định nghĩa kỹ thuật hoặc trước khi bán hàng.
 
-### Ứng dụng AI
+### Hiện đại hóa, cứu hộ và ứng dụng AI
 
-Làm cách nào để xác định phương thức thích hợp
+Hỗ trợ khi có các hệ thống dễ hỏng, hoạt động trực tiếp, tự động hóa đang chờ xử lý, quyết định kiến trúc, đám mây/CI-CD, khả năng quan sát hoặc áp dụng AI thực dụng.
 
-### Cấp độ lãnh đạo dự kiến
+### Làm cách nào để xác định phương thức thích hợp
 
-Hãy nói về phạm vi
+Trong thực tế, tôi tách riêng việc khám phá, kiến trúc, thực thi, kiểm tra, tài liệu, phối hợp và hỗ trợ tiếp theo. Nếu đơn hàng trộn nhiều lớp, tôi đặt hàng theo từng giai đoạn hoặc theo công suất hàng tháng để tránh những kỳ vọng lan tỏa.
 
-### Trung tâm tải xuống
+### Không có tỷ giá cố định nào được công bố
 
-Truy cập các phiên bản gốc và các tài liệu chuyên môn công cộng.
+Tôi không công bố tỷ lệ cố định vì mỗi biện pháp can thiệp thay đổi tùy theo mức độ phức tạp, rủi ro, mức độ khẩn cấp và mức độ tham gia. Tôi muốn xem xét trước tiên mục tiêu và phạm vi để đề xuất phương thức phù hợp.
 
-Chế độ thông minh
+Dự án, hỗ trợ của chuyên gia hoặc cộng tác cụ thể? Hãy thảo luận về bối cảnh và xem xét hình thức làm việc tốt nhất.
 
-[Được đề xuất](https://vladimiracunadev-create.github.io/#contacto)
+[Hãy nói về phạm vi](https://vladimiracunadev-create.github.io/#contacto)
 
-## Thiết bị phát hiện...
+## Trung tâm tải xuống
 
 <!-- portfolio-section:descargas -->
 
-Chọn thủ công
+Truy cập các phiên bản gốc và các tài liệu chuyên môn công cộng.
 
-### Android (APK)
+### Được đề xuất
 
-Cài đặt PWA
+Thiết bị phát hiện...
 
-### Hiện vật công cộng
+### Phiên bản khác
 
-Tiếp tục
+Sử dụng các liên kết này nếu tính năng phát hiện tự động không khớp với thiết bị của bạn.
 
-### CV ATS
+### Tài liệu PDF
 
-Hồ sơ kỹ thuật
+Bộ chọn ngôn ngữ sẽ thay đổi mỗi lần tải xuống thành tệp PDF tương đương bằng ngôn ngữ hiện hoạt.
 
-robots.txt
+Ghi chú hợp lệ là tài liệu hỗ trợ do chuyên gia cấp, không phải do CEIS Marist Foundation. Bối cảnh hóa sự thay đổi về thẩm quyền vào năm 2026 và cần được xem xét cùng với thư giới thiệu lịch sử.
 
-sơ đồ trang web.xml
+Tuyên bố về thành tích được xuất bản riêng để tóm tắt các kết quả có thể quan sát được và tạo điều kiện xác nhận bên ngoài mà không cần thay thế CV hoặc danh mục đầu tư.
 
-llm.txt
+Sơ yếu lý lịch là tài liệu chung: định dạng cổ điển và đầy đủ, không hướng đến một vị trí cụ thể. Nó rất hữu ích cho bất kỳ quá trình lựa chọn nào, ngay cả khi vị trí đó có một cái tên khác thường.
 
-### Tệp khám phá trong thư mục gốc của trang web (SEO + AI).
+### Hồ sơ kỹ thuật
 
-Cho đến khi
+Tệp khám phá trong thư mục gốc của trang web (SEO + AI).
 
-[Tài liệu PDF](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[Thư giới thiệu](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Danh mục đầu tư](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[Ghi chú về hiệu lực của CEIS](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Tiếp tục](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Tuyên bố về thành tích](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[CV Nhà tuyển dụng](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[Bộ chọn ngôn ngữ sẽ thay đổi mỗi lần tải xuống thành tệp PDF tương đương bằng ngôn ngữ hiện hoạt.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[Ghi chú hợp lệ là tài liệu hỗ trợ do chuyên gia cấp, không phải do CEIS Marist Foundation. Bối cảnh hóa sự thay đổi về thẩm quyền vào năm 2026 và cần được xem xét cùng với thư giới thiệu lịch sử.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[Thư giới thiệu](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[Tuyên bố về thành tích được xuất bản riêng để tóm tắt các kết quả có thể quan sát được và tạo điều kiện xác nhận bên ngoài mà không cần thay thế CV hoặc danh mục đầu tư.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[Ghi chú về hiệu lực của CEIS](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[Sơ yếu lý lịch là tài liệu chung: định dạng cổ điển và đầy đủ, không hướng đến một vị trí cụ thể. Nó rất hữu ích cho bất kỳ quá trình lựa chọn nào, ngay cả khi vị trí đó có một cái tên khác thường.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Giấy xác nhận kinh nghiệm CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[Tài liệu tham khảo công việc](https://vladimiracunadev-create.github.io/robots.txt)
+[Tra cứu hạn chế](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[Đối với các dự án tổ chức, việc xác nhận được thực hiện thông qua tài liệu tham khảo.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Tuyên bố về thành tích](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Tóm tắt thành tích và xác nhận](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## về mức cải thiện ước tính trong các quy trình quan trọng và tạo báo cáo.
+[sơ đồ trang web.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## Tài liệu tham khảo công việc
 
 <!-- portfolio-section:referencias -->
 
-Giảm gần bằng
+Đối với các dự án tổ chức, việc xác nhận được thực hiện thông qua tài liệu tham khảo.
 
-### trong quá trình vận hành và hỗ trợ trên Battery Online.
+### Tóm tắt thành tích và xác nhận
 
-- Tối ưu hóa gần đúng của 80% trong các thành phần và mã cơ sở dữ liệu.
+- Cho đến khi 80% về mức cải thiện ước tính trong các quy trình quan trọng và tạo báo cáo.
 
-- Sự chú ý đồng thời lên tới 90% 5 mặt trước
+- Giảm gần bằng 90% trong quá trình vận hành và hỗ trợ trên Battery Online.
 
-- công việc trong những khoảng thời gian nhất định. 45% Những số liệu này được trình bày dưới dạng tuyên bố chính thức do chuyên gia đưa ra, có tham chiếu bên ngoài để xác thực bối cảnh công việc và phạm vi chung.
+- Tối ưu hóa gần đúng của 45% trong các thành phần và mã cơ sở dữ liệu.
 
-- Xem tuyên bố Jean Claude Dupry Trùm trực tiếp cuối cùng
+- Sự chú ý đồng thời lên tới 5 mặt trước công việc trong những khoảng thời gian nhất định.
 
-Điện thoại di động
+Những số liệu này được trình bày dưới dạng tuyên bố chính thức do chuyên gia đưa ra, có tham chiếu bên ngoài để xác thực bối cảnh công việc và phạm vi chung.
 
-### Danh thiếp · Lưu thông tin chi tiết chuyên môn của tôi hoặc chia sẻ danh mục đầu tư này bằng mã QR. Mặt sau tóm tắt các lĩnh vực dịch vụ của tôi: ứng dụng web, kiến ​​trúc đám mây, dữ liệu, API, AI, tự động hóa và an ninh mạng.
+### Jean Claude Dupry · Trùm trực tiếp cuối cùng
 
-Mặt trước · liên hệ và mã QR : +56 9 9415 6984
+Điện thoại di động : +56 9 9415 6984
 
-Reverso · giải pháp và dịch vụ công nghệ
+Tôi có thể gửi bản tóm tắt bằng văn bản và các ví dụ về tác động nếu bạn cần.
 
-[Tôi có thể gửi bản tóm tắt bằng văn bản và các ví dụ về tác động nếu bạn cần.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Xem tuyên bố](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Tải xuống phía trước
+## Danh thiếp
 
 <!-- portfolio-section:tarjeta -->
 
-Tải xuống ngược
+Lưu thông tin chi tiết chuyên môn của tôi hoặc chia sẻ danh mục đầu tư này bằng mã QR. Mặt sau tóm tắt các lĩnh vực dịch vụ của tôi: ứng dụng web, kiến ​​trúc đám mây, dữ liệu, API, AI, tự động hóa và an ninh mạng.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[Email](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Tải xuống phía trước](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev@gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Tải xuống ngược](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## Cài đặt ứng dụng
+## Liên hệ
 
 <!-- portfolio-section:contacto -->
 
-Sao chép email
+Ứng dụng hiện đại hóa, tự động hóa, kiến trúc hay tích hợp AI? Viết cho tôi.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Có sẵn để nhanh chóng tích hợp vào các nhóm và cộng đồng kỹ thuật thông qua các kênh cộng tác như Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[Được tạo bằng HTML + CSS + JS.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[Kiểm tra mã AI](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

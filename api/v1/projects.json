@@ -1,7 +1,7 @@
 {
     "meta": {
         "version": "v1",
-        "generated_at": "2026-11-09",
+        "generated_at": "2026-12-04",
         "source_pdf": "assets/cv-ats.pdf"
     },
     "projects": [
@@ -93,7 +93,7 @@
         },
         {
             "name": "Microsistemas · Productivity Suite",
-            "description": "🔧 Microsistemas · Colección de microsistemas web autocontenidos para tareas recurrentes: desarrollo, mantención, diagnóstico y modernización de sistemas legacy. 🏗️",
+            "description": "🧰 13 herramientas web independientes para arquitectura de sistemas, soporte, DevOps, aprendizaje y modernización de PHP legacy · panel único y Hub CLI · uso local con Docker o PHP 8.2–8.6 y MySQL 8.4",
             "url": "https://github.com/vladimiracunadev-create/microsistemas",
             "version": "v1.1.0",
             "tags": [
@@ -371,7 +371,7 @@
         },
         {
             "name": "python-data-science-program v3.8.0",
-            "description": "📚 Python Data Science Program v3.11.0 · 232 clases en 9 partes (100%) · App Windows Qt nativa (PySide6) con la clase en HTML + APK Android con las 232 clases embebidas + lab Python (Flask+Jupyter real) · Currículo Python/Polars, ML+Optuna/SHAP, DL (PyTorch/LLMs/LoRA-DPO/MCP/agentes/multimodal/JAX), estadística+causalidad, MLOps, ética, capstones. 🐍",
+            "description": "🎓 Curso de ciencia de datos en español: 232 clases con notebooks, desde Python y machine learning hasta deep learning, LLMs, causalidad, MLOps e ingeniería de datos. Incluye guías PDF, laboratorio local y apps para Windows y Android.",
             "url": "https://github.com/vladimiracunadev-create/python-data-science-program",
             "version": "v3.11.0",
             "tags": [
@@ -411,7 +411,7 @@
         },
         {
             "name": "modern-cybersecurity-program",
-            "description": "🛡️ Programa de Ciberseguridad Moderna · 370 clases, 21 partes · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → Red Team → Blue Team/DFIR → cloud/DevSecOps → IA, Game Security y CWE/CVE/CVSS · Python + Pages + app offline · 🐧🍎🪟",
+            "description": "🛡️ Programa de Ciberseguridad Moderna · 381 clases, 22 partes · fundamentos → Red Team, Blue Team/DFIR, cloud/DevSecOps, IA, Game Security, CWE/CVE/CVSS e ingeniería social · casos reales mensuales de CVE y CISA KEV con fichas, laboratorios y detecciones · Python + Pages + app offline · 🐧🍎🪟",
             "url": "https://github.com/vladimiracunadev-create/modern-cybersecurity-program",
             "tags": [],
             "category": "other"
@@ -474,7 +474,7 @@
         },
         {
             "name": "blockchain-learning-path",
-            "description": "⛓️ Ruta práctica en español: 66 clases, 91 prácticas y 508 pruebas · Bitcoin, Ethereum, Solidity, tokenización, custodia, Proof of Reserves, forensics y especialización de seguridad (EIP-7702) · Web y apps offline para Windows y Android 🌐🪟📱",
+            "description": "⛓️ Ruta práctica en español: 66 clases, 91 prácticas y 570 pruebas · Bitcoin, Ethereum, Solidity, tokenización, custodia, forensics, especialización de seguridad (EIP-7702) y criptografía aplicada (CA01–CA20) · Web y apps offline para Windows y Android 🌐🪟📱",
             "url": "https://github.com/vladimiracunadev-create/blockchain-learning-path",
             "tags": [],
             "category": "other"
@@ -573,14 +573,14 @@
         },
         {
             "name": "agentic-plugins-toolkit",
-            "description": "🧩 agentic-plugins-toolkit · 📦 6 plugins agénticos para Claude Code, OpenAI/Codex, Copilot, Gemini y MCP · 🧭 repository-engineering · 🏗️ legacy-modernization · 🎓 learning-program-studio · 🚀 product-evolution · 🗂️ portfolio-governance · 🩺 rootcause-response · 69 vistas generadas sin drift · Zero-deps 🐧🍎🪟",
+            "description": "🧩 Agentes, skills, servidor MCP, políticas con gates humanos y evals deterministas empaquetados por misión para Claude Code, OpenAI/Codex, Copilot, Gemini y cualquier host MCP · 🧭 repositorios · 🏗️ legacy · 🎓 formación · 🚀 producto · 🗂️ portafolio · 🩺 incidentes · 69 vistas sin drift · Zero-deps 🐧🍎🪟",
             "url": "https://github.com/vladimiracunadev-create/agentic-plugins-toolkit",
             "tags": [],
             "category": "other"
         },
         {
             "name": "operational-ai-agents",
-            "description": "🤖 operational-ai-agents · ⚡ 13 agentes para Claude Code · 🧭 repository-evolution · 🏗️ legacy-modernization · 📡 curriculum-evolution · 🌐 portfolio-publication · 🛡️ security-remediation · 🩺 incident-root-cause · 👤 professional-profile · Contrato + gates humanos + evidencia verificable · 39 evals deterministas · Zero-deps · Cross-platform 🐧🍎🪟",
+            "description": "🤖 31 agentes operativos para Claude Code o ejecución humana: 21 de ingeniería, formación, publicación, seguridad, contenidos, datos y empleo + 10 de control financiero de solo lectura · contrato único, gates humanos y evidencia verificable · 93 evals deterministas · Python 3.11+ sin dependencias 🐧🍎🪟",
             "url": "https://github.com/vladimiracunadev-create/operational-ai-agents",
             "tags": [],
             "category": "other"
@@ -615,7 +615,7 @@
         },
         {
             "name": "chilean-school-learning-path",
-            "description": "🎓 Currículum escolar chileno abierto: 8.841 clases + 4.156 integraciones y 2.823 OA de 1° básico a 4° medio, con fuentes MINEDUC, guías pedagógicas y portal en GitHub Pages.",
+            "description": "🎓 Currículum escolar chileno abierto: 15.795 clases + 4.156 integraciones; 4.152 OA oficiales de 1° básico a 4° medio, 27 electivos HC, 35 especialidades TP, EPJA (1.392 clases) y Religión optativa (969 clases: Católica, Evangélica, Ortodoxa y Bahá'í; sin revisión religiosa ni humana). Guías y portal en GitHub Pages.",
             "url": "https://github.com/vladimiracunadev-create/chilean-school-learning-path",
             "tags": [],
             "category": "other"
@@ -629,7 +629,7 @@
         },
         {
             "name": "pdf-reader-windows-android",
-            "description": "📄 PDF Reader v0.3.3 · lector PDF Android-first local y de solo lectura · acciones continuas, áreas seguras, miniaturas acotadas e historial reabrible · Android 7+, Windows y Web · cero cuentas, permisos sensibles y telemetría · APK firmado 🔒",
+            "description": "📄 Lector de PDF local, Android-first y de solo lectura · v0.3.3 · lectura continua sin parpadeo, áreas seguras, miniaturas acotadas e historial reabrible · 🤖 Android 7+ · 🪟 Windows · 🌐 Web · 🔒 cero cuentas, permisos sensibles y telemetría · APK firmado",
             "url": "https://github.com/vladimiracunadev-create/pdf-reader-windows-android",
             "tags": [],
             "category": "other"
@@ -657,14 +657,14 @@
         },
         {
             "name": "aws-desktop-studio",
-            "description": "🧪 AWS Desktop Studio · ⚡ 15 integraciones de inventario + 20 tutoriales · AWS CLI, Electron y localhost · Implementación en desarrollo; no acceso universal · Windows 🪟",
+            "description": "🧪 Prototipo Electron local-first para explorar AWS desde Windows · 15 integraciones de inventario de solo lectura sobre 16 áreas + 20 tutoriales · identidad con AWS CLI v2 y STS, sin copiar credenciales · implementación en desarrollo, no acceso universal 🪟",
             "url": "https://github.com/vladimiracunadev-create/aws-desktop-studio",
             "tags": [],
             "category": "other"
         },
         {
             "name": "ai-dataset-foundry",
-            "description": "🏭 AI Dataset Foundry v0.2.0 — factoría local-first para convertir PDF, Word, web, Git, JSON y CSV en datasets auditables para pretraining, fine-tuning, RAG y evaluación · Windows + Android offline.",
+            "description": "🏭 Convierte PDF, Word, web, Git, JSON y CSV en datos limpios, deduplicados y trazables para pretraining, fine-tuning, RAG y evaluación de modelos. Pipeline local-first con linaje hasta la fuente y controles de calidad y privacidad. CLI, interfaz local, app Windows y APK Android offline básico.",
             "url": "https://github.com/vladimiracunadev-create/ai-dataset-foundry",
             "tags": [],
             "category": "other"
@@ -741,15 +741,43 @@
         },
         {
             "name": "modern-software-engineering-program",
-            "description": "🧭 Programa de Ingeniería de Software Moderna · 480 clases, 40 partes y 8 etapas · aprendizaje conectado, práctica, evidencia y fuentes · fundamentos → producto → arquitectura → DevOps → IA · Python + Pages · 🐧🍎🪟",
+            "description": "🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 612 clases desarrolladas en 51 partes, 47 rutas por rol y 16 casos de estudio de plataformas reales · práctica reproducible, figuras y fuentes verificadas · Python + Pages",
             "url": "https://github.com/vladimiracunadev-create/modern-software-engineering-program",
             "tags": [],
             "category": "curriculum"
         },
         {
             "name": "astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
-            "description": "🌌 Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 bloques · 24 rutas profesionales · astronomía, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accesibilidad · licencias diferenciadas",
+            "description": "🌌 Programa integral en español · 2.077 clases · 12 áreas · 133 bloques · 24 rutas profesionales · 10 talleres de misión · 23 simuladores del Sistema Solar con datos de NASA/JPL (2027–2050) · apps Windows y Android · PDF · licencias diferenciadas",
             "url": "https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program",
+            "tags": [],
+            "category": "other"
+        },
+        {
+            "name": "universal-api-orchestrator",
+            "description": "🔌 Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar.",
+            "url": "https://github.com/vladimiracunadev-create/universal-api-orchestrator",
+            "tags": [],
+            "category": "other"
+        },
+        {
+            "name": "applied-data-analysis-and-assessment-lab",
+            "description": "🧪 Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos.",
+            "url": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
+            "tags": [],
+            "category": "other"
+        },
+        {
+            "name": "learning-path-datasets",
+            "description": "📚 Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
+            "url": "https://github.com/vladimiracunadev-create/learning-path-datasets",
+            "tags": [],
+            "category": "other"
+        },
+        {
+            "name": "spherex-releases",
+            "description": "🛰️ AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 · 🐧🍎🪟",
+            "url": "https://github.com/vladimiracunadev-create/spherex-releases",
             "tags": [],
             "category": "other"
         }

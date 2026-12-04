@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "fa",
     "language_name": "Persian",
     "native_name": "فارسی",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "سایت See site",
+      "title": "بیایید زندگی کنیم.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "استاندارد محیط ها، آزمایشگاه های Docker / AWS، اتوماسیون، قابلیت نظارت و نمونه های اولیه با IA محلی.",
+      "title": "تجربه",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(از سال 2023 تا کنون",
+      "title": "جریان توسعه کمک شده توسط IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "سازنده : Software Architect",
+      "title": "محدوده حرفه ای واقعی",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "تایید عملی",
+      "title": "خدمات",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "میراث میراث",
+      "title": "فریلنسرها · تغییرات همکاری",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "تجهیزات شناسایی ...",
+      "title": "مرکز تخلیه",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "بهبود تخمین زده شده در فرایندهای بحرانی و گزارش.",
+      "title": "مرجع های کارگری",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "دانلود بازی Front",
+      "title": "کارت ارائه",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "نصب App",
+      "title": "تماس",
       "min_level": 0,
       "freelance_hidden": false
     }

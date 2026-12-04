@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "de",
     "language_name": "German",
     "native_name": "Deutsch",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Siehe Website",
+      "title": "Lasst uns live gehen.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Standardisierung von Umgebungen, Docker / AWS Labors, Automatisierung, Observability und Prototypen mit lokaler IA.",
+      "title": "Erfahrung",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(seit 2023",
+      "title": "Entwicklungsfluss unterstützt durch IA",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Software Architekt",
+      "title": "Echte berufliche Reichweite",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Funktionale Überprüfung",
+      "title": "Dienstleistungen",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Legacy",
+      "title": "Freiberuflich · Modalitäten der Zusammenarbeit",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Erkennungsausrüstung...",
+      "title": "Entlastungszentrum",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "geschätzte Verbesserung kritischer Prozesse und Berichterstattung.",
+      "title": "Arbeitsreferenzen",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Download Front",
+      "title": "Aufmachungskarte",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "App installieren",
+      "title": "Kontakt jetzt",
       "min_level": 0,
       "freelance_hidden": false
     }

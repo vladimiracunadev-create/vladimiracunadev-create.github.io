@@ -14,7 +14,7 @@ AI 지원 개발 흐름 — ChatGPT Plus · Claude Code · Antigravity — 자�
 
 인터페이스 준비 여러 언어 , 조회수 리크루터 / 노말 / 딥 / 프리랜서 , 테마 밝음 / 어두움 및 배포 웹, PWA 및 APK .
 
-포트폴리오 정보가 업데이트되었습니다. 2026-11-09, 15:38 (미국/산티아고).
+포트폴리오 정보가 업데이트되었습니다. 2026-12-04, 11:49 (미국/산티아고).
 
 ### 직업적으로 나는 누구인가
 
@@ -342,6 +342,10 @@ YouTube 동영상, 목록 또는 전체 채널 → 타임스탬프가 있는 텍
 
 시각적 지도와 접근 가능한 오프라인 포털을 통해 6개 지역의 30개 실제 경로를 연결하는 통합 나침반. 추가 프로그램으로 간주되지 않습니다.
 
+### Universal Api Orchestrator · 프로젝트
+
+게이트웨이 autoalojado en FastAPI 파라 conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, 팀, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks companyado y escrituras con aprobación e idempotencia: 카카오스토리
+
 ### 공학 연구실
 
 ### 도커 연구소 · 인프라 허브
@@ -401,6 +405,10 @@ qemu-kvm-labs · 12개의 실제 가상화 연구소 · QEMU, KVM, libvirt, clou
 ### 프레임워크 생태계 연구소 · 프로젝트
 
 비교 클래스 랩: Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte 등에 대해 동일한 실행 가능 계약, 어댑터 없음. 12개 파트 149개 클래스(70개 구축, CI에서 검증된 397개 사례) · ISBN/DOI 포함 210개 소스 · 보안, 데이터, 인터페이스
+
+### Applied Data Analysis and Assessment Lab · 프로젝트
+
+Laboratorio de análisis aplicado : 14 cuadernos y 20 문제 DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### AI 응용
 
@@ -494,11 +502,19 @@ AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 �
 
 480개 클래스, 40개 부품 및 8개 단계 · 기본 → 제품, 아키텍처, 보안, DevOps, SRE, SPEC, AI 및 다중 에이전트 시스템 · 저장소에서 선언한 편집 상태.
 
-### 다른 사람들 보기
+### 천문학 우주 공학 학습 프로그램 · 프로젝트
 
-과학 및 교육
+의논은 y accesibilidad · licencias diferenciadas
 
-### 레포(GitHub)
+### 학습 경로 Datasets · 프로젝트
+
+Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡터 로컬 (NumPy · Qdrant) 16.386 레지스트라 · Python 3.11+
+
+### 과학 및 교육
+
+### 인간게놈연구소
+
+분자 유전학 및 유전체학을 위한 진화적이고 재현 가능한 과학 플랫폼(v1.0.0): 검증 가능한 TypeScript 코어(시퀀스, 번역, ORF, 변형, G-quadruplexes), ScientificResult 계약, FASTA/GFF3/VCF 리더, Scientific CLI, PWA 웹 랩 및 교육 게임. 임상 진단을 내리지 않습니다.
 
 ### 바이올린 모험 · 프로젝트
 
@@ -506,15 +522,13 @@ AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 �
 
 ⚡ 이 포트폴리오의 여러 프로젝트는 AI 지원 흐름(Claude Code · ChatGPT Plus · Antigravity)과 자체 기술 검증 및 아키텍처 방향이 결합되어 개발되었습니다.
 
+### 최근 저장소(자동)
+
+공개 GitHub 및 GitLab API에서 로드됩니다(업데이트별로 정렬). 별표 ★와 포크 ⑂를 표시합니다.
+
+### 최근 활동(자동)
+
 ⬆ 커밋 · 🔀 PR / MR · 🚀 릴리스 — GitHub 및 GitLab이 실시간으로 제공됩니다.
-
-### 라이브 데모
-
-실제 배포를 볼 수 있는 공개 링크(해당되는 경우)
-
-### 웹 포트폴리오 · GitHub 페이지
-
-GitHub Actions를 통해 GitHub 페이지에 배포된 22개 언어의 웹 포트폴리오. 설치 가능한 PWA, Lighthouse 100, 파이프라인 및 JSON i18n API로 생성된 154개 PDF.
 
 [참고자료 보기](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ GitHub Actions를 통해 GitHub 페이지에 배포된 22개 언어의 웹 포�
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[리포 (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [v1.5.0 출시](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -646,7 +662,9 @@ GitHub Actions를 통해 GitHub 페이지에 배포된 22개 언어의 웹 포�
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
-[레포(GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+[리포 (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[레포(GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ GitHub Actions를 통해 GitHub 페이지에 배포된 22개 언어의 웹 포�
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[인간게놈연구소](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[리포 (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)의](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[최근 저장소(자동)](https://github.com/vladimiracunadev-create/violin-adventure)
+[레포(GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## 사이트 보기
+## 라이브 데모
 
 <!-- portfolio-section:demos -->
 
-GitHub
+실제 배포를 볼 수 있는 공개 링크(해당되는 경우)
+
+### 웹 포트폴리오 · GitHub 페이지
+
+GitHub Actions를 통해 GitHub 페이지에 배포된 22개 언어의 웹 포트폴리오. 설치 가능한 PWA, Lighthouse 100, 파이프라인 및 JSON i18n API로 생성된 154개 PDF.
 
 ### AWS S3 + GitHub 작업
 
@@ -734,113 +758,143 @@ Glassmorphism PWA는 OIDC 및 OAC를 통해 GitLab에서 배포되었습니다(�
 
 스택별로 연구실을 탐색하기 위한 로컬 "허브"입니다. 기술 인터뷰에 적합합니다.
 
-### 2025년~현재
+[사이트 보기](https://vladimiracunadev-create.github.io/)
 
-전환(실험실 + 포트폴리오)
-
-[데모 보기](https://vladimiracunadev-create.github.io/)
-
-[GitHub 레포](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [데모 보기](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab 저장소](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub 레포](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[데모 메인](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[데모 보기](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[데모 개발자](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab 저장소](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[경험치](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[데모 메인](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[마일스톤별 요약(자세한 내용은 '심층' 보기 사용)](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[데모 개발자](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## 환경 표준화, Docker/AWS 실험실, 자동화, 관찰 가능성 및 로컬 AI를 통한 프로토타입 제작.
+## 경험치
 
 <!-- portfolio-section:experiencia -->
 
-프로필(채용자, 개발자 및 사례 연구)별로 재현 가능한 문서입니다.
+마일스톤별 요약(자세한 내용은 '심층' 보기 사용)
 
-### 14년
+### 전환(실험실 + 포트폴리오)
 
-CEIS 마리스트 재단
+환경 표준화, Docker/AWS 실험실, 자동화, 관찰 가능성 및 로컬 AI를 통한 프로토타입 제작.
 
-- 교육/심리 측정 웹 플랫폼의 아키텍처, 개발 및 운영. SQL/성능 최적화. 운영 보안: OWASP ZAP 및 JMeter를 사용한 공격에 대한 포렌식 분석, 로그 관리 및 테스트.
+- 프로필(채용자, 개발자 및 사례 연구)별로 재현 가능한 문서입니다.
 
-- 보안:
+- 실무에 집중하세요: 브랜치, PR, CI/CD, 페이지 및 릴리스.
 
-### 서버 및 PHP 환경 로그 관리 및 분석: 코드 디버깅 및 알 수 없는 IP의 비정상적인 활동 감지.
+### CEIS 마리스트 재단
 
-시스템 강화
+교육/심리 측정 웹 플랫폼의 아키텍처, 개발 및 운영. SQL/성능 최적화. 운영 보안: OWASP ZAP 및 JMeter를 사용한 공격에 대한 포렌식 분석, 로그 관리 및 테스트.
 
-- OWASP ZAP (공격 시뮬레이션) 및 부하 테스트
+- 보안: 서버에 대한 여러 차례의 공격에 대한 포렌식 분석을 통해 출처, 진입 벡터 및 범위를 결정합니다.
 
-- 아파치 JMeter
+- 서버 및 PHP 환경 로그 관리 및 분석: 코드 디버깅 및 알 수 없는 IP의 비정상적인 활동 감지.
 
-- 팬데믹 기간 중 사이버 보안 교육 및 이후 기관 사이버 보안 강연. 하이브리드 프로필 비즈니스 + IT 경영학 기술 교육: 프로세스, 효율성, 마케팅 및 측정. .
+- 시스템 강화 OWASP ZAP (공격 시뮬레이션) 및 부하 테스트 아파치 JMeter .
 
-- AI 지원 개발 흐름
+- 팬데믹 기간 중 사이버 보안 교육 및 이후 기관 사이버 보안 강연.
 
-### 현재 사용 중인 도구
+경력 증명서 (2026년 11월 30일) · Fundación CEIS Orientación
 
-ChatGPT 플러스
+증명된 직책: 프로그래밍 분석 및 개발자, 2011년 5월 1일 ~ 2025년 10월 30일.
 
-## (2023년부터)
+- 웹 애플리케이션과 기관 시스템의 요구사항 수집, 분석, 설계, 프로그래밍, 테스트, 구현, 문서화 및 유지보수.
+
+- PCA 플랫폼(학습 평가)과 심리교육 검사 배터리(Batería Online)의 개발, 업데이트 및 지원.
+
+- 관계형 데이터베이스, 저장 프로시저, 쿼리, 데이터 무결성의 설계·관리 및 성능 최적화.
+
+- 데이터 가져오기, 마이그레이션, 정제 및 검증; 정보 수집·처리·통합 절차의 자동화.
+
+- 지표, 백분위수, 학급·학년·학교별 결과를 담은 PDF 및 Excel 보고서 개발.
+
+- 기존 시스템 현대화, PHP·라이브러리·웹 구성요소 업데이트; 코드와 응답 시간 최적화.
+
+- 프로그레시브 웹 앱(PWA), 로컬 저장소, 오프라인 작동 및 동기화 메커니즘 구현.
+
+- 웹 서비스 기술 관리, Apache 및 PHP 로그 분석, 장애 진단과 운영 연속성 확보.
+
+- 입력값 검증, 보안 통제, 사고 분석, OWASP ZAP과 Apache JMeter를 이용한 취약점 및 성능 테스트.
+
+- 기관 웹사이트 유지보수와 발송 자동화를 포함한 대량 이메일 커뮤니케이션 지원.
+
+- 재단 팀과 학교 사용자에 대한 기술·기능 지원; 요구사항 조율과 문제 해결.
+
+- 팬데믹 기간 교육 서비스의 적응과 디지털화를 통해 대면 방식에서 온라인 방식으로의 전환에 기여.
+
+### 비즈니스 + IT
+
+경영학 기술 교육: 프로세스, 효율성, 마케팅 및 측정.
+
+[CEIS 경력 증명서](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## AI 지원 개발 흐름
 
 <!-- portfolio-section:flujo-ia -->
 
-분석, 아키텍처, 반복 및 문서화
+나는 AI 도구를 내 자신의 판단을 대신하는 것이 아니라 프로젝트의 실제 기술 가속기로 사용합니다.
 
-### 코덱스
+### 현재 사용 중인 도구
 
-- 코드 생성 및 리팩토링 클로드 코드 · 아키텍처 검토, 구현 및 기술 문서
+- ChatGPT 플러스 (2023년부터) · 분석, 아키텍처, 반복 및 문서화
+
+- 코덱스 · 코드 생성 및 리팩토링
+
+- 클로드 코드 · 아키텍처 검토, 구현 및 기술 문서
 
 - 반중력 · 개발 및 자동화 흐름 가속화
 
 - VS 코드/OpenCode · AI 지원이 통합된 개발 환경
 
-- 흐름에서 AI를 어디에 적용하나요? · 기술진단 및 아키텍처 분석
+### 흐름에서 AI를 어디에 적용하나요?
 
-- 솔루션 설계 및 결정 검증 · 구현, 리팩토링 및 테스트
+- 기술진단 및 아키텍처 분석
 
-### 기술 문서 및 프로필별
+- 솔루션 설계 및 결정 검증
+
+- 구현, 리팩토링 및 테스트
+
+- 기술 문서 및 프로필별
 
 - 프로젝트 가속화 및 리포지토리 반복
 
-- "나는 내 자신의 기술적 판단, 인간의 검증 및 아키텍처 방향을 결합합니다. AI는 기술적 역량, 속도 및 범위를 증폭시키지만 경험을 대체하지는 않습니다."
+"나는 내 자신의 기술적 판단, 인간의 검증 및 아키텍처 방향을 결합합니다. AI는 기술적 역량, 속도 및 범위를 증폭시키지만 경험을 대체하지는 않습니다."
 
-- 실제 전문 범위
-
-- 명확한 계층 구조: 핵심 정체성이 먼저, 자연 확장이 다음, 보완 범위가 마지막입니다.
-
-- 🎯 기본 ID
-
-솔루션 설계자
-
-## 소프트웨어 설계자
+## 실제 전문 범위
 
 <!-- portfolio-section:roles -->
 
-레거시 현대화 설계자
+명확한 계층 구조: 핵심 정체성이 먼저, 자연 확장이 다음, 보완 범위가 마지막입니다.
 
-### 수석 풀스택 개발자
+### 🎯 기본 ID
+
+실제 플랫폼의 아키텍처, 개발 및 운영 경력이 16년 이상입니다. 자체 기술 기준과 인간의 검증을 통해 운영 중단, 시스템 통합, 프로세스 자동화 및 AI 응용 없이 점진적인 현대화를 진행합니다.
+
+### ↗ 자연스러운 확장 — 힘을 가지고 감당할 수 있는 포지션
+
+직접적인 경험, 검증 가능한 프로젝트 및 AI 지원 흐름이 뒷받침됩니다.
+
+### 기술 리더 / 기술 리드
 
 기술 프로젝트 관리, 아키텍처 정의, 중요한 결정 검토, 팀 지원, 기존 시스템 현대화, 비즈니스 목표와 유지 관리 가능한 기술 솔루션 간의 연결.
 
-### 기술 관리
+### AI 오케스트레이션 엔지니어
 
-기술 표준
+LangGraph, FastAPI 및 MCP를 사용한 에이전트 시스템 설계. 상태 저장 에이전트, 조건부 경로 및 복원력.
 
-### 운영 연속성
+### AI 자동화 엔지니어
 
-AI 오케스트레이션 엔지니어
+n8n, Python 및 탄력적인 오케스트레이터를 사용한 흐름 자동화입니다. 회로 차단기, 멱등성 및 관찰 가능성.
 
-### MCP
+### 솔루션 엔지니어
 
-AI 자동화 엔지니어
-
-### 그라파나
-
-솔루션 엔지니어
+실제 데모 및 PoC, 기술-비즈니스 커뮤니케이션, 요구 사항 및 고객 중심 아키텍처.
 
 ### 기술 제품 빌더
 
@@ -858,29 +912,29 @@ AI 자동화 엔지니어
 
 기술 보고관으로 445시간 이상 가르쳤습니다(2003~2004, 2011): 웹 프로그래밍, HTML/CSS, Office 및 하드웨어. 다운증후군 아동을 위한 웹 교육 환경의 대학 학위(참고 6.7) 컴퓨터 및 정보학 엔지니어(UTA) + 실제 교육 평가 플랫폼 운영 16년.
 
-### 교육 플랫폼
+### 🧭 나는 어떤 유형의 기술 리더십을 제공합니까?
 
-🧭 나는 어떤 유형의 기술 리더십을 제공합니까?
+- 단순한 관리가 아닌 실질적인 기술 리더십.
 
-### 팀, 채용 담당자 및 연속성을 위한 명확한 문서입니다.
+- 실제 생산 경험을 바탕으로 한 결정입니다.
+
+- 운영 중단 없이 점진적인 현대화.
+
+- 팀, 채용 담당자 및 연속성을 위한 명확한 문서입니다.
 
 - AI는 전문적인 판단을 대신하는 것이 아니라 기술적 증폭기로서의 역할을 합니다.
 
 - 안정성, 유지 관리성, 보안 및 기술 부채 감소에 중점을 둡니다.
 
-- ⚙️ 보조 범위
+### ⚙️ 보조 범위
 
-- 프로필의 논리적 확장입니다. 나는 내 주요 정체성이 아닌 상황이나 프로젝트에서 필요할 때 이러한 역할을 맡습니다.
+프로필의 논리적 확장입니다. 나는 내 주요 정체성이 아닌 상황이나 프로젝트에서 필요할 때 이러한 역할을 맡습니다.
 
-- 플랫폼 엔지니어
+### ✅ 왜 이 범위를 가정할 수 있나요?
 
-- DevOps / CI-CD 엔지니어
+- 기술적 리더십 — 장비에 대한 기술 가이드, 표준 정의, 위험 검토 및 중요한 결정 지원.
 
-### 클라우드 / AWS 엔지니어
-
-기술보고관
-
-### — 루트부터 프로덕션까지 시스템을 설계하고 발전시킵니다.
+- 솔루션 아키텍처 — 루트부터 프로덕션까지 시스템을 설계하고 발전시킵니다.
 
 - 기존 현대화 — 절단 작업 없이 레거시 시스템을 사용한 지 16년 이상.
 
@@ -896,188 +950,188 @@ AI 자동화 엔지니어
 
 - 협업 및 문서화 — 프로필별 문서, RECRUITER.md, 저장소의 검증 가능한 증거.
 
-- 🔗 상황에 따른 관련 역할 프로젝트 유형, 회사 또는 특정 요구 사항에 따라 주소 지정이 가능합니다.
+### 🔗 상황에 따른 관련 역할
 
-- AI 에이전트 개발자 프롬프트 엔지니어
+프로젝트 유형, 회사 또는 특정 요구 사항에 따라 주소 지정이 가능합니다.
 
-### GenAI 제품 빌더
-
-자동화 책임자 / AI 도입
-
-## 기능 검증
+## 서비스
 
 <!-- portfolio-section:servicios -->
 
-기술 감사
+실제 아키텍처, 현대화 및 지속 가능한 기술 발전에 맞춰 단계적으로 개입합니다.
 
-### 청소 및 복구
+### AI 생성 코드 감사
 
-AI 거버넌스
+이미 보조자 및 에이전트와 함께 개발 중인 팀을 위한 기능 검증, 기술 감사, 기술 부채 정리 및 감소, AI 거버넌스입니다.
 
-### CI/CD
+### 레거시 시스템 현대화
 
-품질보증
+점진적인 리팩터링, PHP/스택 레거시 마이그레이션, CI/CD, 자동화된 테스트 및 절단 작업 없이 안전한 배포.
 
-### 탄력성
+### 프로세스 및 워크플로 자동화
 
-응용 AI 통합
+n8n, Python 및 탄력적인 오케스트레이터를 사용하여 자동화된 흐름을 설계하고 구현합니다. 회로 차단기, 멱등성 및 관측 가능성이 포함되어 있습니다.
 
-### 올라마
+### 응용 AI 통합
 
-FastAPI
+에이전트, LLM 및 AI 지원 흐름을 실제 제품 및 프로세스에 통합합니다. LangGraph, MCP, Ollama 및 FastAPI.
 
-### OIDC
+### 클라우드 아키텍처, CI/CD 및 관찰 가능성
 
-람다/SAM
+AWS(ECS/EKS, Lambda/SAM, DynamoDB, Cognito, EventBridge/SQS/SNS, CloudWatch/X-Ray, S3/CloudFront), Terraform, OIDC, FinOps, GitHub/GitLab CI 및 Prometheus/Grafana.
 
-### 빠른 승리
+### 기술 진단 및 진화 계획
 
-프리랜서 · 협업 양식
+종합적인 평가: 위험, 기술적 부채, 성능, 비용 및 실행 가능한 빠른 승리를 위한 우선순위 로드맵.
 
-[리팩터링](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[전체 서비스 보기](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## 레거시
+## 프리랜서 · 협업 양식
 
 <!-- portfolio-section:modalidades -->
 
-통합
+저는 문제, 심각도, 범위 및 필요한 참여 수준에 따라 유연한 형식으로 작업합니다.
 
-### 자동화
+### 한정 프로젝트
 
-Bag of Hours / 전문가 지원
+특정 현대화, 통합, 특정 자동화, 중요한 개선 또는 특정 결과물을 위한 것입니다.
 
-### 고위 지원
+### Bag of Hours / 전문가 지원
 
-월간 지원
+기술적 결정을 가속화하고, 아키텍처를 잠금 해제하고, 구현을 검증하거나, 병목 현상을 해결해야 하는 팀을 위한 것입니다.
 
-### 관측 가능성
+### 월간 지원
 
-진단 + 로드맵
+지속적인 발전, 고위 지원, 기술 로드맵, 운영 연속성 및 점진적인 개선을 위해.
 
-### 빠른 승리
+### 진단 + 로드맵
 
-기술-상업 협력
+상황을 정리하고, 위험을 식별하고, 결정의 우선순위를 정하고, 현실적인 구현 전략을 정의합니다.
 
-### 이해관계자
+### 기술-상업 협력
 
-현대화, 구조 및 응용 AI
+고객 또는 이해관계자와의 대화를 지원하려면 요구 사항을 실행 가능한 솔루션으로 변환하고 사전 판매 또는 기술 정의를 동반하십시오.
 
-### AI 응용
+### 현대화, 구조 및 응용 AI
 
-적절한 양식을 어떻게 정의합니까?
+취약한 시스템, 실시간 운영, 보류 중인 자동화, 아키텍처 결정, 클라우드/CI-CD, 관찰 가능성 또는 실용적인 AI 채택이 있는 경우 지원합니다.
 
-### 예상 리더십 수준
+### 적절한 양식을 어떻게 정의합니까?
 
-범위에 대해 이야기해보자
+실제로 저는 검색, 아키텍처, 실행, 테스트, 문서화, 조정 및 후속 지원을 분리합니다. 주문이 여러 레이어를 혼합하는 경우에는 기대가 분산되는 것을 피하기 위해 단계적으로 또는 월간 용량별로 주문합니다.
 
-### 다운로드 센터
+### 공시된 고정 금리 없음
 
-기본 버전과 공개 전문 문서에 액세스하세요.
+각 개입은 복잡성, 위험, 긴급성 및 참여 수준에 따라 달라지므로 고정 요율을 게시하지 않습니다. 나는 적절한 방식을 제안하기 위해 먼저 목표와 범위를 검토하는 것을 선호합니다.
 
-스마트 모드
+프로젝트, 전문가 지원 또는 특정 협력? 맥락을 논의하고 최상의 작업 형식을 검토해 보겠습니다.
 
-[추천](https://vladimiracunadev-create.github.io/#contacto)
+[범위에 대해 이야기해보자](https://vladimiracunadev-create.github.io/#contacto)
 
-## 장비 감지 중...
+## 다운로드 센터
 
 <!-- portfolio-section:descargas -->
 
-수동 선택
+기본 버전과 공개 전문 문서에 액세스하세요.
 
-### 안드로이드 (APK)
+### 추천
 
-PWA 설치
+장비 감지 중...
 
-### 공개 아티팩트
+### 다른 버전
 
-이력서
+자동 감지가 장치와 일치하지 않는 경우 이 링크를 사용하세요.
 
-### 이력서 ATS
+### PDF 문서
 
-기술 파일
+언어 선택기는 각 다운로드를 활성 언어의 해당 PDF로 변경합니다.
 
-robots.txt
+유효성 노트는 CEIS Marist Foundation이 아닌 전문가가 발행한 지원 문서입니다. 2026년 권한 변경을 맥락화하고 역사적인 추천서와 함께 검토해야 합니다.
 
-사이트맵.xml
+성과 보고서는 관찰 가능한 결과를 요약하고 이력서나 포트폴리오를 교체하지 않고도 외부 검증을 용이하게 하기 위해 별도로 게시됩니다.
 
-llm.txt
+이력서는 특정 위치를 지정하지 않고 고전적이고 완전한 형식의 일반적인 문서입니다. 직책에 특이한 이름이 있더라도 모든 선택 프로세스에 유용합니다.
 
-### 사이트 루트(SEO + AI)의 검색 파일입니다.
+### 기술 파일
 
-까지
+사이트 루트(SEO + AI)의 검색 파일입니다.
 
-[PDF 문서](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[안드로이드 (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[추천서](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[포트폴리오](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[CEIS 유효성 참고 사항](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[이력서](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[성과 보고서](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[이력서 채용 담당자](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[언어 선택기는 각 다운로드를 활성 언어의 해당 PDF로 변경합니다.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[이력서 ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[유효성 노트는 CEIS Marist Foundation이 아닌 전문가가 발행한 지원 문서입니다. 2026년 권한 변경을 맥락화하고 역사적인 추천서와 함께 검토해야 합니다.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[추천서](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[성과 보고서는 관찰 가능한 결과를 요약하고 이력서나 포트폴리오를 교체하지 않고도 외부 검증을 용이하게 하기 위해 별도로 게시됩니다.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[CEIS 유효성 참고 사항](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[이력서는 특정 위치를 지정하지 않고 고전적이고 완전한 형식의 일반적인 문서입니다. 직책에 특이한 이름이 있더라도 모든 선택 프로세스에 유용합니다.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[CEIS 경력 증명서](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[채용정보](https://vladimiracunadev-create.github.io/robots.txt)
+[결격 사유 조회](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[기관 프로젝트의 경우 참조를 통해 검증이 수행됩니다.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[성과 보고서](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[요약 업적 및 검증](https://vladimiracunadev-create.github.io/llm.txt)
+[robots.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## 중요한 프로세스 및 보고서 생성의 개선이 예상됩니다.
+[사이트맵.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## 채용정보
 
 <!-- portfolio-section:referencias -->
 
-거의 감소
+기관 프로젝트의 경우 참조를 통해 검증이 수행됩니다.
 
-### 배터리 온라인의 운영 마찰 및 지원.
+### 요약 업적 및 검증
 
-- 대략적인 최적화 80% 데이터베이스 구성 요소 및 코드에 있습니다.
+- 까지 80% 중요한 프로세스 및 보고서 생성의 개선이 예상됩니다.
 
-- 최대 동시 주목 90% 전선 5개
+- 거의 감소 90% 배터리 온라인의 운영 마찰 및 지원.
 
-- 특정 기간 동안의 작업. 45% 이 수치는 전문가가 발행한 공식 성명서에 제시되어 있으며 업무 상황과 일반적인 범위를 검증하기 위한 외부 참조가 포함되어 있습니다.
+- 대략적인 최적화 45% 데이터베이스 구성 요소 및 코드에 있습니다.
 
-- 진술 참조 장 클로드 듀프리 마지막 직속 상사
+- 최대 동시 주목 전선 5개 특정 기간 동안의 작업.
 
-핸드폰
+이 수치는 전문가가 발행한 공식 성명서에 제시되어 있으며 업무 상황과 일반적인 범위를 검증하기 위한 외부 참조가 포함되어 있습니다.
 
-### 명함 · 내 직업 세부 정보를 저장하거나 QR 코드를 사용하여 이 포트폴리오를 공유하세요. 뒷면에는 웹 애플리케이션, 클라우드 아키텍처, 데이터, API, AI, 자동화 및 사이버 보안 등 내 서비스 영역이 요약되어 있습니다.
+### 장 클로드 듀프리 · 마지막 직속 상사
 
-전면·연락처 및 QR코드 : +56 9 9415 6984
+핸드폰 : +56 9 9415 6984
 
-Reverso · 기술 솔루션 및 서비스
+필요하시면 서면 요약과 영향 예시를 보내드릴 수 있습니다.
 
-[필요하시면 서면 요약과 영향 예시를 보내드릴 수 있습니다.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[진술 참조](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## 전면 다운로드
+## 명함
 
 <!-- portfolio-section:tarjeta -->
 
-역방향 다운로드
+내 직업 세부 정보를 저장하거나 QR 코드를 사용하여 이 포트폴리오를 공유하세요. 뒷면에는 웹 애플리케이션, 클라우드 아키텍처, 데이터, API, AI, 자동화 및 사이버 보안 등 내 서비스 영역이 요약되어 있습니다.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[이메일](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[전면 다운로드](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev@gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[역방향 다운로드](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## 앱 설치
+## 연락처
 
 <!-- portfolio-section:contacto -->
 
-이메일 복사
+AI 현대화, 자동화, 아키텍처 또는 통합을 적용하시겠습니까? 나에게 편지를 보내십시오.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Slack과 같은 협업 채널을 통해 팀 및 기술 커뮤니티에 빠르게 통합할 수 있습니다.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev@gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[HTML + CSS + JS로 제작되었습니다.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[AI 코드 감사](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

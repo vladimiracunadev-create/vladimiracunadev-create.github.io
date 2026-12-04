@@ -14,7 +14,7 @@ Przepływ rozwoju wspierany przez IA - ChatGPT Plus · Claude Code · Antigravit
 
 Interfejs przygotowany do wiele języków , widok Reclute / Normal / Deep / Freelance , motyw światło / ciemność i rozmieszczenie WWW, PWA i APK .
 
-Informacje na temat zaktualizowanego portfela do 2026-11-09, 15:38 ((USA / Santiago).
+Informacje na temat zaktualizowanego portfela do 2026-12-04, 11:49 ((USA / Santiago).
 
 ### Kim jestem zawodowo?
 
@@ -342,6 +342,10 @@ Film, lista lub YouTube COMPLETE CANAL → tekst z znakami czasu. Szept 100% lok
 
 Federalny kompas, który łączy 30 realnych wycieczek w 6 obszarach z mapami wizualnymi i dostępnym portalem offline; nie jest on liczony jako dodatkowy program.
 
+### Universal Api Orchestrator · Projekt
+
+Gateway autoalojado en FastaPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Team, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhacks firmados y escrituras con aprobación e idepotencia: consultar nunca autoriza enviar
+
 ### Laboratoria inżynieryjne
 
 ### Docker Labs · Infra Hub
@@ -401,6 +405,10 @@ Open base engineering program · 74 klasy w 15 częściach · 230 h · Od modelo
 ### Ramowe Ekosystemy Labs · Projekt
 
 Laboratorium klasy porównawczej: ta sama umowa wykonywalna, bez adapterów, przeciwko Express, FastaPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte i więcej. 149 klas w 12 częściach (70 zbudowanych, 397 przypadków zweryfikowanych w CI) · 210 źródeł z ISBN / DOI · bezpieczeństwo, dane, interfejs
+
+### Stosowane laboratorium analizy danych i oceny · Projekt
+
+Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
 
 ### Stosowane oceny oddziaływania
 
@@ -494,11 +502,19 @@ Program psychometryczny i oceny - 5 instrumentów - 344 przedmioty - 81 skal - d
 
 480 klas, 40 części i 8 etapów · fundacje → produkt, architektura, bezpieczeństwo, DevOps, SRE, SPEC, IA i systemy multiagencyjne · stan redakcyjny zadeklarowany przez repozytorium.
 
-### Zobacz pozostałe
+### Astronomika astrofizyka kosmiczne nauki inżynieria aeroprzestrzenna Program nauczania · Projekt
 
-Nauka i edukacja
+Program integracyjny en español · 2.077 klasy planificadas · 12 áreas · 133 bloki · 24 rutas profesionales · astronomia, astrofísica, ciencias espaciales e ingeniería aeroespacial · estándar pedagógico, trazabilidad y accessibitad · licencias diferenciadas
 
-### Repo (GitHub)
+### Uczenie się zbiorów danych ścieżek · Projekt
+
+Datasets multiconocimiento en JSONL con procedurencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1 ° básico chileno, 16.386 registros · Python 3.11 +
+
+### Nauka i edukacja
+
+### Laboratorium genomu ludzkiego
+
+Ewolucyjna i powtarzalna platforma naukowa dla genetyki molekularnej i genetycznej (v1.0.0): weryfikowalny rdzeń TypeScript (sekwencje, tłumaczenia, ORF, warianty, G- quádruplex), kontrakty na wyniki naukowe, czytniki FASTA / GF3 / VCF, naukowe CLI, laboratorium PWA i gra edukacyjna.
 
 ### Przygody skrzypiec · Projekt
 
@@ -506,15 +522,13 @@ Moja przygoda z Violin · Edukacyjna App uczyć się skrzypiec od 10 · 24 lekcj
 
 ⚡ Kilka projektów tego portfela opracowano przy pomocy przepływu wspomaganego przez IA (Claude Code · ChatGPT Plus · Antigravity) w połączeniu z techniczną walidacją i kierunkiem architektonicznym.
 
+### Ostatnie opinie (samochód)
+
+Jest ładowany z publicznych API GitHub i GitLab (zamówione przez aktualizację).
+
+### Ostatnie działania (self)
+
 ⬆ zobowiązania · hs / MR · wydania - GitHub i GitLab w czasie rzeczywistym.
-
-### Chodźmy na żywo.
-
-Publiczne powiązania w celu zobaczenia rzeczywistych wdrożeń (w stosownych przypadkach).
-
-### Portfolio Web · Strony GitHub
-
-Portfolio internetowe w 22 językach używanych w GitHub Strony za pośrednictwem GitHub Akcje. PWA można zainstalować, Lighthouse 100, 154 PDF generowane przez rurociąg i JSON i18n API.
 
 [Zob. odniesienie](https://vladimiracunadev-create.github.io/#referencias)
 
@@ -592,6 +606,8 @@ Portfolio internetowe w 22 językach używanych w GitHub Strony za pośrednictwe
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Release v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -647,6 +663,8 @@ Portfolio internetowe w 22 językach używanych w GitHub Strony za pośrednictwe
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/database-systems-labs)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/framework-ecosystems-labs)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab)
 
 [GitHub](https://github.com/vladimiracunadev-create/langgraph-realworld)
 
@@ -706,17 +724,23 @@ Portfolio internetowe w 22 językach używanych w GitHub Strony za pośrednictwe
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/modern-software-engineering-program)
 
-[Laboratorium genomu ludzkiego](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
-[Ostatnie opinie (samochód)](https://github.com/vladimiracunadev-create/violin-adventure)
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/violin-adventure)
 
-## Patrz strona
+## Chodźmy na żywo.
 
 <!-- portfolio-section:demos -->
 
-GitHub
+Publiczne powiązania w celu zobaczenia rzeczywistych wdrożeń (w stosownych przypadkach).
+
+### Portfolio Web · Strony GitHub
+
+Portfolio internetowe w 22 językach używanych w GitHub Strony za pośrednictwem GitHub Akcje. PWA można zainstalować, Lighthouse 100, 154 PDF generowane przez rurociąg i JSON i18n API.
 
 ### AWS S3 + GitHub Actions
 
@@ -734,113 +758,143 @@ Stałe wdrażanie z automatycznym budynkiem, SSL i izolowanym środowiskiem (mai
 
 Lokalny "hub" do zbadania laboratoriów po stosie. Idealny do technicznych wywiadów.
 
-### 2025-Bieżący
+[Patrz strona](https://vladimiracunadev-create.github.io/)
 
-Przejście (laboratoria + portfolio)
-
-[Zobacz demo](https://vladimiracunadev-create.github.io/)
-
-[GitHub Repo](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
+[GitHub](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io)
 
 [Zobacz demo](https://mi-pagina-scrum-123.s3.us-east-2.amazonaws.com/index.html)
 
-[GitLab Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
+[GitHub Repo](https://github.com/vladimiracunadev-create/proyectos-aws)
 
-[Główne zapotrzebowanie](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
+[Zobacz demo](http://finops-vladimir-portfolio-case-l.s3-website.us-east-2.amazonaws.com)
 
-[Demo dev](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
+[GitLab Repo](https://gitlab.com/vladimir.acuna.dev-group/vladimir.acuna.dev-group)
 
-[Doświadczenie](https://main.d3r1wuymolxagh.amplifyapp.com/)
+[Główne zapotrzebowanie](https://main.d3r1wuymolxagh.amplifyapp.com/)
 
-[Podsumowanie przez etapy (w celu uzyskania szczegółów należy użyć "Głębokiego" widoku).](https://dev.d20m8tc0banvg.amplifyapp.com/)
+[Demo dev](https://dev.d20m8tc0banvg.amplifyapp.com/)
 
-## Normalizacja środowisk, laboratoriów Docker / AWS, automatyzacja, obserwacja i prototypy z lokalnym IA.
+## Doświadczenie
 
 <!-- portfolio-section:experiencia -->
 
-Dokumentacja powtarzalna według profilu (rekruter, deweloper i przypadki praktyczne).
+Podsumowanie przez etapy (w celu uzyskania szczegółów należy użyć "Głębokiego" widoku).
 
-### 14 lat
+### Przejście (laboratoria + portfolio)
 
-Fundacja CEIS Maristas
+Normalizacja środowisk, laboratoriów Docker / AWS, automatyzacja, obserwacja i prototypy z lokalnym IA.
 
-- Architektura, rozwój i działanie edukacyjnych / psychometrycznych platform internetowych. Optymalizacja SQL / performance. Bezpieczeństwo operacyjne: analiza sądowa ataków, zarządzanie logowaniem i testowanie za pomocą OWASP ZAP i JMeter.
+- Dokumentacja powtarzalna według profilu (rekruter, deweloper i przypadki praktyczne).
 
-- Bezpieczeństwo:
+- Skup się na praktyce: gałęzie, PR, CI / CD, Strony i wydania.
 
-### Zarządzanie i analiza dziennika środowiska serwera i PHP: czyszczenie kodu i wykrywanie nieprawidłowej aktywności z nieznanego IP.
+### Fundacja CEIS Maristas
 
-Szerokość systemowa
+Architektura, rozwój i działanie edukacyjnych / psychometrycznych platform internetowych. Optymalizacja SQL / performance. Bezpieczeństwo operacyjne: analiza sądowa ataków, zarządzanie logowaniem i testowanie za pomocą OWASP ZAP i JMeter.
 
-- ZAP OWASP (symulacja ataków) i badania obciążenia
+- Bezpieczeństwo: analizę sądową ataków serwerów przy więcej niż jednej okazji, określając pochodzenie, wektor wejściowy i zasięg.
 
-- Apache JMeter
+- Zarządzanie i analiza dziennika środowiska serwera i PHP: czyszczenie kodu i wykrywanie nieprawidłowej aktywności z nieznanego IP.
 
-- Szkolenia w zakresie bezpieczeństwa cybernetycznego w czasie pandemii i późniejsze rozmowy instytucjonalne na temat bezpieczeństwa cybernetycznego. Profil hybrydowy Biznes + IT Szkolenia techniczne w zakresie zarządzania przedsiębiorstwem: procesy, wydajność, marketing i pomiary. .
+- Szerokość systemowa ZAP OWASP (symulacja ataków) i badania obciążenia Apache JMeter .
 
-- Przepływy rozwojowe wspierane przez IA
+- Szkolenia w zakresie bezpieczeństwa cybernetycznego w czasie pandemii i późniejsze rozmowy instytucjonalne na temat bezpieczeństwa cybernetycznego.
 
-### Narzędzia do aktywnego użytkowania
+Zaświadczenie o doświadczeniu (30 listopada 2026 r.) · Fundación CEIS Orientación
 
-ChatGPT Plus
+Potwierdzone stanowisko: analityk i programista, od 1 maja 2011 r. do 30 października 2025 r.
 
-## (od 2023 r.)
+- Zbieranie wymagań, analiza, projektowanie, programowanie, testowanie, wdrażanie, dokumentowanie i utrzymanie aplikacji webowych i systemów instytucji.
+
+- Rozwój, aktualizacja i wsparcie platform PCA (ocena wyników nauczania) oraz psychoedukacyjnych baterii testów (Batería Online).
+
+- Projektowanie i zarządzanie relacyjnymi bazami danych, procedurami składowanymi i zapytaniami, integralność danych i optymalizacja wydajności.
+
+- Import, migracja, czyszczenie i walidacja danych; automatyzacja procesów pozyskiwania, przetwarzania i konsolidacji informacji.
+
+- Tworzenie raportów PDF i Excel ze wskaźnikami, percentylami i wynikami według klas, poziomów i szkół.
+
+- Modernizacja istniejących systemów, aktualizacja PHP, bibliotek i komponentów webowych; optymalizacja kodu i czasów odpowiedzi.
+
+- Wdrażanie progresywnych aplikacji webowych (PWA), pamięci lokalnej oraz mechanizmów pracy offline i synchronizacji.
+
+- Techniczna administracja usługami webowymi, analiza logów Apache i PHP, diagnozowanie incydentów i ciągłość działania.
+
+- Walidacja danych wejściowych, zabezpieczenia, analiza incydentów oraz testy podatności i wydajności z użyciem OWASP ZAP i Apache JMeter.
+
+- Utrzymanie strony instytucji i obsługa masowej korespondencji e-mail, w tym automatyzacja wysyłek.
+
+- Wsparcie techniczne i funkcjonalne dla zespołów Fundacji i użytkowników w szkołach; koordynacja wymagań i rozwiązywanie problemów.
+
+- Dostosowanie i cyfryzacja usług edukacyjnych w czasie pandemii, przyczyniające się do przejścia z trybu stacjonarnego na zdalny.
+
+### Biznes + IT
+
+Szkolenia techniczne w zakresie zarządzania przedsiębiorstwem: procesy, wydajność, marketing i pomiary.
+
+[Zaświadczenie o doświadczeniu CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
+
+## Przepływy rozwojowe wspierane przez IA
 
 <!-- portfolio-section:flujo-ia -->
 
-analizy, architektury, iteracji i dokumentacji
+Używam narzędzi oceny oddziaływania jako prawdziwych przyspieszaczy technicznych w projektach, a nie jako substytutów dla własnego kryterium.
 
-### Kodeks
+### Narzędzia do aktywnego użytkowania
 
-- generowanie i refakturowanie kodu Kod Claude 'a · przegląd architektoniczny, wdrażanie i dokumentacja techniczna
+- ChatGPT Plus (od 2023 r.) · analizy, architektury, iteracji i dokumentacji
+
+- Kodeks · generowanie i refakturowanie kodu
+
+- Kod Claude 'a · przegląd architektoniczny, wdrażanie i dokumentacja techniczna
 
 - Przeciwgrawitacyjne · przyspieszenie rozwoju i automatyzacji przepływów
 
 - Kod VS / OpenCode · środowiska rozwojowe ze zintegrowaną pomocą w zakresie oceny oddziaływania
 
-- Gdzie stosuję ocenę oddziaływania w przepływie · Diagnostyka techniczna i analiza architektury
+### Gdzie stosuję ocenę oddziaływania w przepływie
 
-- Projekt rozwiązania i zatwierdzenie decyzji · Wdrażanie, refakturowanie i testowanie
+- Diagnostyka techniczna i analiza architektury
 
-### Dokumentacja techniczna i profilowa
+- Projekt rozwiązania i zatwierdzenie decyzji
+
+- Wdrażanie, refakturowanie i testowanie
+
+- Dokumentacja techniczna i profilowa
 
 - Przyspieszenie projektu i iteracja repozytorium
 
-- "Łączę kryteria techniczne własnego, ludzkiego i architektonicznego kierunku. IA wzmacnia pojemność, szybkość i zasięg techniczny - nie zastępuje doświadczenia ".
+"Łączę kryteria techniczne własnego, ludzkiego i architektonicznego kierunku. IA wzmacnia pojemność, szybkość i zasięg techniczny - nie zastępuje doświadczenia ".
 
-- Zakres stosowania w praktyce zawodowej
-
-- Czysta Hierarchia: pierwsza główna tożsamość, potem naturalna ekspansja, uzupełniający zasięg na końcu.
-
-- 🎯 Identyfikacja główna
-
-Architekt rozwiązań
-
-## Architekt oprogramowania
+## Zakres stosowania w praktyce zawodowej
 
 <!-- portfolio-section:roles -->
 
-Architekt modernizacji dziedzictwa
+Czysta Hierarchia: pierwsza główna tożsamość, potem naturalna ekspansja, uzupełniający zasięg na końcu.
 
-### Starszy programista Full- Stack
+### 🎯 Identyfikacja główna
+
+16 + lat architektury, rozwoju i eksploatacji prawdziwych platform. Postępowa modernizacja bez cięcia, integracja systemów, automatyzacja procesów i stosowane IA - z kryterium technicznego i ludzkiej walidacji.
+
+### ↗ Naturalna ekspansja - ładunki mogę przyjąć z siłą
+
+wspieranych przez bezpośrednie doświadczenie, weryfikowalne projekty i przepływ wspierany przez IA-
+
+### Lider technologiczny / Prowadzenie technologii
 
 Kierunek projektu technicznego, definicja architektury, przegląd decyzji krytycznych, towarzyszenie sprzętowi, modernizacja istniejących systemów oraz połączenie między celami biznesowymi a zrównoważonymi rozwiązaniami technologicznymi.
 
-### Dyrekcja Techniczna
+### Inżynier Orkiestry AI
 
-Normy techniczne
+Projekt systemów agenowych z LangGraph, FastaPI i MCP. Agenci ze stanem, warunkowe trasy i odporność.
 
-### Ciągłość działania
+### Inżynier automatyzacji AI
 
-Inżynier Orkiestry AI
+Automatyzacja przepływu z n8n, Python i odporne orkiestratorów. Circuit Breaker, Idempotencja i obserwacja.
 
-### MCP
+### Inżynier rozwiązań
 
-Inżynier automatyzacji AI
-
-### GrafanaCity in New Jersey USA
-
-Inżynier rozwiązań
+Dajemy i PoCs prawdziwą, techniczną komunikację - biznes, wymagania i architektura zorientowana na klienta.
 
 ### Techniczny budowniczy produktów
 
@@ -858,29 +912,29 @@ Działanie, ciągłość i rozwój platform z naciskiem na zmniejszenie tarcia, 
 
 445 + godzin w charakterze sprawozdawcy technicznego (2003- 2004, 2011): programowanie internetowe, HTML / CSS, Office i hardware. Ukończenie studiów na temat środowiska edukacyjnego dla dzieci z zespołem Downa (uwaga 6.7). Ing. w zakresie komputeryzacji i informatyki (UTA) + 16 lat pracy na prawdziwych platformach oceny edukacyjnej.
 
-### Platformy edukacyjne
+### 🧭 Jakie technologiczne przywództwo oferuję
 
-🧭 Jakie technologiczne przywództwo oferuję
+- Praktyczne przywództwo techniczne, nie tylko administracyjne.
 
-### Przejrzysta dokumentacja dla zespołów, rekruterów i ciągłości.
+- Decyzje oparte na rzeczywistych doświadczeniach produkcyjnych.
+
+- Stopniowa modernizacja bez przerywania pracy.
+
+- Przejrzysta dokumentacja dla zespołów, rekruterów i ciągłości.
 
 - IA jako wzmacniacz techniczny, a nie jako substytut kryterium zawodowego.
 
 - Podejście do stabilności, stabilności, bezpieczeństwa i redukcji zadłużenia technicznego.
 
-- ⚙️ Zakres uzupełniający
+### ⚙️ Zakres uzupełniający
 
-- Logiczne rozszerzenie profilu. Biorę na siebie te role, gdy kontekst lub projekt wymaga tego, nie jako głównej tożsamości.
+Logiczne rozszerzenie profilu. Biorę na siebie te role, gdy kontekst lub projekt wymaga tego, nie jako głównej tożsamości.
 
-- Inżynier platformy
+### ✅ Dlaczego mogę wziąć ten zakres
 
-- Devops / Cyc- CD Engineer
+- Wiodąca pozycja technologiczna — Przewodnik techniczny dotyczący urządzeń, określenie norm, przegląd ryzyka i monitorowanie w podejmowaniu decyzji krytycznych.
 
-### Inżynier chmur / AWS
-
-Sprawozdawca techniczny
-
-### — Projektowanie i ewolucja systemów od korzenia do produkcji.
+- Projekt rozwiązań — Projektowanie i ewolucja systemów od korzenia do produkcji.
 
 - Modernizacja prawa — 16 + lat z odziedziczonych systemów bez cięcia operacji.
 
@@ -896,188 +950,188 @@ Sprawozdawca techniczny
 
 - Współpraca i dokumentacja — DC według profilu, RESRUITER.md, dowody weryfikowalne w repos.
 
-- 🔗 Poszczególne role w zależności od kontekstu Zbywalne według rodzaju projektu, firmy lub szczególnych potrzeb.
+### 🔗 Poszczególne role w zależności od kontekstu
 
-- Programista AI Agent Inżynier szybkiego ruchu
+Zbywalne według rodzaju projektu, firmy lub szczególnych potrzeb.
 
-### GenaI Product Builder
-
-Szef ds. automatyki / Adopcji ptasiej grypy
-
-## Weryfikacja funkcjonalna
+## Usługi
 
 <!-- portfolio-section:servicios -->
 
-Audyt techniczny
+Interwencje w etapach dostosowanych do prawdziwej architektury, modernizacji i zrównoważonej ewolucji technicznej.
 
-### Czyszczenie i odzysk
+### Audyt kodów przeprowadzony przez IA
 
-Zarządzanie oceną oddziaływania
+Sprawdzenie funkcjonalne, audyt techniczny, techniczne rozliczanie i redukcja zadłużenia oraz zarządzanie oceną skutków dla zespołów już opracowanych z asystentami i agentami.
 
-### CI / CD
+### Modernizacja systemów legacy
 
-QA
+Postępowy współczynnik regresji, PHP / stop dotychczasowej migracji, CI / CD, automatyczne testowanie i bezpieczne wdrażanie bez operacji cięcia.
 
-### Rezylidencja
+### Automatyzacja procesów i przepływu pracy
 
-Integracja zastosowanych ocen oddziaływania
+Projektowanie i wdrażanie zautomatyzowanych przepływów z n8n, Python i odporne orkiestratorów. Obwód Breaker, Niezdolność i obserwacji w tym.
 
-### Olama
+### Integracja zastosowanych ocen oddziaływania
 
-FastaPI
+Włączenie agentów, LLM i IA- wspomaganych przepływów do rzeczywistych produktów i procesów. LangGraph, MCP, Olama i FastaPI.
 
-### ODIC
+### Architektura chmur, CI / CD i obserwacja
 
-Lambda / SAM
+AWS (ECS / EKS, Lambda / SAM, DynamiodB, Cognito, EventBridge / SQS / SNS, CloudWatch / X- Ray, S3 / CloudFront), Terraform, OIDC, FinOps, GitHub / GitLab CI i Prometeus / Grafana.
 
-### Szybkie wygrane
+### Diagnoza techniczna i plan ewolucyjny
 
-Freelance · Modele współpracy
+Kompleksowa ocena: można dokonać oceny ryzyka, zadłużenia technicznego, wyników, kosztów i priorytetowej mapy drogowej z szybkimi wygranymi.
 
-[Współczynnik](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
+[Zobacz pełną obsługę](https://vladimiracunadev-create.github.io/servicios/auditoria-codigo-ia/)
 
-## Dziedzictwo
+## Freelance · Modele współpracy
 
 <!-- portfolio-section:modalidades -->
 
-Integracje
+Pracuję w elastycznych formatach w zależności od problemu, krytyki, zakresu i poziomu zaangażowania.
 
-### Automatyzacja
+### Odcięty projekt
 
-Obsługa ekspertów / worek na godzinę
+Dla terminowej modernizacji, integracji, konkretnej automatyzacji, krytycznej poprawy lub konkretnych rezultatów.
 
-### Wsparcie dla osób starszych
+### Obsługa ekspertów / worek na godzinę
 
-Pomoc miesięczna
+Dla zespołów, które muszą przyspieszyć decyzje techniczne, odblokować architekturę, potwierdzić wdrożenie lub rozwiązać wąskie gardła.
 
-### Obserwacja
+### Pomoc miesięczna
 
-Diagnoza + mapa drogowa
+W odniesieniu do trwałej ewolucji, wsparcia wyższego szczebla, planu technicznego, ciągłości operacyjnej i stopniowej poprawy.
 
-### Szybkie wygrane
+### Diagnoza + mapa drogowa
 
-Współpraca handlowa
+Aby uporządkować kontekst, określić ryzyko, nadać priorytet decyzjom i określić realistyczną strategię wdrażania.
 
-### Zainteresowane strony
+### Współpraca handlowa
 
-Modernizacja, ratowanie i zastosowanie oceny skutków
+Aby wspierać rozmowy z klientami lub zainteresowanymi stronami, należy przetłumaczyć wymagania na realne rozwiązania i towarzyszyć predanych lub definicji technicznej.
 
-### Stosowane oceny oddziaływania
+### Modernizacja, ratowanie i zastosowanie oceny skutków
 
-Jak zdefiniować odpowiedni modalność
+Wsparcie, gdy istnieją delikatne systemy, żywa operacja, oczekujące automacje, decyzje architektoniczne, chmura / Cic @ - @ CD, obserwacyjność lub pragmatyczne przyjęcie IA.
 
-### Oczekiwany poziom przywództwa
+### Jak zdefiniować odpowiedni modalność
 
-Porozmawiajmy o tym.
+W praktyce, osobne odkrycie, architektura, wykonanie, testowanie, dokumentacja, koordynacja i późniejsze wsparcie. Jeśli zamówienie łączy kilka warstw, zamawiam go w fazach lub miesięcznych zdolności, aby uniknąć rozproszonych oczekiwań.
 
-### Centrum zrzutu
+### Brak opublikowanych stałych stawek
 
-Dostęp do rodzimych wersji i dokumentów zawodowych publicznych.
+Nie publikuję stałych stawek, ponieważ każda interwencja zmienia się w zależności od złożoności, ryzyka, pilności i poziomu zaangażowania.
 
-Tryb inteligentny
+¿Projekt, wsparcie ekspertów lub współpraca w odpowiednim czasie? Dyskutujemy kontekst i przegląd najlepszego formatu pracy.
 
-[Zalecane](https://vladimiracunadev-create.github.io/#contacto)
+[Porozmawiajmy o tym.](https://vladimiracunadev-create.github.io/#contacto)
 
-## Wykrywam sprzęt...
+## Centrum zrzutu
 
 <!-- portfolio-section:descargas -->
 
-Wybór ręczny
+Dostęp do rodzimych wersji i dokumentów zawodowych publicznych.
 
-### Android (APK)
+### Zalecane
 
-Instaluj PWA
+Wykrywam sprzęt...
 
-### Urządzenia publiczne
+### Pozostałe wersje
 
-Arkusz życia
+Użyj tych linków, jeśli automatyczna detekcja nie pasuje do urządzenia.
 
-### CV ATS
+### Dokumenty PDF
 
-Pliki techniczne
+Wyselekcjonowanie językowe zmienia każdy pobrany plik na równoważny PDF w języku aktywnym.
 
-robot.txt
+Ważna uwaga jest dokumentem wsparcia wystawionym przez profesjonalistę, a nie przez Fundación CEIS Marista. Jest to tekstualizowana zmiana władzy w 2026 roku i musi być poddana przeglądowi wraz z listem rekomendacji historycznej.
 
-sitemap.xml
+Oświadczenie o osiągnięciu jest wydawane oddzielnie w celu podsumowania obserwowalnych wyników i ułatwienia zewnętrznej walidacji bez zastępowania CV lub portfela.
 
-llm.txt
+Karta Życia jest dokumentem ogólnym: klasycznym i kompletnym formacie, bez kierowania do konkretnego ładunku. Służy do dowolnego procesu selekcji, nawet jeśli post ma nietypową nazwę.
 
-### Pliki wyszukiwania u źródła strony (SEO + IA).
+### Pliki techniczne
 
-Początek rozdziału
+Pliki wyszukiwania u źródła strony (SEO + IA).
 
-[Dokumenty PDF](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
+[Android (APK)](https://github.com/vladimiracunadev-create/vladimiracunadev-create.github.io/releases/latest/download/app-debug.apk)
 
-[List do zalecenia](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
+[Portfolio](https://vladimiracunadev-create.github.io/assets/portafolio.pdf)
 
-[Uwaga:](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
+[Arkusz życia](https://vladimiracunadev-create.github.io/assets/hoja-de-vida.pdf)
 
-[Deklaracja osiągnięć](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
+[Reclutor CV](https://vladimiracunadev-create.github.io/assets/cv-reclutador.pdf)
 
-[Wyselekcjonowanie językowe zmienia każdy pobrany plik na równoważny PDF w języku aktywnym.](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
+[CV ATS](https://vladimiracunadev-create.github.io/assets/cv-ats.pdf)
 
-[Ważna uwaga jest dokumentem wsparcia wystawionym przez profesjonalistę, a nie przez Fundación CEIS Marista. Jest to tekstualizowana zmiana władzy w 2026 roku i musi być poddana przeglądowi wraz z listem rekomendacji historycznej.](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
+[List do zalecenia](https://vladimiracunadev-create.github.io/assets/carta-recomendacion_sin_firma.pdf)
 
-[Oświadczenie o osiągnięciu jest wydawane oddzielnie w celu podsumowania obserwowalnych wyników i ułatwienia zewnętrznej walidacji bez zastępowania CV lub portfela.](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
+[Uwaga:](https://vladimiracunadev-create.github.io/assets/nota-vigencia-contexto-institucional-ceis.pdf)
 
-[Karta Życia jest dokumentem ogólnym: klasycznym i kompletnym formacie, bez kierowania do konkretnego ładunku. Służy do dowolnego procesu selekcji, nawet jeśli post ma nietypową nazwę.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Zaświadczenie o doświadczeniu CEIS](https://vladimiracunadev-create.github.io/assets/certificado-experiencia-ceis.pdf)
 
-[Odniesienia do pracy](https://vladimiracunadev-create.github.io/robots.txt)
+[Zapytanie o zakazy](https://vladimiracunadev-create.github.io/assets/consulta-inhabilidades.pdf)
 
-[W przypadku projektów instytucjonalnych walidacja jest przeprowadzana poprzez odniesienie.](https://vladimiracunadev-create.github.io/sitemap.xml)
+[Deklaracja osiągnięć](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-[Podsumowanie osiągnięć i walidacja](https://vladimiracunadev-create.github.io/llm.txt)
+[robot.txt](https://vladimiracunadev-create.github.io/robots.txt)
 
-## szacowana poprawa procesów krytycznych i sprawozdawczości.
+[sitemap.xml](https://vladimiracunadev-create.github.io/sitemap.xml)
+
+[llm.txt](https://vladimiracunadev-create.github.io/llm.txt)
+
+## Odniesienia do pracy
 
 <!-- portfolio-section:referencias -->
 
-Redukcja zbliżona do
+W przypadku projektów instytucjonalnych walidacja jest przeprowadzana poprzez odniesienie.
 
-### w tarciu operacyjnym i wsparcia nad akumulatorem online.
+### Podsumowanie osiągnięć i walidacja
 
-- Przybliżona optymalizacja 80% w bazie danych i składnikach kodu.
+- Początek rozdziału 80% szacowana poprawa procesów krytycznych i sprawozdawczości.
 
-- Równoczesny wzrost - to - 90% 5 frontów
+- Redukcja zbliżona do 90% w tarciu operacyjnym i wsparcia nad akumulatorem online.
 
-- pracy w określonych okresach. 45% Liczby te przedstawiono w formalnym oświadczeniu wydanym przez pracownika, z odniesieniem zewnętrznym do walidacji kontekstu pracy i zakresu ogólnego.
+- Przybliżona optymalizacja 45% w bazie danych i składnikach kodu.
 
-- Patrz: oświadczenie Przewodniczący Ostatni bezpośredni szef
+- Równoczesny wzrost - to - 5 frontów pracy w określonych okresach.
 
-Komórka
+Liczby te przedstawiono w formalnym oświadczeniu wydanym przez pracownika, z odniesieniem zewnętrznym do walidacji kontekstu pracy i zakresu ogólnego.
 
-### Karta prezentacyjna · Zapisywanie moich danych zawodowych lub udostępnianie tego portfolio za pomocą kodu QR. Rewers podsumowuje moje obszary usług: aplikacje internetowe, architektura chmur, dane, API, IA, automatyzacja i cyberbezpieczeństwo.
+### Przewodniczący · Ostatni bezpośredni szef
 
-Przednie · kontakt i kod QR : +56 9 9415 6984
+Komórka : +56 9 9415 6984
 
-Reverse · rozwiązania technologiczne i usługi
+Mogę wysłać pisemne podsumowanie i przykłady oddziaływania, jeśli będziesz tego potrzebować.
 
-[Mogę wysłać pisemne podsumowanie i przykłady oddziaływania, jeśli będziesz tego potrzebować.](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
+[Patrz: oświadczenie](https://vladimiracunadev-create.github.io/assets/declaracion-logros-validacion.pdf)
 
-## Pobierz przód
+## Karta prezentacyjna
 
 <!-- portfolio-section:tarjeta -->
 
-Pobierz wsteczny
+Zapisywanie moich danych zawodowych lub udostępnianie tego portfolio za pomocą kodu QR. Rewers podsumowuje moje obszary usług: aplikacje internetowe, architektura chmur, dane, API, IA, automatyzacja i cyberbezpieczeństwo.
 
 https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a
 
 https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6
 
-[E-mail](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
+[Pobierz przód](https://vladimiracunadev-create.github.io/assets/icons/1.png?v=5adde69a)
 
-[vladimir.acuna.dev @ gmail.com](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
+[Pobierz wsteczny](https://vladimiracunadev-create.github.io/assets/icons/2.png?v=1a55b3e6)
 
-## Zainstaluj aplikację
+## Kontakt
 
 <!-- portfolio-section:contacto -->
 
-Kopiuj e- mail
+¿Modernizacja, automatyzacja, architektura lub integracja zastosowanych IA? Napisz do mnie.
 
-Disponible para integrarme rápidamente a equipos y comunidades técnicas a través de canales colaborativos como Slack.
+Dostępny do szybkiego zintegrowania się z zespołami technicznymi i społecznościami poprzez wspólne kanały, takie jak Slack.
 
-[GitHub](mailto:vladimir.acuna.dev@gmail.com)
+[vladimir.acuna.dev @ gmail.com](mailto:vladimir.acuna.dev@gmail.com)
 
-[Wykonane z HTML + CSS + JS.](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
+[LinkedIn](https://www.linkedin.com/in/vladimir-acu%C3%B1a-valdebenito-11924a29)
 
-[Audyt kodu AI](https://github.com/vladimiracunadev-create)
+[GitHub](https://github.com/vladimiracunadev-create)

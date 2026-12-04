@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "uk",
     "language_name": "Ukrainian",
     "native_name": "Українська",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Почати сайт",
+      "title": "Давайте жити.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Стандартизація навколишнього середовища, Docker / AWS лабораторій, автоматизація, спостережливість та прототипи з локальною IA.",
+      "title": "Досвід",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(з 2023)",
+      "title": "Проект «Розвиток розвитку»",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Програмний архітектор",
+      "title": "Реальний професійний обсяг",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Функціональна перевірка",
+      "title": "Послуги",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Юридична практика",
+      "title": "Freelance · Модальність співпраці",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Виявлення обладнання ...",
+      "title": "Центр детермінації",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "оцінка покращення критичних процесів та звітності.",
+      "title": "Довідники праці",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Завантажити Front",
+      "title": "Презентаційна картка",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Встановлення додатка",
+      "title": "Зв'язатися зараз",
       "min_level": 0,
       "freelance_hidden": false
     }

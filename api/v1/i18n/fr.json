@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-09",
+    "generated_at": "2026-12-04",
     "language": "fr",
     "language_name": "French",
     "native_name": "Français",
@@ -62,61 +62,61 @@
     },
     {
       "id": "demos",
-      "title": "Voir site",
+      "title": "Allons vivre.",
       "min_level": 1,
       "freelance_hidden": false
     },
     {
       "id": "experiencia",
-      "title": "Normalisation des environnements, laboratoires Docker / AWS, automatisation, observabilité et prototypes avec IA local.",
+      "title": "Expérience",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "flujo-ia",
-      "title": "(depuis 2023)",
+      "title": "Flux de développement assistés par l'AI",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "roles",
-      "title": "Architecte logiciel",
+      "title": "Champ d'application professionnel réel",
       "min_level": 1,
       "freelance_hidden": true
     },
     {
       "id": "servicios",
-      "title": "Vérification fonctionnelle",
+      "title": "Services",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "modalidades",
-      "title": "Héritage",
+      "title": "Libre circulation · Modalités de collaboration",
       "min_level": 2,
       "freelance_hidden": false
     },
     {
       "id": "descargas",
-      "title": "Détecter l'équipement...",
+      "title": "Centre de décharge",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "referencias",
-      "title": "l'amélioration prévue des processus critiques et des rapports.",
+      "title": "Références de main-d'œuvre",
       "min_level": 2,
       "freelance_hidden": true
     },
     {
       "id": "tarjeta",
-      "title": "Télécharger Front",
+      "title": "Carte de présentation",
       "min_level": 0,
       "freelance_hidden": false
     },
     {
       "id": "contacto",
-      "title": "Installer l'application",
+      "title": "Contact",
       "min_level": 0,
       "freelance_hidden": false
     }
