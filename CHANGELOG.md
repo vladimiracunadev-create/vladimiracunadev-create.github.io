@@ -1,5 +1,46 @@
 # Changelog
 
+## 2026-12-07 — RootCause Linux Inspector en web y API
+
+### feat(web): ficha de `rootcause-linux-inspector` v0.1.0 (alcance acotado a este repo)
+
+- `index.html`: card nueva en el grupo `productos` de `#proyectos`, tras ChromeOS Inspector, con
+  `data-min-level="1"` como sus hermanas y contador del grupo 28 → 29 (recontado: 29 cards reales).
+  Texto propio en los 6 locales inline (es/en/pt/it/fr/zh), no la plantilla en español.
+- La ficha **lleva sus límites consigo en los 6 idiomas**: no es un antivirus ni un EDR (no detecta
+  persistencia, integridad de archivos ni superficie de kernel) y declara el estado alfa —
+  validación en equipos físicos pendiente, releases publicadas como prerelease, sin paquetes
+  nativos (sin `.deb`, sin AppImage, sin binario) y sin firma de artefactos. Convive con las
+  ediciones Rust sin presentarse como su par.
+- Cifras verificadas contra el repo real, no contra la descripción de GitHub: **3 reglas**
+  (`cpu-pressure`, `memory-pressure`, `storage-pressure`), **37 pruebas**, CI en verde con
+  **6 jobs** (matriz Python 3.10/3.11/3.12/3.13 + privacidad + coherencia), `SCHEMA_VERSION = '0.1'`,
+  cero dependencias, release `v0.1.0` marcada como **prerelease** y licencia Apache-2.0.
+- `api/v1/projects.json`: entrada nueva junto a la familia RootCause con los 20 topics del repo,
+  `version`, `tests_count`, `landing_url` y `release_url`; `meta.generated_at` → 2026-12-07.
+- **Catálogo de traducciones realineado (1018 → 1025 unidades).** El catálogo es posicional: la
+  card añade 7 unidades canónicas a partir de `u0362` y sin reindexar, las 21 locales no españolas
+  mostraban el texto de la card siguiente. El realineado se hizo **sin red y sin proveedor de
+  traducción**: las 1018 unidades previas se remapearon por alineación de contenido (prefijo
+  intacto, cola desplazada exactamente 7, ninguna traducción perdida), las 5 locales inline
+  (en/pt/it/fr/zh) se sembraron desde el propio `index.html` y las 16 restantes
+  (ar, de, el, fa, hi, id, ja, ko, nl, pl, ru, th, tr, uk, vi, zh-TW) llevan texto escrito a mano
+  para las unidades nuevas. `source_sha256` recalculado con la misma huella que usa el generador.
+- `service-worker.js`: `CACHE_NAME` → `v31-rootcause-linux`, porque precachea `translations.js`
+  y el catálogo.
+
+### Qué quedó fuera, y por qué
+
+- **PDFs no regenerados** (en los 22 idiomas): el usuario no autorizó esa pasada. Los PDFs no
+  incluyen la edición Linux y además siguen publicando `RootCause Windows v0.11.0` cuando la web
+  declara v0.19.0; eso es trabajo propio.
+- `scripts/sync-portfolio.py` sin tocar. Conserva dos defectos conocidos: `--limit 50` en la
+  línea 219, que le hace ver 48 de 73 repos públicos, y la ausencia de filtro de forks en
+  `get_public_repos()`, que arrastraría forks de terceros. Por eso la ficha se añadió a mano y
+  **no** con `--apply`.
+- Sigue pendiente: la card de macOS con los 6 idiomas en español, `rootcause-web-inspector`
+  declarado en v0.1.0 cuando ya va en v0.2.0, y cuatro repos RootCause que el portafolio no lista.
+
 ## 2026-12-07 — RootCause ChromeOS Inspector en web y API
 
 ### feat(web): ficha de `rootcause-chromeos-inspector` v0.1.0 (alcance acotado a este repo)

@@ -716,6 +716,38 @@
             "release_url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/tag/v0.1.0"
         },
         {
+            "name": "rootcause-linux-inspector",
+            "description": "🐧 Sensor de diagnóstico de estación Linux, de solo lectura y de captura puntual: mide CPU, RAM, disco raíz, recuento de procesos visibles y contadores de red, y evalúa tres reglas — cpu-pressure, memory-pressure y storage-pressure. Declara su propia cobertura: dice qué superficies no pudo inspeccionar. Evidencia JSON con contrato versionado (schema_version 0.1). Python estándar + Tk, cero dependencias, cero red, cero privilegios; CLI + GUI, 37 pruebas y CI en verde con 6 jobs. No es un antivirus ni un EDR — no detecta persistencia, integridad de archivos ni superficie de kernel. Estado alfa: validación en equipos físicos pendiente, releases como prerelease, sin paquetes nativos (sin .deb, sin AppImage, sin binario) y sin firma de artefactos 🔒",
+            "url": "https://github.com/vladimiracunadev-create/rootcause-linux-inspector",
+            "tags": [
+                "cli",
+                "desktop-app",
+                "diagnostics",
+                "forensics",
+                "incident-response",
+                "linux",
+                "local-first",
+                "observability",
+                "privacy",
+                "procfs",
+                "python",
+                "root-cause-analysis",
+                "security",
+                "sqlite",
+                "sre",
+                "sysadmin",
+                "system-monitor",
+                "tkinter",
+                "zero-dependencies",
+                "zero-telemetry"
+            ],
+            "category": "other",
+            "version": "v0.1.0",
+            "tests_count": 37,
+            "landing_url": "https://vladimiracunadev-create.github.io/rootcause-linux-inspector/",
+            "release_url": "https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0"
+        },
+        {
             "name": "decentraland-social-arcade",
             "description": "🕹️ decentraland-social-arcade · 🎮 Experiencia 3D social nativa de Decentraland · 1 MVP y arquitectura multijuego · SDK7 + ECS + TypeScript · documentación en español · sin pagos ni telemetría",
             "url": "https://github.com/vladimiracunadev-create/decentraland-social-arcade",
