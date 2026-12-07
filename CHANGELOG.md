@@ -1,5 +1,60 @@
 # Changelog
 
+## 2026-12-07 — RootCause ChromeOS Inspector en web y API
+
+### feat(web): ficha de `rootcause-chromeos-inspector` v0.1.0 (alcance acotado a este repo)
+
+- `index.html`: card nueva en el grupo `productos` de `#proyectos`, junto al resto de la familia
+  RootCause (tras QR Inspector), con `data-min-level="1"` como sus hermanas. Texto propio en los
+  6 locales inline (es/en/pt/it/fr/zh) — no la plantilla en español del inyector automático.
+- La ficha **lleva los límites consigo en los 6 idiomas**: no es un antivirus (no detecta malware,
+  procesos, red ni kernel — una extensión no tiene acceso a esas superficies), no validado en
+  Chromebook físico y no está en la Chrome Web Store. Formato de descripción: emoji primero, sin
+  el nombre del repositorio y sin encabezado «Nombre vX.Y.Z — …».
+- Cifras verificadas contra el repo real, no contra la descripción de GitHub: 31 pruebas
+  (`node --test`, 31 pass / 0 fail), CI en Node 20/22/24 (`matrix.node`), `dependencies` y
+  `devDependencies` vacíos, `HISTORY_LIMIT = 100`, `manifest_version: 3` sin permisos de host.
+  Release `v0.1.0` con los 3 artefactos (extensión, fuente, `SHA256SUMS.txt`) y licencia Apache-2.0.
+- `api/v1/projects.json`: entrada nueva junto a la familia RootCause con los 20 topics del repo,
+  `version`, `tests_count`, `landing_url` y `release_url`; `meta.generated_at` → 2026-12-07.
+- **Catálogo de traducciones realineado (1011 → 1018 unidades).** El catálogo es posicional
+  (`u0000`…): la card añade 7 unidades canónicas en la posición `u0356`, así que sin realinear
+  todas las unidades posteriores quedaban corridas y las 21 locales no españolas mostraban el
+  texto de la card siguiente (verificado en navegador antes de corregir). Se reindexó preservando
+  cada traducción existente; las 7 claves nuevas usan la traducción inline real en
+  es/en/pt/it/fr/zh y el fallback español explícito en las 16 restantes.
+  Regenerados `data/portfolio-translations.json` e `i18n/translations.js`.
+- `scripts/sync-portfolio.py`: `rootcause-chromeos-inspector` registrado en `REPO_GROUPS`
+  (`productos`) para que deje de resolverse por heurística.
+- `index.html`: el contador del grupo `productos` declaraba 8 con 27 cards reales; corregido a 28
+  (la cifra ya estaba desfasada antes de este cambio).
+- `service-worker.js`: `CACHE_NAME` → `vladi-portfolio-v30-sync-20261207` (el service worker
+  precachea `i18n/translations.js` y `data/portfolio-translations.json`; sin subirlo, una PWA ya
+  instalada habría seguido con el catálogo de 1011 unidades contra el `index.html` nuevo, es decir
+  justo la corrupción que se acaba de arreglar). Sin cambios en manifest ni Capacitor.
+- Puertas: `pnpm test` 136 PASSED / 0 ERRORS y equivalencia i18n 1390 checks en 22 locales;
+  `pnpm lint:html` sin salida; `test:functional:i18n` 39 aserciones, overflow 0 a 375 px.
+
+### No hecho en esta sesión (deliberadamente)
+
+- **PDFs no regenerados.** Son 198 PDF en 22 idiomas (9 familias), no 30 en 6; se dejaron fuera por
+  costo y porque el usuario pidió decidirlo. Los scripts de PDF (`generate-all-languages.py`,
+  `generate-portfolio.py`) **no** se tocaron, así que scripts y PDF siguen coherentes entre sí:
+  simplemente ninguno menciona todavía este repo.
+- **3 repos nuevos del dry-run sin aplicar**, por estar fuera del alcance encargado:
+  `rootcause-linux-inspector`, `chromeos-file-explorer`, `professional-recruitment-learning-path`.
+  Tampoco se aplicó el cambio de descripción de `blockchain-learning-path` (570 → 572 pruebas).
+- **Version drift pendiente** en `projects.json` (ya reportado el 2026-12-04, sigue abierto):
+  `python-data-science-program` (JSON v3.11.0 / README v3.12.0), `microsistemas` (v1.1.0 / v4.0.0),
+  `gabysql` (v0.2.0 / v0.1.0).
+- Contadores de grupo aún desfasados en `#proyectos`: `laboratorios` declara 8 con 13 reales y
+  `curriculos` declara 13 con 20. No se tocaron por quedar fuera del alcance.
+- `data/portfolio-translations.json` conserva el `source_sha256` anterior: el catálogo se realineó a
+  mano y ese campo lo recalcula el generador, que **no puede correr aquí** (falta `bs4`, y la caché
+  de Argos está vacía, lo que obligaría a ~21.000 traducciones automáticas). Nada en el repo lee ese
+  campo; la próxima corrida real del generador lo reescribe.
+- README del perfil de GitHub: fuera del alcance de esta tarea (repo aparte).
+
 ## 2026-12-04 — completado manual del sync
 
 - 4 repos nuevos categorizados en `generate-all-languages.py` (`universal_api`, `applied`, `learning`, `spherex`); sin categoría fallaba la generación de los CV.

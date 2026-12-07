@@ -99,6 +99,7 @@ REPO_GROUPS = {
     # Productos con distribución real
     "rootcause-windows-inspector": "productos", "rootcause-mobile-inspector": "productos",
     "rootcause-web-inspector": "productos",     "universal-code-scanner": "productos",
+    "rootcause-chromeos-inspector": "productos",
     "gabysql": "productos",                     "automa-pc": "productos",
     "chofyai-studio": "productos",              "rhino-suite": "productos",
     # Laboratorios de ingeniería

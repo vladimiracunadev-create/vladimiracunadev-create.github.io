@@ -1,7 +1,7 @@
 {
     "meta": {
         "version": "v1",
-        "generated_at": "2026-12-04",
+        "generated_at": "2026-12-07",
         "source_pdf": "assets/cv-ats.pdf"
     },
     "projects": [
@@ -682,6 +682,38 @@
             "url": "https://github.com/vladimiracunadev-create/rootcause-bitcoin-defense",
             "tags": [],
             "category": "other"
+        },
+        {
+            "name": "rootcause-chromeos-inspector",
+            "description": "🧪 Sensor forense local para Chromebook: extensión Manifest V3 que mide presión de CPU, RAM y capacidad de discos, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256, panel ES/EN, 31 pruebas, cero dependencias y telemetría cero verificada en CI. No es un antivirus — no detecta malware, procesos, red ni kernel. Sin validar en Chromebook físico y fuera de la Chrome Web Store 🔒",
+            "url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector",
+            "tags": [
+                "chromeos",
+                "chromebook",
+                "chrome-extension",
+                "manifest-v3",
+                "browser-extension",
+                "forensics",
+                "digital-forensics",
+                "diagnostics",
+                "system-monitoring",
+                "resource-monitoring",
+                "cybersecurity",
+                "security-tools",
+                "privacy",
+                "no-telemetry",
+                "local-first",
+                "offline-first",
+                "zero-dependencies",
+                "javascript",
+                "vanilla-js",
+                "i18n"
+            ],
+            "category": "other",
+            "version": "v0.1.0",
+            "tests_count": 31,
+            "landing_url": "https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/",
+            "release_url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/tag/v0.1.0"
         },
         {
             "name": "decentraland-social-arcade",

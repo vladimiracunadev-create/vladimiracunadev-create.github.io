@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vladi-portfolio-v29-sync-20261204';
+const CACHE_NAME = 'vladi-portfolio-v30-sync-20261207';
 const OFFLINE_URL = './offline.html';
 const LOCALE_ROUTES = [
     'es', 'en', 'pt', 'it', 'fr', 'zh', 'zh-TW', 'ja', 'ko', 'tr', 'ru',
