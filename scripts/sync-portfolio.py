@@ -85,7 +85,9 @@ REPO_CATEGORIES = {
     "proyectos-aws": "cloud",
     "social-bot-scheduler": "orchestration",
     "docker-labs": "platform",
-    "microsistemas": "tooling",
+    "devtools-learning-suite": "tooling",
+    "chromeos-file-explorer": "other",
+    "professional-recruitment-learning-path": "curriculum",
     "langgraph-realworld": "ai",
     "mcp-ollama-local": "ai",
     "unikernel-labs": "platform",
@@ -104,7 +106,8 @@ REPO_GROUPS = {
     "chofyai-studio": "productos",              "rhino-suite": "productos",
     # Laboratorios de ingeniería
     "docker-labs": "laboratorios",              "proyectos-aws": "laboratorios",
-    "microsistemas": "laboratorios",            "social-bot-scheduler": "laboratorios",
+    "devtools-learning-suite": "laboratorios",  "chromeos-file-explorer": "productos",
+    "professional-recruitment-learning-path": "curriculos",            "social-bot-scheduler": "laboratorios",
     "problem-driven-systems-lab": "laboratorios", "wsl-labs": "laboratorios",
     "unikernel-labs": "laboratorios",           "sandbox-labs": "laboratorios",
     # IA aplicada

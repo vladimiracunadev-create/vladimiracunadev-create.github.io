@@ -14,7 +14,7 @@
 
 Интерфейс подготовлен для несколько языков , просмотры Рекрутер / Обычный / Глубокий / Внештатный , тема светлый/темный и развертывание веб, PWA и APK .
 
-Информация о портфеле обновлена по состоянию на 2026-12-04, 11:49 (Америка/Сантьяго).
+Информация о портфеле обновлена по состоянию на 2026-12-07, 19:45 (Америка/Сантьяго).
 
 ### Кто я профессионально
 
@@ -86,7 +86,7 @@
 
 <!-- portfolio-section:evolucion -->
 
-Отраслевые стандарты применяются повсеместно во всей поддающейся проверке экосистеме: 14 случаев AWS, 25 операционных серверов LangGraph (100% покрытие), 12 лабораторий Docker, 12 микросистем и 60 операционных случаев в лаборатории проблемно-ориентированных систем (12 × 5 стеков) — все с наблюдаемостью, усилением защиты и воспроизводимостью.
+Отраслевые стандарты применяются повсеместно во всей поддающейся проверке экосистеме: 14 случаев AWS, 25 операционных серверов LangGraph (100% покрытие), 12 лабораторий Docker, 13 микросистем и 60 операционных случаев в лаборатории проблемно-ориентированных систем (12 × 5 стеков) — все с наблюдаемостью, усилением защиты и воспроизводимостью.
 
 ### 📈 Промышленная наблюдаемость
 
@@ -94,7 +94,7 @@ Prometheus + Grafana в Docker Labs, Social Bot и проблемно-ориен
 
 ### 🛡️ Усиление безопасности
 
-Аудит 8 слоев в LangGraph (без root, 127.0.0.1, grype `fail-build` , nginx TLS, обнаружение секретов, источник трояна, pip-компиляция, Dependabot). Microsystems v3.x: Усиление защиты 3 этапа + SBOM в каждом выпуске. Trivy on Social Bot v4.3. TruffleHog + обнаружение секретов в проектах AWS.
+Аудит 8 слоев в LangGraph (без root, 127.0.0.1, grype `fail-build` , nginx TLS, обнаружение секретов, источник трояна, pip-компиляция, Dependabot). Microsystems v4.0.0: Усиление защиты 3 этапа + SBOM в каждом выпуске. Trivy on Social Bot v4.3. TruffleHog + обнаружение секретов в проектах AWS.
 
 ### ♻️ Устойчивость и непрерывность
 
@@ -154,7 +154,7 @@ LangGraph v4.15: 25/25 рабочих серверов (100% покрытие) �
 
 ### Микросистемы · Пакет для повышения производительности
 
-12 автономных веб-микроприложений для повторяющихся задач: разработка, обслуживание, диагностика и модернизация устаревших систем. 195 ката в 67 технологиях. Закалка 3 этапа + СБОМ за релиз.
+13 автономных веб-микроприложений для повторяющихся задач: разработка, обслуживание, диагностика и модернизация устаревших систем. 195 ката в 67 технологиях. Закалка 3 этапа + СБОМ за релиз.
 
 ### Центр управления Unikernel
 
@@ -162,7 +162,7 @@ LangGraph v4.15: 25/25 рабочих серверов (100% покрытие) �
 
 ### GabySQL · Встроенная база данных + средство моделирования
 
-База данных, встроенная в Rust (один файл .db, WAL, оптимизатор на основе затрат, SAVEPOINT/ROLLBACK, 828 тестов, фаззинг 503,8 млн запросов) + настольный графический интерфейс GabyModeler. Сборки для Windows, macOS Arm64 и Linux x86_64.
+База данных, встроенная в Rust (один файл .db, WAL, оптимизатор на основе затрат, SAVEPOINT/ROLLBACK, 850 тестов, фаззинг 503,8 млн запросов) + настольный графический интерфейс GabyModeler. Сборки для Windows, macOS Arm64 и Linux x86_64.
 
 [Посадка](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ LangGraph v4.15: 25/25 рабочих серверов (100% покрытие) �
 
 [Посадка](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ LangGraph v4.15: 25/25 рабочих серверов (100% покрытие) �
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Скачать .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Скачать .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Релиз v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Выпуск v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Скачать .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ RootCause Web Inspector v0.2.0 — криминалистический датч
 
 ### GabySQL
 
-Встроенная база данных, написанная на Rust с нуля в рамках исследовательского проекта: один файл .db с WAL, полный реляционный SQL (CTE, оконные функции, триггеры, PL/pgSQL, безопасность строк), оптимизатор на основе затрат с EXPLAIN ANALYZE, HTTP/JSON API с транзакциями перекрестных запросов и 828 зеленых тестов в 3 операционных системах. Фазз парсера: 503,8 млн запросов, 0 паник.
+Встроенная база данных, написанная на Rust с нуля в рамках исследовательского проекта: один файл .db с WAL, полный реляционный SQL (CTE, оконные функции, триггеры, PL/pgSQL, безопасность строк), оптимизатор на основе затрат с EXPLAIN ANALYZE, HTTP/JSON API с транзакциями перекрестных запросов и 850 зеленых тестов в 3 операционных системах. Фазз парсера: 503,8 млн запросов, 0 паник.
 
 ### Automa · Оркестратор ПК
 
@@ -280,7 +278,7 @@ Desktop Launcher v0.5.1, объединяющий 5 локальных инст�
 
 ### Оперативные агенты ИИ · Проект
 
-оперативные агенты · 13 агентов для Клода Кода · эволюция репозитория · модернизация наследия · эволюция учебных программ · публикация портфолио · устранение проблем безопасности · первопричина инцидента · профессиональный профиль · Контракт + человеческие ворота + проверяемые доказательства · 39 детерминированных оценок · Нулевая депс · Кроссплатформенность
+данные и занятость + 10 агентов финансового контроля только для чтения · Контракт + человеческие ворота + проверяемые доказательства • 93 детерминированных показателя · Нулевые провалы Оперативные агенты - 31 оперативный агент для Клода Кода или человеческого исполнения: 21 для инженерии, обучения, публикации, безопасности, контента; Кроссплатформенный
 
 ### Чилийская операционная компания · Проект
 
@@ -297,6 +295,14 @@ RootCause macOS Inspector v0.1.0 — судебно-медицинский да�
 ### Rootcause Qr Inspector · Проект
 
 rootcause-qr-inspector · 26 локальных сигналов и 107 тестов · камера, изображения и PDF · отредактированные доказательства · Flutter/Dart · локальная и нулевая телеметрия · Выпущен APK Android v0.1.4
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Диагностический датчик рабочей станции Linux, только чтение и единичный снимок: измеряет CPU, RAM, корневой диск, число видимых процессов и сетевые счётчики и проверяет три правила — cpu-pressure, memory-pressure и storage-pressure. Он объявляет собственное покрытие: говорит, какие поверхности осмотреть НЕ смог. Доказательства в JSON с версионированным контрактом (schema_version 0.1). Стандартный Python + Tk: ноль зависимостей, ноль сети, ноль привилегий. CLI + GUI, 37 тестов и зелёный CI в 6 задачах. Apache-2.0. 🔒 Это не антивирус и не EDR: он не обнаруживает персистентность, целостность файлов и поверхность ядра. Статус альфа — проверка на физических машинах ещё не выполнена, релизы публикуются как prerelease, нативных пакетов нет (нет .deb, нет AppImage, нет бинарника) и подписи артефактов нет.
 
 ### Программа чтения PDF-файлов Windows Android · Project
 
@@ -344,7 +350,11 @@ decentraland-social-arcade · Собственный социальный 3D-о�
 
 ### Universal Api Orchestrator - проект
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios у 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación eidempotencia: Оригинальное название: Nunca Autoriza Enviar
+Автономный шлюз FastAPI для подключения электронной почты, обмена сообщениями и совместной работы: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio и многое другое. 13 сервисов и 69 операций, зашифрованные OAuth, подписанные webhooks и пишущие с одобрением и идемпотентностью: чтение никогда не разрешает отправку
+
+### ChromeOS File Explorer - рабочий стол
+
+Desktop file explorer для Chromebooks с Linux (Crostini), с интерфейсом в стиле Windows 11: вкладки, командная строка, путь хлебного крошка 3 вида и панель деталей. Он никогда не перезаписывает или навсегда удаляет пакет .deb с контрольной суммой. Валидация на физическом Chromebook еще не завершена.
 
 ### Инженерные лаборатории
 
@@ -408,7 +418,7 @@ qemu-kvm-labs · 12 реальных лабораторий по виртуал�
 
 ### Лаборатория прикладного анализа и оценки данных · Проект
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, Validación cruzada y límites explícitos
+Лаборатория прикладного анализа: 14 ноутбуков и 20 проблем DTPM с Pandas, Polars, R, SQL и Excel; диаграммы, перекрестная валидация и явные ограничения
 
 ### Прикладной ИИ
 
@@ -440,7 +450,7 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 ### Современная программа кибербезопасности
 
-Самая полная программа кибербезопасности на испанском языке — 360 занятий в 20 частях, от основ до экспертного уровня. Лаборатории Docker, которые могут быть созданы по команде, задачи CTF с описаниями, самооценкой, руководствами PDF/PPTX и сопоставлением с 7 сертификатами (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) с охватом 86–92%.
+Самая полная программа кибербезопасности на испанском языке — 381 занятий в 22 частях, от основ до экспертного уровня. Лаборатории Docker, которые могут быть созданы по команде, задачи CTF с описаниями, самооценкой, руководствами PDF/PPTX и сопоставлением с 7 сертификатами (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) с охватом 86–92%.
 
 ### Программа мультиоблачной инженерии · Проект
 
@@ -472,7 +482,7 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 ### Путь обучения блокчейну · Проект
 
-Путь обучения блокчейну v0.14.0 · Программа на испанском языке: 28 модулей от нуля до программируемой финансовой инфраструктуры — криптовалюта, Биткойн, EVM, контракты, безопасность, L2, ZK, DeFi, деньги и расчеты, стейблкоины, CBDC/MDBC, платежи и валюта, токенизация, RWA, рынки капитала, хранение и регулирование. 70 практик, 186 тестов, офлайн-приложения
+Blockchain Learning Path v0.17.1 · Испаноязычная программа: 66 уроков, 91 упражнение и 572 теста — Bitcoin, Ethereum, Solidity, токенизация; Опека, криминалистика, специализация безопасности и прикладная криптография. Веб плюс офлайн приложения для Windows и Android
 
 ### Программа оператора станка
 
@@ -488,7 +498,7 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 ### Путь обучения в чилийской школе · Проект
 
-Учебная программа открытой школы Чили: 8 841 класс, 4 156 интеграций и 2 823 OA с 1-го по 4-й класс, с источниками MINEDUC, педагогическими руководствами и порталом на страницах GitHub.
+Открытая школьная программа Чили: 15 795 уроков 4 156 интеграций и 4152 официальных целей обучения от первого класса до последнего года средней школы, с источниками MINEDUC; Учебные пособия и портал GitHub Pages.
 
 ### Программа обучения архитектурной среде · Проект
 
@@ -508,7 +518,11 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 ### Наборы данных о пути обучения · Проект
 
-Наборы данных multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) • праймерный пакет: 1° básico chileno; 16.386 registros · Python 3.11+
+Многозначные наборы данных JSONL с провенансом, лицензией и оценкой плюс локальная векторная база данных (NumPy · Qdrant) • первый пакет: чилийский 1-й класс; 16386 записей · Python 3.11+
+
+### Профессиональный путь обучения найму · Программа
+
+Открытая программа на испанском языке по подбору персонала: 391 урок в 32 блоках и 8 этапах — резюме, интервью, оценки; Соревнования в государственном секторе, трудовые права в Чили, переговоры, посадка на борт, отборочный дизайн и искусственный интеллект.
 
 ### Наука и образование
 
@@ -584,6 +598,18 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 [Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Посадка](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Веб-демонстрация](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Выпуск v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Релиз v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 [См. Демонстрации](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Релиз v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Выпуск v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[README](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[README](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[РЕКРУТЕР.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[РЕКРУТЕР.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Релиз v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Выпуск v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ LangGraph v4.15.0 · 25/25 рабочих серверных частей (100 %
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Портал](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Репозиторий (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

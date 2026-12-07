@@ -14,7 +14,7 @@
 
 Інтерфейс, підготовлений для кілька мов , гляд Reclute / Нормальний / Глибоко / Freelance , Мистецтво світло / темний та розгортання Веб-сайт, PWA і APK .
 
-Інформація про оновлений портфель до 2026-12-04, 11:49 (Америка / Сантьяго.
+Інформація про оновлений портфель до 2026-12-07, 19:45 (Америка / Сантьяго.
 
 ### Хто я професійно
 
@@ -86,7 +86,7 @@ Fortaleres: Модернізація спадщина · автоматизац�
 
 <!-- portfolio-section:evolucion -->
 
-Промислові стандарти застосовуються поперечні через верифіковану екосистему: 14 AWS, 25 LangGraph задніх кінцівок (100% покриття), 12 Docker лабораторії, 12 мікросистем і 60 операційних випадків в лабораторії Problem Driven Systems Lab (12 × 5 стеків) - всі з спостережливістю, загартуванням і відтворюваністю.
+Промислові стандарти застосовуються поперечні через верифіковану екосистему: 14 AWS, 25 LangGraph задніх кінцівок (100% покриття), 12 Docker лабораторії, 13 мікросистем і 60 операційних випадків в лабораторії Problem Driven Systems Lab (12 × 5 стеків) - всі з спостережливістю, загартуванням і відтворюваністю.
 
 ### 📈 Промислова експертиза
 
@@ -94,7 +94,7 @@ Prometheus + Grafana в Docker Labs, Соціальний бот і Problem-Driv
 
 ### 🛡️ Безпека
 
-8-шаровий аудит в LangGraph (не роот, 127.0.0.1, grype `fail-build` , nginx TLS, виявлення-secrets, Trojan Джерело, pip-compile, залежно від того, що микросистемати v3.x: Затверджувати 3 фази + SBOM в кожному випуску. Витривалість в Соціальному Боті v4.3. TruffleHog + виявлення-secrets в проектах AWS.
+8-шаровий аудит в LangGraph (не роот, 127.0.0.1, grype `fail-build` , nginx TLS, виявлення-secrets, Trojan Джерело, pip-compile, залежно від того, що микросистемати v4.0.0: Затверджувати 3 фази + SBOM в кожному випуску. Витривалість в Соціальному Боті v4.3. TruffleHog + виявлення-secrets в проектах AWS.
 
 ### ♻️ Надійність та безперервність
 
@@ -154,7 +154,7 @@ Docker / Композиція в декількох стеках (PHP, Node.js, 
 
 ### Мікросистеми · Люкс продуктивності
 
-12 самовмістних веб-максів для рецидивних задач: розробка, технічне обслуговування, діагностика та модернізація систем спадкування. 195 katas в 67 технологіях. Затвердження 3 фази + SBOM для випуску.
+13 самовмістних веб-максів для рецидивних задач: розробка, технічне обслуговування, діагностика та модернізація систем спадкування. 195 katas в 67 технологіях. Затвердження 3 фази + SBOM для випуску.
 
 ### Центр управління кермом
 
@@ -162,7 +162,7 @@ Docker / Композиція в декількох стеках (PHP, Node.js, 
 
 ### GabySQL · Вбудований DB + модельлер
 
-Rust-на основі, вартість на основі, SAVEPOINT / ROLLBACK, 828 тести, нечітко 503.8M претензій) + GabyModeler GUI Desktop. Windows, macOS arm64 та Linux x86 64 корпус.
+Rust-на основі, вартість на основі, SAVEPOINT / ROLLBACK, 850 тести, нечітко 503.8M претензій) + GabyModeler GUI Desktop. Windows, macOS arm64 та Linux x86 64 корпус.
 
 [Земельні ділянки](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust-на основі, вартість на основі, SAVEPOINT / ROLLBACK
 
 [Земельні ділянки](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.интерв'ю](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.й](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.й](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.АПК](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.АПК](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [ГитХуб](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust-на основі, вартість на основі, SAVEPOINT / ROLLBACK
 
 [ГитХуб](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Завантажити .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Завантажити .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Випуск v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Випуск v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[ГитХуб](https://github.com/vladimiracunadev-create/microsistemas)
+[ГитХуб](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Завантажити .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ RootCause Web Inspector v0.2.0 - Судовий датчик поверхні б
 
 ### ДЖИС
 
-Fist-на основі пляшкової бази як дослідницький проект: унікальний .db файл з WAL, повнофункціональні функції вікна SQL (CTEs), тригери та PL / pgSQL. HTTP / JSON API з крос-запитами та 828 зеленими тестами в 3 операційних системах.
+Fist-на основі пляшкової бази як дослідницький проект: унікальний .db файл з WAL, повнофункціональні функції вікна SQL (CTEs), тригери та PL / pgSQL. HTTP / JSON API з крос-запитами та 850 зеленими тестами в 3 операційних системах.
 
 ### Автомат · ПК Орхстратор
 
@@ -280,7 +278,7 @@ Web- та настільний офісний пакет, побудований
 
 ### Операційні агенти Ai · Проект
 
-операція "А- агенти" для Claude Code · репозиторій -evolution · спадщина-модернізація · навчальна програма -evolution · портфель-громадський облік · захист-відмова · інцидент-роот-кауз · професійний-профіль · Договір + людські ворота + внутрішнє докази · 39 ОВД детерміновані · Зеро-депс · Кро-платформа
+дані та працевлаштування + 10 агентів з фінансового контролю · Договір + людські ворота + верифіковані докази · 93 детермінативні оцінки · Зеро-депс · оперативно-агенти · 31 операційних агентів для Claude Code або людського виконання: 21 для інженерії, підготовки, публікації, безпеки, вмісту, Крос-платформа
 
 ### Чиліан Операційна компанія · Проект
 
@@ -297,6 +295,14 @@ RotCause macOS Inspector v0.1.0 - сенсор для кібербезпеки �
 ### Rotcause Qr Inspector · Проект
 
 kornecause-qr-inspector · 26 місцевих сигналів і 107 тестів · камера, зображення і PDF · письмові докази · Flutter / Dart · локально-перша і нульова телеметрія · APK Android v0.1.4 опубліковано
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Діагностичний сенсор робочої станції Linux, лише для читання та з одиничним знімком: вимірює CPU, RAM, кореневий диск, кількість видимих процесів і мережеві лічильники та оцінює три правила — cpu-pressure, memory-pressure і storage-pressure. Він декларує власне покриття: каже, які поверхні оглянути НЕ зміг. Докази у JSON із версіонованим контрактом (schema_version 0.1). Стандартний Python + Tk: нуль залежностей, нуль мережі, нуль привілеїв. CLI + GUI, 37 тестів і зелений CI у 6 завданнях. Apache-2.0. 🔒 Це не антивірус і не EDR: він не виявляє персистентність, цілісність файлів чи поверхню ядра. Статус альфа — перевірка на фізичних машинах ще попереду, релізи публікуються як prerelease, нативних пакетів немає (немає .deb, немає AppImage, немає бінарника) і підпису артефактів немає.
 
 ### Pdf Reader Windows Android · Проект
 
@@ -344,7 +350,11 @@ Wind Dangle · Інтерактивна академія Cueca від 10 рок�
 
 ### Універсал Апі Orchestrator · Проект
 
-шлюз автоальоджадо енд FastAPI пара conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Телеграма, Slack, команди, Discord, Twilio y más. 13 servicios y 69 reciones, OAuth cifrado, webhooks фірмадос y escrituras con aprobación edempotencia: Контактор nunca autoriza enviar
+Самостійний FastAPI шлюз для підключення електронної пошти, обміну повідомленнями та співпраці: Gmail, Outlook, WhatsApp, Telegram, Slack, команди, Discord, Twilio і багато іншого. 13 послуг і 69 операцій, зашифровані OAuth, підписані вебхоки та пише з погодженням та idempotency: читання ніколи не авторизація відправлень
+
+### ChromeOS File Explorer · Desktop
+
+Провідний конструктор файлів для Chromebooks з Linux (Crostini), із інтерфейсом Windows 11: вкладки, командний рядок, шлях паніровки, 3 перегляди і деталі pane. він ніколи не перезаписує або назавжди видаляє. .deb пакет з Checksum. Перевірка на фізичному Chromebook все ще триває.
 
 ### Інженерні лабораторії
 
@@ -408,7 +418,7 @@ Qemu-kvm-labs · 12 реальних віртуалізаційних лабор
 
 ### Прикладний аналіз даних та лабораторія оцінювання · Проект
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Поляри, R, SQL y Excel; gráficos, Важкий крузада і límites explícitos
+Прикладний аналіз лабораторії: 14 блокнотів і 20 задач DTPM з Pandas, Polars, R, SQL та Excel; діаграми, кросовалідація та чіткі ліміти
 
 ### IA нанесла
 
@@ -440,7 +450,7 @@ Neural Network Training Labs v1.0 · 31 маршрути (25 лаборатор�
 
 ### Програма «Сучасна кібербезпека»
 
-Найповніший програм з кібербезпеки іспанською мовою - 360 класи в 20 частинах, основ на рівні експерта. Докерські лабораторії вгору по команді, виклики CTF з проектами, самооцінки, керівництво PDF / PPTX і картографування до 7 сертифікацій (Security +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) з 86-92% покриття.
+Найповніший програм з кібербезпеки іспанською мовою - 381 класи в 22 частинах, основ на рівні експерта. Докерські лабораторії вгору по команді, виклики CTF з проектами, самооцінки, керівництво PDF / PPTX і картографування до 7 сертифікацій (Security +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) з 86-92% покриття.
 
 ### Програма багатохмарного інженера · Проект
 
@@ -472,7 +482,7 @@ Neural Network Training Labs v1.0 · 31 маршрути (25 лаборатор�
 
 ### Проект «Планета для навчання блокчейну»
 
-Blockchain Learning Path v0.14.0 · Програма іспанською мовою: 28 модулів нуля до програми фінансової інфраструктури - crypt, Bitcoin, EVM, контракти, безпека, L2, ZK, DeFi, гроші та ліквідація, стабільні монети, CBDC / MDBC, платежі та FX, токенізація, RWA, ринки капіталу, Зберігання та регулювання. 70 практик, 186 тести, програми офлайн
+English, Українська, Deutsch... Зберігання, судова практика та прикладна криптографія. Web плюс автономні програми для Windows і Android
 
 ### Програма оператора машин
 
@@ -488,7 +498,7 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 ### Чиліан Школа Навчальний шлях · Проект
 
-Відкритий чиліан шкільний навчальний план: 8841 класи, 4,156 інтеграцій і 2,823 ОА з 1 базового до 4 середнього, з джерелами МІНЕДУ, педагогічними напрямами та порталом в GitHub Сторінки.
+Відкритий чилійський шкільний курс: 15,795 уроків, 4,156 інтеграцій та 4,152 офіційних навчальних цілей з першого класу через кінцевий рік середньої школи, із джерелами MINEDUC, Навчальні посібники та портал GitHub Pages.
 
 ### Проект «Навчання навколишнього середовища»
 
@@ -508,7 +518,11 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 ### Навчальний шлях Datasets · Проект
 
-Данісети мультикономіенто ен JSONL con procedencia, licencia y evaluación + базовий векторний локальний (NumPy · Qdrant) · принтер пакет: 1° básico chileno, 16.386 реєстрів · Python 3.11+
+Multi-knowledge JSONL datasets з прованс, ліцензія та оцінка, плюс локальна векторна база (NumPy · Qdrant) · перша упаковка: Чиліан 1-й клас, 16,386 записів · Python 3.11+
+
+### Професійний шлях рекрутингу · Програма
+
+Відкрита іспансько-мовна програма з підбору персоналу: 391 уроків в 32 блоки і 8 етапів — résumés, інтерв'ю, оцінки, громадсько-проекторні конкурси, трудові права в Чилі, переговори, на борту, вибір дизайну та AI. Незалежні експертні огляди ще немає.
 
 ### Наукові та навчальні дисципліни
 
@@ -584,6 +598,18 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Земельні ділянки](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Репо (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Репо (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Веб-камера](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Випуск v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [ГитХуб](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Випуск v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 [Дивитися демо](https://vladimiracunadev-create.github.io/#demos)
 
-[ГитХуб](https://github.com/vladimiracunadev-create/microsistemas)
+[ГитХуб](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Випуск v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Випуск v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[ЧАСТИНО](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[ЧАСТИНО](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[РУЙТЕР.МД](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[РУЙТЕР.МД](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [ГитХуб](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 
 [ГитХуб](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Випуск v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Випуск v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Blockchain Learning Path v0.14.0 · Програма іспанською мов
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Репо (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Веб-сайт](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Репо (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

@@ -101,7 +101,7 @@ UPDATED_LABELS = {
 PROJECTS_URLS = {
     "aws_gh": "https://github.com/vladimiracunadev-create/proyectos-aws",
     "aws_gl": "https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab",
-    "micro": "https://github.com/vladimiracunadev-create/microsistemas",
+    "micro": "https://github.com/vladimiracunadev-create/devtools-learning-suite",
     "social": "https://github.com/vladimiracunadev-create/social-bot-scheduler",
     "docker": "https://github.com/vladimiracunadev-create/docker-labs",
     "langgraph": "https://github.com/vladimiracunadev-create/langgraph-realworld",
@@ -167,6 +167,10 @@ PROJECTS_URLS = {
     "applied": "https://github.com/vladimiracunadev-create/applied-data-analysis-and-assessment-lab",
     "learning": "https://github.com/vladimiracunadev-create/learning-path-datasets",
     "spherex": "https://github.com/vladimiracunadev-create/spherex-releases",
+    "professional": "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path",
+    "chromeos": "https://github.com/vladimiracunadev-create/chromeos-file-explorer",
+    "rootcause_chromeos": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector",
+    "rootcause_linux": "https://github.com/vladimiracunadev-create/rootcause-linux-inspector",
 }
 
 PREVIOUS_CAREER = {
@@ -279,7 +283,7 @@ def get_content(lang):
             "exp_logros_label": "M\u00e9tricas y logros cuantificados del periodo CEIS Maristas",
             "projects_rec": [
                 "Cloud/AWS y FinOps — GitHub + GitLab (16 casos AWS A–P, CI/CD 5 stages)",
-                "Microsistemas — suite de 11 micro-apps, Hub CLI, MCP server",
+                "Microsistemas — suite de 13 micro-apps, Hub CLI, MCP server",
                 "Social Bot Scheduler — matriz 9 ejes, 18+ motores DB, n8n, Prometheus/Grafana",
                 "Docker Labs — 12 labs, Control Center, instalador Windows",
                 "LangGraph — 25/25 backends operativos (v4.15, cobertura 100%), Docker por caso, agentes con estado",
@@ -346,11 +350,15 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — Programa abierto en español sobre selección de personas: 391 clases en 32 bloques y 8 etapas; sin revisión experta independiente",
+                "ChromeOS File Explorer — explorador de archivos de escritorio para Chromebook con Linux (Crostini), v0.1.1, Tauri 2 + Rust; validación en equipo físico pendiente",
+                "RootCause ChromeOS Inspector — sensor forense local para Chromebook (extensión Manifest V3): presión de CPU, RAM y discos, 31 pruebas; no es un antivirus",
+                "RootCause Linux Inspector — diagnóstico de estación Linux en solo lectura que declara lo que no pudo inspeccionar, 37 pruebas; versión alfa v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS y FinOps — GitHub (demos y documentación):", "aws_gh"),
                 ("Cloud/AWS — GitLab (15 casos, CI/CD 5 stages, ~80% SAA-C03):", "aws_gl"),
-                ("Microsistemas (suite de 11 micro-apps, Hub CLI, MCP server):", "micro"),
+                ("Microsistemas (suite de 13 micro-apps, Hub CLI, MCP server):", "micro"),
                 ("Social Bot Scheduler (matriz 9 ejes de integración, 18+ motores DB, n8n, Prometheus/Grafana):", "social"),
                 ("Docker Labs (12 labs, Control Center, instalador Windows):", "docker"),
                 ("LangGraph v4.15 (25/25 backends operativos, cobertura 100%, auditoría 8 capas, Docker por caso):", "langgraph"),
@@ -417,6 +425,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
+                ("Professional Recruitment Learning Path — Programa abierto en español sobre selección de personas: 391 clases en 32 bloques y 8 etapas; sin revisión experta independiente:", "professional"),
+                ("ChromeOS File Explorer — explorador de archivos de escritorio para Chromebook con Linux (Crostini), v0.1.1, Tauri 2 + Rust; validación en equipo físico pendiente:", "chromeos"),
+                ("RootCause ChromeOS Inspector — sensor forense local para Chromebook (extensión Manifest V3): presión de CPU, RAM y discos, 31 pruebas; no es un antivirus:", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — diagnóstico de estación Linux en solo lectura que declara lo que no pudo inspeccionar, 37 pruebas; versión alfa v0.1.0:", "rootcause_linux"),
 ],
             "training": [
                 "Formaci\u00f3n continua en automatizaci\u00f3n pr\u00e1ctica, ML/NLP y herramientas de desarrollo.",
@@ -483,7 +495,7 @@ def get_content(lang):
             "exp_logros_label": "Quantified metrics and achievements from CEIS Maristas tenure",
             "projects_rec": [
                 "Cloud/AWS and FinOps — GitHub + GitLab (16 AWS cases A–P, 5-stage CI/CD)",
-                "Microsystems — suite of 11 micro-apps, Hub CLI, MCP server",
+                "Microsystems — suite of 13 micro-apps, Hub CLI, MCP server",
                 "Social Bot Scheduler — 9-axis integration matrix, 18+ DB engines, n8n, Prometheus/Grafana",
                 "Docker Labs — 12 labs, Control Center, Windows installer",
                 "LangGraph — 25/25 operational backends (v4.15, 100% coverage), Docker per case, stateful agents",
@@ -550,11 +562,15 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — Open Spanish-language program on personnel selection: 391 lessons in 32 blocks and 8 stages; no independent expert review yet",
+                "ChromeOS File Explorer — desktop file explorer for Chromebooks with Linux (Crostini), v0.1.1, Tauri 2 + Rust; physical-device validation pending",
+                "RootCause ChromeOS Inspector — local forensic sensor for Chromebook (Manifest V3 extension): CPU, RAM and disk pressure, 31 tests; not an antivirus",
+                "RootCause Linux Inspector — read-only Linux workstation diagnostics that states what it could not inspect, 37 tests; alpha v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS and FinOps — GitHub (demos and documentation):", "aws_gh"),
                 ("Cloud/AWS — GitLab (15 cases, 5-stage CI/CD, ~80% SAA-C03):", "aws_gl"),
-                ("Microsystems (suite of 11 micro-apps, Hub CLI, MCP server):", "micro"),
+                ("Microsystems (suite of 13 micro-apps, Hub CLI, MCP server):", "micro"),
                 ("Social Bot Scheduler (9-axis integration matrix, 18+ DB engines, n8n, Prometheus/Grafana):", "social"),
                 ("Docker Labs (12 labs, Control Center, Windows installer):", "docker"),
                 ("LangGraph v4.15 (25/25 operational backends, 100% coverage, 8-layer hardening, Docker per case):", "langgraph"),
@@ -621,6 +637,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
+                ("Professional Recruitment Learning Path — Open Spanish-language program on personnel selection: 391 lessons in 32 blocks and 8 stages; no independent expert review yet:", "professional"),
+                ("ChromeOS File Explorer — desktop file explorer for Chromebooks with Linux (Crostini), v0.1.1, Tauri 2 + Rust; physical-device validation pending:", "chromeos"),
+                ("RootCause ChromeOS Inspector — local forensic sensor for Chromebook (Manifest V3 extension): CPU, RAM and disk pressure, 31 tests; not an antivirus:", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — read-only Linux workstation diagnostics that states what it could not inspect, 37 tests; alpha v0.1.0:", "rootcause_linux"),
 ],
             "training": [
                 "Continuous training in practical automation, ML/NLP, and development tools.",
@@ -687,7 +707,7 @@ def get_content(lang):
             "exp_logros_label": "M\u00e9tricas e conquistas quantificadas do per\u00edodo na CEIS Maristas",
             "projects_rec": [
                 "Cloud/AWS e FinOps — GitHub + GitLab (16 casos AWS A–P, CI/CD 5 stages)",
-                "Microsistemas — suite de 11 micro-apps, Hub CLI, MCP server",
+                "Microsistemas — suite de 13 micro-apps, Hub CLI, MCP server",
                 "Social Bot Scheduler — matriz 9 eixos, 18+ motores DB, n8n, Prometheus/Grafana",
                 "Docker Labs — 12 labs, Control Center, instalador Windows",
                 "LangGraph — 25/25 backends operacionais (v4.15, cobertura 100%), Docker por caso, agentes stateful",
@@ -754,11 +774,15 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — Programa aberto em espanhol sobre seleção de pessoas: 391 aulas em 32 blocos e 8 etapas; sem revisão especializada independente",
+                "ChromeOS File Explorer — explorador de arquivos de desktop para Chromebook com Linux (Crostini), v0.1.1, Tauri 2 + Rust; validação em equipamento físico pendente",
+                "RootCause ChromeOS Inspector — sensor forense local para Chromebook (extensão Manifest V3): pressão de CPU, RAM e discos, 31 testes; não é um antivírus",
+                "RootCause Linux Inspector — diagnóstico de estação Linux somente leitura que declara o que não conseguiu inspecionar, 37 testes; versão alfa v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS e FinOps — GitHub (demos e documentação):", "aws_gh"),
                 ("Cloud/AWS — GitLab (15 casos, CI/CD 5 stages, ~80% SAA-C03):", "aws_gl"),
-                ("Microsistemas (suite de 11 micro-apps, Hub CLI, MCP server):", "micro"),
+                ("Microsistemas (suite de 13 micro-apps, Hub CLI, MCP server):", "micro"),
                 ("Social Bot Scheduler (matriz 9 eixos de integração, 18+ motores DB, n8n, Prometheus/Grafana):", "social"),
                 ("Docker Labs (12 labs, Control Center, instalador Windows):", "docker"),
                 ("LangGraph v4.15 (25/25 backends operacionais, cobertura 100%, auditoria 8 camadas, Docker por caso):", "langgraph"),
@@ -825,6 +849,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
+                ("Professional Recruitment Learning Path — Programa aberto em espanhol sobre seleção de pessoas: 391 aulas em 32 blocos e 8 etapas; sem revisão especializada independente:", "professional"),
+                ("ChromeOS File Explorer — explorador de arquivos de desktop para Chromebook com Linux (Crostini), v0.1.1, Tauri 2 + Rust; validação em equipamento físico pendente:", "chromeos"),
+                ("RootCause ChromeOS Inspector — sensor forense local para Chromebook (extensão Manifest V3): pressão de CPU, RAM e discos, 31 testes; não é um antivírus:", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — diagnóstico de estação Linux somente leitura que declara o que não conseguiu inspecionar, 37 testes; versão alfa v0.1.0:", "rootcause_linux"),
 ],
             "training": [
                 "Forma\u00e7\u00e3o cont\u00ednua em automa\u00e7\u00e3o pr\u00e1tica, ML/NLP e ferramentas de desenvolvimento.",
@@ -891,7 +919,7 @@ def get_content(lang):
             "exp_logros_label": "Metriche e risultati quantificati del periodo in CEIS Maristas",
             "projects_rec": [
                 "Cloud/AWS e FinOps — GitHub + GitLab (16 casi AWS A–P, CI/CD 5 stages)",
-                "Microsistemi — suite di 11 micro-app, Hub CLI, MCP server",
+                "Microsistemi — suite di 13 micro-app, Hub CLI, MCP server",
                 "Social Bot Scheduler — matrice 9 assi, 18+ motori DB, n8n, Prometheus/Grafana",
                 "Docker Labs — 12 lab, Control Center, installer Windows",
                 "LangGraph — 25/25 backend operativi (v4.15, copertura 100%), Docker per caso, agenti stateful",
@@ -958,11 +986,15 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — Programma aperto in spagnolo sulla selezione del personale: 391 lezioni in 32 blocchi e 8 tappe; senza revisione indipendente di esperti",
+                "ChromeOS File Explorer — esplora file desktop per Chromebook con Linux (Crostini), v0.1.1, Tauri 2 + Rust; convalida su dispositivo fisico in sospeso",
+                "RootCause ChromeOS Inspector — sensore forense locale per Chromebook (estensione Manifest V3): pressione di CPU, RAM e dischi, 31 test; non è un antivirus",
+                "RootCause Linux Inspector — diagnostica in sola lettura di postazioni Linux che dichiara ciò che non ha potuto ispezionare, 37 test; versione alfa v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS e FinOps — GitHub (demo e documentazione):", "aws_gh"),
                 ("Cloud/AWS — GitLab (15 casi, CI/CD 5 stages, ~80% SAA-C03):", "aws_gl"),
-                ("Microsistemi (suite di 11 micro-app, Hub CLI, MCP server):", "micro"),
+                ("Microsistemi (suite di 13 micro-app, Hub CLI, MCP server):", "micro"),
                 ("Social Bot Scheduler (matrice 9 assi di integrazione, 18+ motori DB, n8n, Prometheus/Grafana):", "social"),
                 ("Docker Labs (12 lab, Control Center, installer Windows):", "docker"),
                 ("LangGraph v4.15 (25/25 backend operativi, copertura 100%, audit 8 livelli, Docker per caso):", "langgraph"),
@@ -1029,6 +1061,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos:", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+:", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·:", "spherex"),
+                ("Professional Recruitment Learning Path — Programma aperto in spagnolo sulla selezione del personale: 391 lezioni in 32 blocchi e 8 tappe; senza revisione indipendente di esperti:", "professional"),
+                ("ChromeOS File Explorer — esplora file desktop per Chromebook con Linux (Crostini), v0.1.1, Tauri 2 + Rust; convalida su dispositivo fisico in sospeso:", "chromeos"),
+                ("RootCause ChromeOS Inspector — sensore forense locale per Chromebook (estensione Manifest V3): pressione di CPU, RAM e dischi, 31 test; non è un antivirus:", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — diagnostica in sola lettura di postazioni Linux che dichiara ciò che non ha potuto ispezionare, 37 test; versione alfa v0.1.0:", "rootcause_linux"),
 ],
             "training": [
                 "Formazione continua in automazione pratica, ML/NLP e strumenti di sviluppo.",
@@ -1095,7 +1131,7 @@ def get_content(lang):
             "exp_logros_label": "M\u00e9triques et r\u00e9alisations quantifi\u00e9es de la p\u00e9riode chez CEIS Maristas",
             "projects_rec": [
                 "Cloud/AWS et FinOps — GitHub + GitLab (16 cas AWS A–P, CI/CD 5 stages)",
-                "Microsystèmes — suite de 11 micro-apps, Hub CLI, serveur MCP",
+                "Microsystèmes — suite de 13 micro-apps, Hub CLI, serveur MCP",
                 "Social Bot Scheduler — matrice 9 axes, 18+ moteurs DB, n8n, Prometheus/Grafana",
                 "Docker Labs — 12 labs, Control Center, installateur Windows",
                 "LangGraph — 25/25 backends opérationnels (v4.15, couverture 100%), Docker par cas, agents à état",
@@ -1162,11 +1198,15 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — Programme ouvert en espagnol sur le recrutement : 391 cours en 32 blocs et 8 étapes ; sans relecture experte indépendante",
+                "ChromeOS File Explorer — explorateur de fichiers de bureau pour Chromebook avec Linux (Crostini), v0.1.1, Tauri 2 + Rust ; validation sur machine physique en attente",
+                "RootCause ChromeOS Inspector — capteur forensique local pour Chromebook (extension Manifest V3) : pression CPU, RAM et disques, 31 tests ; ce n'est pas un antivirus",
+                "RootCause Linux Inspector — diagnostic en lecture seule de poste Linux qui déclare ce qu'il n'a pas pu inspecter, 37 tests ; version alpha v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS et FinOps — GitHub (démos et documentation) :", "aws_gh"),
                 ("Cloud/AWS — GitLab (15 cas, CI/CD 5 stages, ~80% SAA-C03) :", "aws_gl"),
-                ("Microsystèmes (suite de 11 micro-apps, Hub CLI, serveur MCP) :", "micro"),
+                ("Microsystèmes (suite de 13 micro-apps, Hub CLI, serveur MCP) :", "micro"),
                 ("Social Bot Scheduler (matrice 9 axes d'intégration, 18+ moteurs DB, n8n, Prometheus/Grafana) :", "social"),
                 ("Docker Labs (12 labs, Control Center, installateur Windows) :", "docker"),
                 ("LangGraph v4.15 (25/25 backends opérationnels, couverture 100%, audit 8 couches, Docker par cas) :", "langgraph"),
@@ -1233,6 +1273,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos :", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+ :", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 · :", "spherex"),
+                ("Professional Recruitment Learning Path — Programme ouvert en espagnol sur le recrutement : 391 cours en 32 blocs et 8 étapes ; sans relecture experte indépendante :", "professional"),
+                ("ChromeOS File Explorer — explorateur de fichiers de bureau pour Chromebook avec Linux (Crostini), v0.1.1, Tauri 2 + Rust ; validation sur machine physique en attente :", "chromeos"),
+                ("RootCause ChromeOS Inspector — capteur forensique local pour Chromebook (extension Manifest V3) : pression CPU, RAM et disques, 31 tests ; ce n'est pas un antivirus :", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — diagnostic en lecture seule de poste Linux qui déclare ce qu'il n'a pas pu inspecter, 37 tests ; version alpha v0.1.0 :", "rootcause_linux"),
 ],
             "training": [
                 "Formation continue en automatisation pratique, ML/NLP et outils de d\u00e9veloppement.",
@@ -1366,6 +1410,10 @@ def get_content(lang):
                 "Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos",
                 "Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+",
                 "Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·",
+                "Professional Recruitment Learning Path — 西班牙语人员甄选开放课程：8 个阶段、32 个模块、391 节课；尚未经过独立专家评审",
+                "ChromeOS File Explorer — 面向启用 Linux（Crostini）的 Chromebook 的桌面文件管理器，v0.1.1，Tauri 2 + Rust；尚未在实体设备上验证",
+                "RootCause ChromeOS Inspector — Chromebook 本地取证传感器（Manifest V3 扩展）：CPU、内存与磁盘压力，31 项测试；并非杀毒软件",
+                "RootCause Linux Inspector — 只读的 Linux 工作站诊断工具，会声明未能检查的部分，37 项测试；alpha 版 v0.1.0",
 ],
             "projects_ats": [
                 ("Cloud/AWS和FinOps — GitHub（演示和文档）：", "aws_gh"),
@@ -1437,6 +1485,10 @@ def get_content(lang):
                 ("Applied Data Analysis And Assessment Lab — Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos：", "applied"),
                 ("Learning Path Datasets — Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+：", "learning"),
                 ("Spherex Releases — AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 ·：", "spherex"),
+                ("Professional Recruitment Learning Path — 西班牙语人员甄选开放课程：8 个阶段、32 个模块、391 节课；尚未经过独立专家评审：", "professional"),
+                ("ChromeOS File Explorer — 面向启用 Linux（Crostini）的 Chromebook 的桌面文件管理器，v0.1.1，Tauri 2 + Rust；尚未在实体设备上验证：", "chromeos"),
+                ("RootCause ChromeOS Inspector — Chromebook 本地取证传感器（Manifest V3 扩展）：CPU、内存与磁盘压力，31 项测试；并非杀毒软件：", "rootcause_chromeos"),
+                ("RootCause Linux Inspector — 只读的 Linux 工作站诊断工具，会声明未能检查的部分，37 项测试；alpha 版 v0.1.0：", "rootcause_linux"),
 ],
             "training": [
                 "\u6301\u7eed\u5b66\u4e60\u5b9e\u7528\u81ea\u52a8\u5316\u3001ML/NLP\u548c\u5f00\u53d1\u5de5\u5177\u3002",
@@ -1584,6 +1636,7 @@ def build_cv(data, output_path, lang="es"):
 
 PROJECT_GROUPS = [
     ("products", ["rootcause", "rootcause_mobile", "rootcause_macos", "rootcause_web",
+                  "rootcause_chromeos", "rootcause_linux", "chromeos",
                   "empresa", "universal", "gabysql", "automa", "chofyai", "rhino",
                   "violin", "guitarra", "rootcause_qr", "rootcause_server", "pdf",
                   "decentraland", "commerce", "video"]),
@@ -1595,7 +1648,7 @@ PROJECT_GROUPS = [
     ("curricula", ["modern_cyber", "modern", "python", "multi", "artificial", "blockchain",
                    "computational", "modern_business", "finance", "executive", "marketing",
                     "education", "polyglot", "neural", "machine", "architecture", "database",
-                    "lifelong", "modern_software", "astronomy"]),
+                    "lifelong", "modern_software", "astronomy", "professional"]),
     ("science", ["human", "chilean", "psychometrics", "panuelo", "spherex"]),
 ]
 
@@ -1689,6 +1742,8 @@ PROJECT_NAMES = {
     "framework": "Framework Ecosystems Labs", "software": "Software Engineering Learning Suite",
     "lifelong": "Lifelong Learning Ecosystem",
     "modern_software": "Modern Software Engineering Program",
+    "rootcause_chromeos": "RootCause ChromeOS", "rootcause_linux": "RootCause Linux",
+    "chromeos": "ChromeOS Files", "professional": "Recruitment",
 }
 
 # Stack o plataforma. Solo tokens técnicos: se leen igual en los 6 idiomas.

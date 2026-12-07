@@ -14,7 +14,7 @@ Aliran pembangunan dibantu oleh IA - ChatgPT Plus
 
 Antarmuka disiapkan untuk multiple bahasa , tampilan Rekrut / Normal / Dalam / Bantuan , tema terang / gelap dan penyebaran web, PWA dan APK .
 
-Informasi tentang portofolio terbaru sampai ke 2026-12-04, 11:49 (Amerika / Santiago).
+Informasi tentang portofolio terbaru sampai ke 2026-12-07, 19:45 (Amerika / Santiago).
 
 ### Siapa aku secara profesional
 
@@ -86,7 +86,7 @@ front concurt dihadiri dalam periode tertentu
 
 <!-- portfolio-section:evolucion -->
 
-Standar industri diterapkan transverse di seluruh ekosistem yang dapat diverifikasi: 14 kasus AWS, 25 LangGrafik backends beroperasi (100% cakupan), 12 laboratorium Docker, 12 mikroystems dan 60 kasus operasi dalam Problem Driven Systems Lab (12 x 5 tumpukan) - semua dengan observabilitas, hardening dan reproduksi.
+Standar industri diterapkan transverse di seluruh ekosistem yang dapat diverifikasi: 14 kasus AWS, 25 LangGrafik backends beroperasi (100% cakupan), 12 laboratorium Docker, 13 mikroystems dan 60 kasus operasi dalam Problem Driven Systems Lab (12 x 5 tumpukan) - semua dengan observabilitas, hardening dan reproduksi.
 
 ### 📈 Observasi Industri
 
@@ -94,7 +94,7 @@ Prometheus + Grafana di Docker Labs, Social Bot dan Problemn-Driven (port 9091 /
 
 ### 🛡️ Harding Keamanan
 
-8-layer audit in LangGraph (non-root, 127.0.0.1, grype `fail-build` , nginx TLS, mendeteksi rahasia, Sumber Trojan, kompilasi pipa, Dependabot). Mikrostemmas v3.x: Hardening 3 phases + SBOM dalam setiap rilis. Trivy in Social Bot v4.. TruffleHog + detectt- rahasia dalam AWS.
+8-layer audit in LangGraph (non-root, 127.0.0.1, grype `fail-build` , nginx TLS, mendeteksi rahasia, Sumber Trojan, kompilasi pipa, Dependabot). Mikrostemmas v4.0.0: Hardening 3 phases + SBOM dalam setiap rilis. Trivy in Social Bot v4.. TruffleHog + detectt- rahasia dalam AWS.
 
 ### ♻️ Ketahanan dan Keselarasan
 
@@ -154,7 +154,7 @@ Docker / Compose dalam multiple stacks (PHP, Node.js, Python, BD, DevOps). Hub C
 
 ### Mikroskop
 
-12 mikroaplikasi web yang berisi sendiri untuk tugas-tugas yang berulang: pengembangan, pemeliharaan, diagnosis dan modernisasi sistem warisan. 195 katas dalam 67 teknologi.
+13 mikroaplikasi web yang berisi sendiri untuk tugas-tugas yang berulang: pengembangan, pemeliharaan, diagnosis dan modernisasi sistem warisan. 195 katas dalam 67 teknologi.
 
 ### Pusat Kendali Univernel
 
@@ -162,7 +162,7 @@ Suite profesional untuk mengoperasikan layanan Unikraft di Windows dengan backen
 
 ### GabySQL Disimpan DB + Modeller
 
-Berdasarkan Rust, kost, berbasis SAVEPOINT / ROLBACK, 828 tes, fuzzing 503.8M klaim) + GabyModeler GUI desktop. Windows, macos arm64 dan Linux x86 _ 64 bangunan.
+Berdasarkan Rust, kost, berbasis SAVEPOINT / ROLBACK, 850 tes, fuzzing 503.8M klaim) + GabyModeler GUI desktop. Windows, macos arm64 dan Linux x86 _ 64 bangunan.
 
 [Mendarat](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Berdasarkan Rust, kost, berbasis SAVEPOINT / ROLBACK, 828 tes, fuzzing 503.8M kl
 
 [Mendarat](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Berdasarkan Rust, kost, berbasis SAVEPOINT / ROLBACK, 828 tes, fuzzing 503.8M kl
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Unduh .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Unduh .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Rilis v1.1. 0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Rilis v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Unduh .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code Scanner v1.0 - Pembaca flutter dari kode QR dan bar yang dia terj
 
 ### GabySQL
 
-Basis data botol berbasis baku sebagai proyek penelitian: berkas .db unik dengan WAL, fungsi jendela relasional penuh SQL (CTEs), pemicu dan PL / pgSQl. HTTP / JSON API dengan lintas permintaan transaksi dan 828 tes hijau dalam 3 sistem operasi.
+Basis data botol berbasis baku sebagai proyek penelitian: berkas .db unik dengan WAL, fungsi jendela relasional penuh SQL (CTEs), pemicu dan PL / pgSQl. HTTP / JSON API dengan lintas permintaan transaksi dan 850 tes hijau dalam 3 sistem operasi.
 
 ### Orcturator AtopPC
 
@@ -280,7 +278,7 @@ Plugin agentic- plugins - peralatan yang dimodernisasi 6 plugin agentic untuk Cl
 
 ### Operasional Agen Ai
 
-Operasi "- agen" untuk Claude Kode-evolusi
+data dan pekerjaan + 10 baca-saja agen kontrol keuangan operasi-ai- agen operasional 31 agen untuk eksekusi Claude Kode atau manusia: 21 untuk teknik, pelatihan, penerbitan, keamanan, konten, Platform Cross-
 
 ### Perusahaan Operasi Chili
 
@@ -297,6 +295,14 @@ codex-skills-toolkit = 19 Agent Skills for Codex = Codex = = Pengamanan dan rant
 ### Putar Inspektur Qr
 
 rootcally-qr-exspector
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Sensor diagnostik stasiun kerja Linux, hanya-baca dan berupa potret sesaat: mengukur CPU, RAM, disk root, jumlah proses yang terlihat, dan penghitung jaringan, serta menilai tiga aturan — cpu-pressure, memory-pressure, dan storage-pressure. Ia menyatakan cakupannya sendiri: menyebut permukaan mana yang TIDAK dapat diperiksa. Bukti JSON dengan kontrak berversi (schema_version 0.1). Python standar + Tk: nol dependensi, nol jaringan, nol hak istimewa. CLI + GUI, 37 pengujian, dan CI hijau pada 6 job. Apache-2.0. 🔒 Bukan antivirus dan bukan EDR: tidak mendeteksi persistensi, integritas berkas, maupun permukaan kernel. Status alfa — validasi pada mesin fisik masih tertunda, rilis diterbitkan sebagai prerelease, tanpa paket native (tanpa .deb, tanpa AppImage, tanpa biner) dan tanpa penandatanganan artefak.
 
 ### Pdf Reader Windows Android
 
@@ -344,7 +350,11 @@ Kompas Federal yang menghubungkan 30 tur nyata di 6 area dengan peta visual dan 
 
 ### Proyek Orchestrator Api Universal
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks horizdos y escrituras con aprobación e idempotencia: Avertar nunca autorize enviar
+Self- yang diselenggarakan gerbang FastAPI untuk menghubungkan email, pesan dan kolaborasi: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio dan lagi. 13 layanan dan 69 operasi, dienkripsi OAuth, ditandatangani webhooks dan menulis dengan persetujuan dan idempotensi: membaca tidak pernah otorisasi mengirim
+
+### Penjelajah Berkas ChromeOS
+
+Penjelajah berkas Desktop bagi Chremebooks dengan Linux (Crostini), dengan antarmuka bergaya Windows 11: tab, batang perintah, jalur breadcrumb, 3 tampilan dan sebuah panel rincian. Ini tidak pernah menimpa atau menghapus permanen. paket .deb dengan checksum. Validasi pada Chremebook fisik masih tertunda.
 
 ### Lab Teknik
 
@@ -408,7 +418,7 @@ Laboratorium kelas komparatif: kontrak executable yang sama, tanpa adaptor, Expr
 
 ### Analisis Data Terapan Dan Lab Assembly
 
-Laboratorium de análisis aplicado: 14 cuadernos y 20 problems DTPM con Pangas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites excitos
+Lab analisis terapan: 14 buku catatan dan 20 masalah DTPM dengan Panpas, Polars, R, SQL dan Excel; grafik, cross- validasi dan batas eksplisit
 
 ### IA diterapkan
 
@@ -440,7 +450,7 @@ Program pengembangan video game yang paling lengkap di Spanyol - 352 kelas di 22
 
 ### Program Keamanan Cybersecurity Modern
 
-Program keamanan cyber yang paling lengkap di Spanyol - 360 kelas dalam 20 bagian, dasar pada tingkat ahli. Laboratorium Docker naik dengan perintah, CTF, CITP, BTL1, SANS) dengan 8692% cakupan.
+Program keamanan cyber yang paling lengkap di Spanyol - 381 kelas dalam 22 bagian, dasar pada tingkat ahli. Laboratorium Docker naik dengan perintah, CTF, CITP, BTL1, SANS) dengan 8692% cakupan.
 
 ### Multi Cloud Engineering Program
 
@@ -472,7 +482,7 @@ Program ini dibandingkan dengan Spanyol - 176 kelas dalam 12 bagian. sebuah kons
 
 ### Blockchain Learning Path
 
-Blockchain Path v0.14.0 (Blockchain) Program dalam bahasa Spanyol: 28 modul nol untuk infrastruktur keuangan yang diprogram - crypt, Bitcoin, EVM, kontrak, keamanan, L2, ZK, DeFi, uang dan likuidasi, CBDC / MDBC, pembayaran dan FX, tokenization, RWA, pasar modal, hak asuh dan regulasi. 70 praktek, 186 tes, aplikasi offline
+Blockchain Path v0.17.1: 66 pelajaran, 91 latihan dan 572 tes - Bitcoin, Ethereum, solditas, tokenisasi, tahanan, forensik, spesialisasi keamanan dan diaplikasikan kriptografi. Web plus aplikasi offline untuk Windows dan Android
 
 ### Program Operator Mesin
 
@@ -488,7 +498,7 @@ Pemasaran, Penjualan dan Pembangunan Program Evolution V1.6.0
 
 ### Jalur Belajar Sekolah Chili
 
-Buka kurikulum sekolah Chili: 8.841 kelas, 4.156 integrations dan 2,823 OA dari 1 dasar ke 4 tengah, dengan sumber MINEDUC, panduan pedagogical dan portal di GitHub Pages.
+Buka kurikulum sekolah Chili: 15,795 pelajaran, 4.156 integrations dan 4,152 tujuan belajar resmi dari kelas satu sampai tahun terakhir sekolah menengah, dengan sumber MINEDUC, mengajar panduan dan sebuah portal GitHub Pages.
 
 ### Arsitektur Membangun Program Pembelajaran Lingkungan
 
@@ -508,7 +518,11 @@ Programa integral en español 2.077 clases planificadas
 
 ### Mempelajari Tata Data
 
-Dataset multiconocimiento en JSONL con prosedencia, licencia y evaluación + base vectorial lokal (NumPy) 16.386 registros
+Data multi- pengetahuan JSONL dengan provenance, lisensi dan evaluasi, ditambah basis data vektor lokal (NumPy) kelompok pertama: Kelas 1 Chili, 16,386 catatan
+
+### Jalan Pembelajaran Profesional
+
+Buka program Spanyol-bahasa pada seleksi personil: 391 pelajaran di 32 blok dan 8 tahap - résumé, wawancara, penilaian, Kompetisi sektor-publikasi, hak buruh di Chili, negosiasi, naik pesawat, desain seleksi dan AI.
 
 ### Ilmu pengetahuan dan pendidikan
 
@@ -584,6 +598,18 @@ Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan 
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Mendarat](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan 
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Demo web](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Lepaskan v0.1,1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Rilis v1.5,0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan 
 
 [Lihat Demos](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Rilis v1.1. 0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Rilis v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[README](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[README](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan 
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Lepaskan v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Rilis v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Ini dimuat dari APIs publik dari GitHub dan GitLab (terupdate). Ini menunjukkan 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

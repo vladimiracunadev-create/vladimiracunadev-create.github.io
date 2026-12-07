@@ -14,7 +14,7 @@ Development flow assisted by IA - ChatGPT Plus ; Claude Code · Antigravity - wi
 
 Interface prepared for لغات متعددة , رأي Reclute / Normal / Deep / Freelance , الموضوع ضوء/مظلم النشر شبكة الإنترنت، PWA، و APK .
 
-معلومات عن حافظة المعلومات المستكملة حتى 2026-12-04, 11:49 (America / Santiago.
+معلومات عن حافظة المعلومات المستكملة حتى 2026-12-07, 19:45 (America / Santiago.
 
 ### من أنا محترفة
 
@@ -86,7 +86,7 @@ Fortaleres: modernisation legacy · autoiti · cloud / Cic-CD · IA applied − 
 
 <!-- portfolio-section:evolucion -->
 
-وتطبق المعايير الصناعية عبر النظام الإيكولوجي القابل للتحقق: 14 حالة من حالات الأسلحة النووية، و 25 حالة من التخلف عن استخدام لانغ راف (تغطية بنسبة 10 في المائة)، و 12 مختبراً من مختبرات دوكر، و 12 جهازاً صغيراً، و 60 حالة تشغيل في مختبر نظم دحرة المشاكل (12 × 5 أكوام) - كلها ذات قابلية للملاحظة، والتشديد، وإعادة الإنتاج.
+وتطبق المعايير الصناعية عبر النظام الإيكولوجي القابل للتحقق: 14 حالة من حالات الأسلحة النووية، و 25 حالة من التخلف عن استخدام لانغ راف (تغطية بنسبة 10 في المائة)، و 12 مختبراً من مختبرات دوكر، و 13 جهازاً صغيراً، و 60 حالة تشغيل في مختبر نظم دحرة المشاكل (12 × 5 أكوام) - كلها ذات قابلية للملاحظة، والتشديد، وإعادة الإنتاج.
 
 ### 📈 القابلية للملاحظة الصناعية
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot and Problem-Driven (ports 9091 /
 
 ### 🛡️ بـاء - قوة الأمن
 
-8 - مراجعة حسابات مطالِبة في لانغ راف (غير مُتَجَرَّد، 127.0.0.1، غريبي `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, dependentabot - Microsistemas v3.x: Hardening 3 phases + SBOM in each release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets in AWS projects.
+8 - مراجعة حسابات مطالِبة في لانغ راف (غير مُتَجَرَّد، 127.0.0.1، غريبي `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, dependentabot - Microsistemas v4.0.0: Hardening 3 phases + SBOM in each release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets in AWS projects.
 
 ### ♻️ الاستمرارية
 
@@ -154,7 +154,7 @@ Desktop launcher for local IA. Orquesta 5 tools: Qwen3-TTS, marginal.cpp, FaceFu
 
 ### نظام Microsystems · Productivity Suite
 
-(12) ميكروبات مصغرة ذاتية من أجل المهام المتكررة: تطوير وصيانة وتشخيص وتحديث النظم القديمة. 195 كاتا في 67 تكنولوجيا، مما يجعل من الصعب إطلاق سراح 3 مراحل + SBOM.
+(13) ميكروبات مصغرة ذاتية من أجل المهام المتكررة: تطوير وصيانة وتشخيص وتحديث النظم القديمة. 195 كاتا في 67 تكنولوجيا، مما يجعل من الصعب إطلاق سراح 3 مراحل + SBOM.
 
 ### Unikernel Control Center
 
@@ -162,7 +162,7 @@ Desktop launcher for local IA. Orquesta 5 tools: Qwen3-TTS, marginal.cpp, FaceFu
 
 ### GabySQL · embedded DB + Modeller
 
-ROLLBACK, 828 tests, fuzzing 503.8M claims) + GabyModeler GUI officetop. Windows, macOS arm64 and Linux X86 - 64 building.
+ROLLBACK, 850 tests, fuzzing 503.8M claims) + GabyModeler GUI officetop. Windows, macOS arm64 and Linux X86 - 64 building.
 
 [الأراضي](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ ROLLBACK, 828 tests, fuzzing 503.8M claims) + GabyModeler GUI officetop. Windows
 
 [الأراضي](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ ROLLBACK, 828 tests, fuzzing 503.8M claims) + GabyModeler GUI officetop. Windows
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[تحميل](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[تحميل](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[الإصدار v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[الإصدار v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [الحمولة](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Syber Security Forensic Software for Windows 10 / 11 written in Rust: detects ab
 
 ### GabySQL
 
-Base de datos embebida escrita en Rust desde cero como proyecto de investigación: archivo único .db con WAL, SQL relacional completo (CTEs, window functions, triggers, PL/pgSQL, Row-Level Security), optimizador cost-based con EXPLAIN ANALYZE, API HTTP/JSON con transacciones cross-request y 828 tests verdes en 3 sistemas operativos. Fuzz del parser: 503.8M queries, 0 panics.
+Base de datos embebida escrita en Rust desde cero como proyecto de investigación: archivo único .db con WAL, SQL relacional completo (CTEs, window functions, triggers, PL/pgSQL, Row-Level Security), optimizador cost-based con EXPLAIN ANALYZE, API HTTP/JSON con transacciones cross-request y 850 tests verdes en 3 sistemas operativos. Fuzz del parser: 503.8M queries, 0 panics.
 
 ### Automa ; PC Orchstrator
 
@@ -280,7 +278,7 @@ agentic-plugins-toolkit · 6 plugins agénticos para Claude Code, OpenAI/Codex, 
 
 ### :: مشروع &quot; العناصر الفاعلة التشغيلية &quot;
 
-تشغيل &quot; وكلاء &quot; لمدونة كلود؛ وودائع - ثورة؛ ومنهج تراثي - تغيير؛ وبث الحافظة؛ وتناول الأمن - الوساطة؛ وإلغاء الحوادث بسبب العمل المهني؛ والعقود + غيتس البشر + أدلة يمكن التحقق منها؛ و 39 تنازلا محددا؛
+البيانات والعمالة + 10 من وكلاء الرقابة المالية فقط؛ العقد + البوابات البشرية + أدلة يمكن التحقق منها؛ 93 من الصمامات المحددة :: 31 وكيلا تشغيليا لمدونة كلود أو إعدام بشري: 21 موظفا للهندسة والتدريب والنشر والأمن والمحتوى معلومات شاملة
 
 ### شيلي
 
@@ -297,6 +295,14 @@ RotCause macOS Inspector v. 1.0 - forensic cyber security sensor for macOS (Rust
 ### مشروع:
 
 :: 26 إشارة محلية و 107 اختبارات؛ كاميرا وصور ودليل خطي من نوع PDF · Flutter / Dart ; local-first and zero telemetry ; APK Android v0.1.4 published
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 مستشعر تشخيصي لمحطة عمل Linux، للقراءة فقط وبلقطة لحظة واحدة: يقيس المعالج والذاكرة وقرص الجذر وعدد العمليات الظاهرة وعدّادات الشبكة، ويقيّم ثلاث قواعد — cpu-pressure وmemory-pressure وstorage-pressure. وهو يعلن تغطيته بنفسه: يذكر الأسطح التي لم يستطع فحصها. أدلة بصيغة JSON بعقد موسوم بإصدار (schema_version 0.1). بايثون القياسية + Tk: صفر اعتماديات، صفر شبكة، صفر صلاحيات. واجهة سطر أوامر وواجهة رسومية، 37 اختبارًا، وتكامل مستمر أخضر على 6 مهام. Apache-2.0. 🔒 ليس مضادًا للفيروسات ولا EDR: لا يكتشف الاستمرارية ولا سلامة الملفات ولا سطح النواة. حالته ألفا — التحقق على أجهزة فعلية لم يحدث بعد، والإصدارات تُنشر كإصدارات مسبقة (prerelease)، ولا توجد حزم أصلية (لا .deb ولا AppImage ولا ملف تنفيذي) ولا توقيع للمخرجات.
 
 ### Pdf Reader Windows Android · Project
 
@@ -344,7 +350,11 @@ A video, list or a YouTube CompLETE CANAL . text with time marks. Whisper 100% l
 
 ### مركز الأوركسترات العالمي
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: استشارة راهبة
+بوابة سريعة الاستيعاب الذاتي لربط البريد الإلكتروني والرسائل والتعاون: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio and more. 13 خدمة و 69 عملية، مشفرة أووث، موقعة على الشبكة العالمية وتكتب بموافقة وإيمان: القراءة لا تأذن أبدا بإرسال
+
+### مستكشف الملفوف من طراز ChromeOS
+
+مستكشف ملفات مكتبية لكتب الكرومب مع لينكس (كروستيني)، مع واجهة من طراز Windows 11: tabs, command bar, breadcrumb path، 3 وجهات نظر ومجلة تفاصيل لا تبالغ أبداً أو تحذف بشكل دائم ولا يزال التحقق من الدفتر المادي معلقا.
 
 ### المختبرات الهندسية
 
@@ -408,7 +418,7 @@ Unikernel Control Center v2.0.0 ; Suite type "Docker Desktop for Unikernels": op
 
 ### مشروع تحليل البيانات والتقييم التطبيقي
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
+مختبر التحليل التطبيقي: 14 دفتراً و20 مشكلة من مشاكل الـ دي تي بي إم مع باندا، القطبين، R، SQL، Excel؛ مخططات بيانية، حدود واضحة
 
 ### IA applied
 
@@ -440,7 +450,7 @@ Local web (FastAPI) + Olama + tools via MCP and persistent in SQLite. Total priv
 
 ### Modern Cybersecurity Program
 
-(أ) برنامج الأمن الإلكتروني الأكثر اكتمالاً في الفصول الإسبانية - 360 فصلاً في 20 جزءاً من المواد الأساسية على مستوى الخبراء، مختبرات دوكر التي تُرفع عن طريق القيادة، وتحديات فرقة العمل المعنية بمكافحة الإرهاب التي تنطوي على مشاريع، وتقييمات ذاتية، وأدلة PDF/PPTX، ورسم خرائط لـ 7 شهادات (الأمن +، واختبار +، ووكالة الفضاء الأوروبية +، وشركة سي إس بي إل 1، وشركة SANS) مع تغطية بنسبة 86-92 في المائة.
+(أ) برنامج الأمن الإلكتروني الأكثر اكتمالاً في الفصول الإسبانية - 381 فصلاً في 22 جزءاً من المواد الأساسية على مستوى الخبراء، مختبرات دوكر التي تُرفع عن طريق القيادة، وتحديات فرقة العمل المعنية بمكافحة الإرهاب التي تنطوي على مشاريع، وتقييمات ذاتية، وأدلة PDF/PPTX، ورسم خرائط لـ 7 شهادات (الأمن +، واختبار +، ووكالة الفضاء الأوروبية +، وشركة سي إس بي إل 1، وشركة SANS) مع تغطية بنسبة 86-92 في المائة.
 
 ### Multi Cloud Engineering Program · Project
 
@@ -472,7 +482,7 @@ AI Evolution Program v0.17.0 ; 180 classes in 15 parts with complete matter · 5
 
 ### مشروع &quot; مسار التعلم &quot;
 
-Blockchain Learning Path v0.14.0 ; Program in Spanish: 28 modules of zero to the programmable financial infrastructure - crypt, Bitcoin, EVM, contracts, security, L2, ZK, DeFi, money and liquid, stablecoins, CBDC / MDBC, payments and FX, tokenization, RWA, capital markets, custody and regulation. 70 off practices, 186 tests, appline, apps, apps
+Blockchain Learning Path v0.17.1 · Spanish-language program: 66 lessons, 91 exercises and 572 tests - Bitcoin, Ethereum, Solidity, tokenization, الحضانة، والطب الشرعي، والتخصيص الأمني وعلم التشفير التطبيقي.
 
 ### برنامج تشغيل الآلات
 
@@ -488,7 +498,7 @@ The documentary basis of the Operation and Simulation of Machines Program: 41 co
 
 ### مشروع &quot; مسار التعليم المدرسي الشيلي &quot;
 
-منهج دراسي مفتوح في شيلي: 841 8 فصلاً، و156 4 عملية إدماج، و823 2 من فئة OA من 1 أساسية إلى 4 صفوف متوسطة، مع مصادر وزارة التعليم، وأدلة تعليمية، وموقع بوّابة في صفحة غيت هوب.
+المناهج الدراسية الشيلية المفتوحة: 795 15 درسا 156 4 مدمجاً و152 4 هدف تعليمي رسمي من الصف الأول إلى السنة النهائية للمدرسة الثانوية، مع مصادر وزارة التعليم والتعليم والتنمية الاجتماعية كتيبات تعليمية وبوّابة (جيت هوب)
 
 ### برنامج التعلم البيئي في مجال بناء القدرات؛ مشروع
 
@@ -508,7 +518,11 @@ Programa integral en español · 2.077 clases planificadas ; 12 áreas − 133 b
 
 ### مشروع بيانات مسار التعلم
 
-Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) ; primerpack: 1° básico chileno, 16.386 registros · Python 3.11+
+Multi-knowledge JSONL datasets with provenance, license and evaluation, plus a local vector database (NumPy ; Qdrant) · firstpack: Chilean 1st grade, 386 16 سجلاً
+
+### برنامج التدريب المهني
+
+البرنامج المفتوح للغة الاسبانية بشأن اختيار الموظفين: 391 درسا في 32 مبنى و 8 مراحل - السير الذاتية، المقابلات، التقييمات Public-sector competitions, labor rights in Chile, negotiation, onboarding, selection design and AI. No independent expert review yet.
 
 ### العلم والتعليم
 
@@ -584,6 +598,18 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[الأراضي](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Web demo](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[الإصدار v0.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [الإصدار v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 
 [انظر Demos](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[الإصدار v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[الإصدار v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[README](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[README](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[الإصدار v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[الإصدار v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

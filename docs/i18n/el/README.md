@@ -14,7 +14,7 @@
 
 Διασύνδεση προετοιμασμένη για πολλαπλές γλώσσες , προβολή Αναφέρετε / Κανονικό / Βαθύ / Ελεύθερο , θέμα φως / σκοτάδι και ανάπτυξη Ιστός, PWA και APK .
 
-Πληροφορίες σχετικά με το επικαιροποιημένο χαρτοφυλάκιο μέχρι το 2026-12-04, 11:49 (Αμερική / Σαντιάγο).
+Πληροφορίες σχετικά με το επικαιροποιημένο χαρτοφυλάκιο μέχρι το 2026-12-07, 19:45 (Αμερική / Σαντιάγο).
 
 ### Ποιος είμαι επαγγελματικά;
 
@@ -86,7 +86,7 @@ Fortaleres: κληρονομιά εκσυγχρονισμού · αυτοματ�
 
 <!-- portfolio-section:evolucion -->
 
-Βιομηχανικά πρότυπα που εφαρμόζονται εγκάρσια σε όλο το επαληθεύσιμο οικοσύστημα: 14 περιπτώσεις AWS, 25 LangGraph backends που λειτουργούν (100% κάλυψη), 12 Docker labs, 12 microsystems και 60 λειτουργικών περιπτώσεων στο Problem Driven Systems Lab (12 × 5 stacks) - όλα με παρατηρησιμότητα, σκλήρυνση και αναπαραγωγιμότητα.
+Βιομηχανικά πρότυπα που εφαρμόζονται εγκάρσια σε όλο το επαληθεύσιμο οικοσύστημα: 14 περιπτώσεις AWS, 25 LangGraph backends που λειτουργούν (100% κάλυψη), 12 Docker labs, 13 microsystems και 60 λειτουργικών περιπτώσεων στο Problem Driven Systems Lab (12 × 5 stacks) - όλα με παρατηρησιμότητα, σκλήρυνση και αναπαραγωγιμότητα.
 
 ### 📈 Βιομηχανική Παρατηρησιμότητα
 
@@ -94,7 +94,7 @@ Fortaleres: κληρονομιά εκσυγχρονισμού · αυτοματ�
 
 ### 🛡️ Ασφάλεια Harding
 
-Έλεγχος 8-επίστρωσης στο LangGraph (μη-ρίζα, 127.0.0.1, γκρίπ) `fail-build` , Nginx TLS, ανίχνευση-απόρρητα, Τρωική Πηγή, pip-compile, Depentabot). Microsistemas v3.x: Σκληρά 3 φάσεις + SBOM σε κάθε κυκλοφορία. Trivy in Social Bot v4.3. TruffleHog + ανιχνεύουν-απόρρητα σε έργα AWS.
+Έλεγχος 8-επίστρωσης στο LangGraph (μη-ρίζα, 127.0.0.1, γκρίπ) `fail-build` , Nginx TLS, ανίχνευση-απόρρητα, Τρωική Πηγή, pip-compile, Depentabot). Microsistemas v4.0.0: Σκληρά 3 φάσεις + SBOM σε κάθε κυκλοφορία. Trivy in Social Bot v4.3. TruffleHog + ανιχνεύουν-απόρρητα σε έργα AWS.
 
 ### ♻️ Αντοχή & Συνέχεια
 
@@ -154,7 +154,7 @@ Docker / Συνθέστε σε πολλαπλές στοίβες (PHP, Node.js, 
 
 ### Μικροσυστήματα · Σουίτα παραγωγικότητας
 
-12 αυτοτελείς μικροεφαρμογή για επαναλαμβανόμενες εργασίες: ανάπτυξη, συντήρηση, διάγνωση και εκσυγχρονισμός των συστημάτων κληρονομιάς. 195 κατάς σε 67 τεχνολογίες. Σκληροποίηση 3 φάσεων + SBOM για απελευθέρωση.
+13 αυτοτελείς μικροεφαρμογή για επαναλαμβανόμενες εργασίες: ανάπτυξη, συντήρηση, διάγνωση και εκσυγχρονισμός των συστημάτων κληρονομιάς. 195 κατάς σε 67 τεχνολογίες. Σκληροποίηση 3 φάσεων + SBOM για απελευθέρωση.
 
 ### Κέντρο ελέγχου Unikernel
 
@@ -162,7 +162,7 @@ Docker / Συνθέστε σε πολλαπλές στοίβες (PHP, Node.js, 
 
 ### GabySQL · Ενσωματωμένο DB + μοντελοποιητής
 
-Base de datos embebida en Rust (archivo único .db, WAL, cost-based optimizer, SAVEPOINT/ROLLBACK, 828 tests, fuzzing 503.8M queries) + GabyModeler GUI de escritorio. Builds para Windows, macOS arm64 y Linux x86_64.
+Base de datos embebida en Rust (archivo único .db, WAL, cost-based optimizer, SAVEPOINT/ROLLBACK, 850 tests, fuzzing 503.8M queries) + GabyModeler GUI de escritorio. Builds para Windows, macOS arm64 y Linux x86_64.
 
 [Προσγείωση](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Base de datos embebida en Rust (archivo único .db, WAL, cost-based optimizer, S
 
 [Προσγείωση](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.φερμουάρ](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.φερμουάρ](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk (ασπ.](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk (ασπ.](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Base de datos embebida en Rust (archivo único .db, WAL, cost-based optimizer, S
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Λήψη .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Λήψη .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Απελευθερώστε v1.1.0.](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Απελευθέρωση v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Λήψη .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Scanner κώδικα v1.1.0 - Αναγνωστής Flatter των κω
 
 ### GabySQL (Γαβριέλλα)
 
-Base de datos embebida escrita en Rust desde cero como proyecto de investigación: archivo único .db con WAL, SQL relacional completo (CTEs, window functions, triggers, PL/pgSQL, Row-Level Security), optimizador cost-based con EXPLAIN ANALYZE, API HTTP/JSON con transacciones cross-request y 828 tests verdes en 3 sistemas operativos. Fuzz del parser: 503.8M queries, 0 panics.
+Base de datos embebida escrita en Rust desde cero como proyecto de investigación: archivo único .db con WAL, SQL relacional completo (CTEs, window functions, triggers, PL/pgSQL, Row-Level Security), optimizador cost-based con EXPLAIN ANALYZE, API HTTP/JSON con transacciones cross-request y 850 tests verdes en 3 sistemas operativos. Fuzz del parser: 503.8M queries, 0 panics.
 
 ### Automa · Οργαστής PC
 
@@ -280,7 +278,7 @@ gentic-plugins-toolkit · 6 gentic plugins για Claude Code, OpenAI / Codex, C
 
 ### Επιχειρησιακοί Ai Agents · Έργο
 
-Η λειτουργία των πρακτόρων" για τον κώδικα Claude · αποθετήριο · εξέλιξη · εκδημοκρατισμός · διδακτικό πρόγραμμα · εκ νέου έκδοση · διαχείριση χαρτοφυλακίου · αποκατάσταση της ασφάλειας · αιτία συμβάντων · επαγγελματικό προφίλ · σύμβαση + ανθρώπινες πύλες + επαληθεύσιμα στοιχεία · 39 εξισώσεις αποδεδειγμένα · Zero-deps · σταυροειδής πλατφόρμα
+Στοιχεία και απασχόληση + 10 πράκτορες οικονομικού ελέγχου μόνο για ανάγνωση · Συμβόλαιο + πύλες του ανθρώπου + επαληθεύσιμα στοιχεία · 93 ντετερμινιστικές αξιολογήσεις · Zero-deps · λειτουργικών παραγόντων · 31 επιχειρησιακοί παράγοντες για τον κώδικα Claude ή ανθρώπινη εκτέλεση: 21 για τη μηχανική, την κατάρτιση, τις εκδόσεις, την ασφάλεια, το περιεχόμενο, Διατομή
 
 ### Χιλιανή Επιχειρησιακή Εταιρεία · Έργο
 
@@ -297,6 +295,14 @@ codex-skills-toolkit · 19 δεξιότητες πράκτορα για τον �
 ### Περιστροφή αιτία Qr Επιθεωρητής · Έργο
 
 root gene-qr-inspectiveor · 26 τοπικά σήματα και 107 δοκιμές · κάμερα, εικόνες και PDF · γραπτές αποδείξεις · Flatter / Dart · τοπική πρώτη και μηδενική τηλεμετρία · APK Android v0.1.4 δημοσιεύθηκε
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Διαγνωστικός αισθητήρας σταθμού εργασίας Linux, μόνο για ανάγνωση και με στιγμιαία λήψη: μετρά CPU, RAM, τον δίσκο ρίζας, το πλήθος των ορατών διεργασιών και μετρητές δικτύου, και αποτιμά τρεις κανόνες — cpu-pressure, memory-pressure και storage-pressure. Δηλώνει την ίδια του την κάλυψη: λέει ποιες επιφάνειες ΔΕΝ μπόρεσε να επιθεωρήσει. Τεκμήρια σε JSON με συμβόλαιο με έκδοση (schema_version 0.1). Τυπική Python + Tk: μηδέν εξαρτήσεις, μηδέν δίκτυο, μηδέν προνόμια. CLI + GUI, 37 δοκιμές και CI στο πράσινο σε 6 jobs. Apache-2.0. 🔒 Δεν είναι antivirus ούτε EDR: δεν εντοπίζει persistence, ακεραιότητα αρχείων ούτε την επιφάνεια του πυρήνα. Κατάσταση alpha — η επικύρωση σε φυσικά μηχανήματα εκκρεμεί, οι εκδόσεις δημοσιεύονται ως prerelease, δεν υπάρχουν εγγενή πακέτα (ούτε .deb, ούτε AppImage, ούτε εκτελέσιμο) και δεν υπάρχει υπογραφή των τεχνουργημάτων.
 
 ### Pdf Reader Windows Android · Έργο
 
@@ -344,7 +350,11 @@ Wind Dangle · Interactive Academy of Cueca από 10 ετών · 24 τάξει�
 
 ### Universal Api Orchestrator · Έργο
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y coboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Ομάδες, Έριδα, Twilio y más. 13 servicios y 69 operaciones, Outh cifrado, webhooks firmados y escrituras con aprobación eidempotencia: Συμβουλευτής nunca autoriza envirar
+Αυτο-φιλοξενούμενη πύλη FastAPI για να συνδέσετε email, μηνύματα και συνεργασία: Gmail, Outlook, WhatsApp, Telegram, Slack, Ομάδες, Έριδα, Twilio και πολλά άλλα. 13 υπηρεσίες και 69 λειτουργίες, κρυπτογραφημένες OAuth, υπογεγραμμένες webhooks και γράφει με έγκριση και idempotency: ανάγνωση δεν επιτρέπει ποτέ αποστολή
+
+### Εξερευνητής αρχείων ChromeOS · Desktop
+
+Εξερευνητής αρχείων Desktop για Chromebooks με Linux (Crostini), με διεπαφή τύπου Windows 11: καρτέλες, γραμμή εντολών, διαδρομή breadcrumb, 3 προβολές και ένα παράθυρο λεπτομερειών. Ποτέ δεν αντικαθιστά ή διαγράφει μόνιμα. .deb πακέτο με checksum. Η επικύρωση σε ένα φυσικό Chromebook εκκρεμεί ακόμα.
 
 ### Εργαστήρια μηχανικών
 
@@ -408,7 +418,7 @@ qemu-kvm-labs · 12 εργαστήρια εικονικοποίησης · QEMU,
 
 ### Εργαστήριο Ανάλυσης και Αξιολόγησης Εφαρμοσμένων Δεδομένων · Έργο
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 προβλήματα όπως DTPM con Pandas, Polars, R, SQL y Excel; graficos, validación cruzada y límitis explícitos
+Εφαρμοσμένο εργαστήριο ανάλυσης: 14 σημειωματάρια και 20 προβλήματα DTPM με Pandas, Polars, R, SQL και Excel; διαγράμματα, διασταυρούμενη επικύρωση και σαφή όρια
 
 ### ΙΑ εφαρμόζεται
 
@@ -440,7 +450,7 @@ LangGraph v4.15.0 · 25 / 25 λειτουργικά συστήματα υποσ�
 
 ### Σύγχρονο πρόγραμμα Cyber Security
 
-Το πιο πλήρες πρόγραμμα ασφάλειας στον κυβερνοχώρο στα ισπανικά - 360 τάξεις σε 20 μέρη, των θεμελιωδών σε επίπεδο εμπειρογνωμόνων. Docker εργαστήρια μέχρι με εντολή, CTF προκλήσεις με σχέδια, αυτοαξιολογήσεις, PDF / PPTX οδηγούς και χαρτογράφηση σε 7 πιστοποιήσεις (Ασφάλεια +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) με 86-92% κάλυψη.
+Το πιο πλήρες πρόγραμμα ασφάλειας στον κυβερνοχώρο στα ισπανικά - 381 τάξεις σε 22 μέρη, των θεμελιωδών σε επίπεδο εμπειρογνωμόνων. Docker εργαστήρια μέχρι με εντολή, CTF προκλήσεις με σχέδια, αυτοαξιολογήσεις, PDF / PPTX οδηγούς και χαρτογράφηση σε 7 πιστοποιήσεις (Ασφάλεια +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) με 86-92% κάλυψη.
 
 ### Πρόγραμμα Μηχανικής Πολλαπλών Σύννεφων · Έργο
 
@@ -472,7 +482,7 @@ AI Evolution Program v0.17.0 · 180 τάξεις σε 15 μέρη με πλήρ�
 
 ### Διαδρομή μάθησης Blockchain · Έργο
 
-Blockchain Μάθηση Μονοπάτι v0.14.0 · Πρόγραμμα στα ισπανικά: 28 ενότητες του μηδενικού στην προγραμματιζόμενη οικονομική υποδομή - κρύπτη, Bitcoin, EVM, συμβάσεις, ασφάλεια, L2, ZK, DeFi, χρήματα και εκκαθάριση, stablecoins, CBDC / MDBC, πληρωμές και FX, tokenization, RWA, κεφαλαιαγορές, επιμέλεια και ρύθμιση. 70 πρακτικές, 186 δοκιμές, εφαρμογές offline
+Blockchain Μάθηση Μονοπάτι v0.17.1 · Ισπανική γλώσσα πρόγραμμα: 66 μαθήματα, 91 ασκήσεις και 572 δοκιμές — Bitcoin, Ethereum, Στερεότητα, tokenization, επιμέλεια, εγκληματολογία, εξειδίκευση ασφαλείας και εφαρμοσμένη κρυπτογραφία.
 
 ### Πρόγραμμα Χειριστηρίου Μηχανημάτων
 
@@ -488,7 +498,7 @@ Blockchain Μάθηση Μονοπάτι v0.14.0 · Πρόγραμμα στα ι
 
 ### Διαδρομή εκμάθησης σχολείου Χιλής · Έργο
 
-Ανοικτό Χιλιανό σχολικό πρόγραμμα σπουδών: 8.841 τάξεις, 4.156 ενσωματώσεις και 2.823 OA από 1 βασικό έως 4 μέση, με πηγές MINEDUC, παιδαγωγικούς οδηγούς και πύλη στο GitHub Σελίδες.
+Ανοικτό σχολείο της Χιλής: 15.795 μαθήματα, 4.156 ενσωματώσεις και 4.152 επίσημοι στόχοι μάθησης από την πρώτη τάξη μέχρι το τελευταίο έτος της δευτεροβάθμιας εκπαίδευσης, με πηγές MINEDUC, διδακτικοί οδηγοί και μια πύλη GitHub Pages.
 
 ### Αρχιτεκτονική Οικοδομήση Πρόγραμμα Εκπαίδευσης Περιβάλλοντος · Έργο
 
@@ -508,7 +518,11 @@ Blockchain Μάθηση Μονοπάτι v0.14.0 · Πρόγραμμα στα ι
 
 ### Μάθηση Datasets διαδρομή · Έργο
 
-Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chilino, 16.386 καταχωρητές · Python 3.11+
+Πολυγνωσία JSONL σύνολα δεδομένων με προέλευση, άδεια και αξιολόγηση, συν μια τοπική βάση δεδομένων διανύσματος (NumPy · Qdrant) · πρώτη συσκευασία: Χιλιανή 1η τάξη, 16.386 εγγραφές · Python 3.11+
+
+### Επαγγελματικό Μονοπάτι Προσλήψεων · Πρόγραμμα
+
+Ανοικτό ισπανόφωνο πρόγραμμα για την επιλογή του προσωπικού: 391 μαθήματα σε 32 τετράγωνα και 8 στάδια - βιογραφικά, συνεντεύξεις, αξιολογήσεις, Διαγωνισμοί του δημόσιου τομέα, εργασιακά δικαιώματα στη Χιλή, διαπραγματεύσεις, επιβίβαση, σχεδιασμό επιλογής και AI.
 
 ### Επιστήμη και εκπαίδευση
 
@@ -584,6 +598,18 @@ Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + 
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Προσγείωση](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + 
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Επίδειξη ιστού](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Αποδέσμευση v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Απελευθερώστε v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + 
 
 [Βλέπε Demos](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Απελευθερώστε v1.1.0.](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Απελευθέρωση v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[ΕΓΓΡΑΦΗ](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[ΕΓΓΡΑΦΗ](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md (στα Αγγλικά).](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md (στα Αγγλικά).](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + 
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Απελευθερώστε v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Αποδέσμευση v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Datasets multicoconocimiento en JSONL con procedencia, licencia y evaluación + 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Πύλη](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

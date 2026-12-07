@@ -14,7 +14,7 @@ Yapay zeka destekli geliştirme akışı — ChatGPT Plus · Claude Kodu · Anti
 
 Arayüz şunun için hazırlandı: birden fazla dil , görüntülemeler İşveren / Normal / Derin / Serbest Çalışan , tema açık / karanlık ve dağıtım web, PWA ve APK .
 
-Portföy bilgileri şu tarihten itibaren güncellendi: 2026-12-04, 11:49 (Amerika/Santiago).
+Portföy bilgileri şu tarihten itibaren güncellendi: 2026-12-07, 19:45 (Amerika/Santiago).
 
 ### Profesyonel olarak ben kimim
 
@@ -86,7 +86,7 @@ belirli dönemlerde hizmet veren eşzamanlı cepheler
 
 <!-- portfolio-section:evolucion -->
 
-Doğrulanabilir ekosistemin tamamında çapraz olarak uygulanan endüstri standartları: 14 AWS vakası, 25 operasyonel LangGraph arka ucu (%100 kapsam), 12 Docker laboratuvarı, 12 mikrosistem ve Problem Odaklı Sistemler Laboratuvarı'nda 60 operasyonel vaka (12 × 5 yığın) — tümü gözlemlenebilirlik, sağlamlaştırma ve tekrarlanabilirlik ile birlikte.
+Doğrulanabilir ekosistemin tamamında çapraz olarak uygulanan endüstri standartları: 14 AWS vakası, 25 operasyonel LangGraph arka ucu (%100 kapsam), 12 Docker laboratuvarı, 13 mikrosistem ve Problem Odaklı Sistemler Laboratuvarı'nda 60 operasyonel vaka (12 × 5 yığın) — tümü gözlemlenebilirlik, sağlamlaştırma ve tekrarlanabilirlik ile birlikte.
 
 ### 📈 Endüstriyel Gözlemlenebilirlik
 
@@ -94,7 +94,7 @@ Docker Labs, Social Bot ve Problem-Driven'da Prometheus + Grafana (bağlantı no
 
 ### 🛡️ Güvenlik Güçlendirmesi
 
-LangGraph'ta 8 katmanı denetleyin (root olmayan, 127.0.0.1, grype) `fail-build` , nginx TLS, tespit sırları, Truva Atı Kaynağı, pip-compile, Dependabot). Microsystems v3.x: Her sürümde sertleştirme 3 aşama + SBOM. Sosyal Bot v4.3 ile ilgili Trivy. TruffleHog + AWS projelerinde sırları tespit eder.
+LangGraph'ta 8 katmanı denetleyin (root olmayan, 127.0.0.1, grype) `fail-build` , nginx TLS, tespit sırları, Truva Atı Kaynağı, pip-compile, Dependabot). Microsystems v4.0.0: Her sürümde sertleştirme 3 aşama + SBOM. Sosyal Bot v4.3 ile ilgili Trivy. TruffleHog + AWS projelerinde sırları tespit eder.
 
 ### ♻️ Dayanıklılık ve Süreklilik
 
@@ -154,7 +154,7 @@ Birden fazla yığında (PHP, Node.js, Python, DB, DevOps) Kişisel Docker/Compo
 
 ### Mikrosistemler · Üretkenlik Paketi
 
-Tekrarlanan görevler için 12 bağımsız web mikro uygulaması: eski sistemlerin geliştirilmesi, bakımı, teşhisi ve modernizasyonu. 67 teknolojide 195 kata. Sertleştirme 3 faz + sürüm başına SBOM.
+Tekrarlanan görevler için 13 bağımsız web mikro uygulaması: eski sistemlerin geliştirilmesi, bakımı, teşhisi ve modernizasyonu. 67 teknolojide 195 kata. Sertleştirme 3 faz + sürüm başına SBOM.
 
 ### Unikernel Kontrol Merkezi
 
@@ -162,7 +162,7 @@ WSL2 arka ucuyla Windows'ta Unikraft hizmetlerini çalıştırmaya yönelik prof
 
 ### GabySQL · Gömülü Veritabanı + Modelleyici
 
-Rust'a gömülü veritabanı (tek .db dosyası, WAL, maliyet tabanlı iyileştirici, SAVEPOINT/ROLLBACK, 828 test, bulanık 503,8 milyon sorgu) + GabyModeler masaüstü GUI. Windows, macOS arm64 ve Linux x86_64 için derlemeler.
+Rust'a gömülü veritabanı (tek .db dosyası, WAL, maliyet tabanlı iyileştirici, SAVEPOINT/ROLLBACK, 850 test, bulanık 503,8 milyon sorgu) + GabyModeler masaüstü GUI. Windows, macOS arm64 ve Linux x86_64 için derlemeler.
 
 [İniş](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust'a gömülü veritabanı (tek .db dosyası, WAL, maliyet tabanlı iyileştir
 
 [İniş](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust'a gömülü veritabanı (tek .db dosyası, WAL, maliyet tabanlı iyileştir
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[.zip dosyasını indir](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[.zip dosyasını indir](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Sürüm v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Salı v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [.exe'yi indir](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Evrensel Kod Tarayıcı v1.1.0 — Harekete geçmeden önce yorumlayan Flutter Q
 
 ### GabySQL
 
-Rust'ta bir araştırma projesi olarak sıfırdan yazılmış yerleşik veritabanı: WAL içeren tek .db dosyası, tam ilişkisel SQL (CTE'ler, pencere işlevleri, tetikleyiciler, PL/pgSQL, Satır Düzeyinde Güvenlik), EXPLAIN ANALYZE ile maliyet tabanlı optimize edici, çapraz istek işlemleriyle HTTP/JSON API ve 3 işletim sisteminde 828 yeşil test. Ayrıştırıcı bulanıklığı: 503,8 milyon sorgu, 0 panik.
+Rust'ta bir araştırma projesi olarak sıfırdan yazılmış yerleşik veritabanı: WAL içeren tek .db dosyası, tam ilişkisel SQL (CTE'ler, pencere işlevleri, tetikleyiciler, PL/pgSQL, Satır Düzeyinde Güvenlik), EXPLAIN ANALYZE ile maliyet tabanlı optimize edici, çapraz istek işlemleriyle HTTP/JSON API ve 3 işletim sisteminde 850 yeşil test. Ayrıştırıcı bulanıklığı: 503,8 milyon sorgu, 0 panik.
 
 ### Otoma · PC Orkestratörü
 
@@ -280,7 +278,7 @@ ajan-eklentileri-araç seti · Claude Code, OpenAI/Codex, Copilot, Gemini ve MCP
 
 ### Operasyonel Yapay Zeka Temsilcileri · Proje
 
-operasyonel-ai-agents · Claude Code için 13 temsilci · veri havuzu-gelişimi · eski-modernizasyon · müfredat-gelişimi · portfolyo-yayın · güvenlik-iyileştirme · olay-kök-neden · profesyonel profil · Sözleşme + insan kapıları + doğrulanabilir kanıtlar · 39 deterministik değerlendirme · Sıfır derinlik · Çapraz platform
+Veriler ve istihdam + 10 okuma-sadece finansal kontrol ajanları · Sözleşme + insan kapıları + Doğrulanabilir kanıtlar · 93 determinist tahliyeler · Zero-deps · Operasyonel işletmeciler · Claude Code veya insan infazı için 31 operasyonel ajan: 21 mühendislik, eğitim, yayın, güvenlik, içerik, içerik Cross-platform
 
 ### Şili'de İşletmeci Şirket · Proje
 
@@ -297,6 +295,14 @@ codex-becerileri-araç seti · Codex için 19 Temsilci Becerisi · güvenlik ve 
 ### Temel Neden Qr Denetçisi · Proje
 
 rootcause-qr-inspector · 26 yerel sinyal ve 107 test · kamera, görüntüler ve PDF · düzeltilmiş kanıtlar · Flutter/Dart · yerel öncelikli ve sıfır telemetri · APK Android v0.1.4 yayınlandı
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Linux iş istasyonu için salt okunur, anlık görüntü alan teşhis sensörü: CPU, RAM, kök diski, görünür süreç sayısını ve ağ sayaçlarını ölçer ve üç kuralı değerlendirir — cpu-pressure, memory-pressure ve storage-pressure. Kendi kapsamını beyan eder: inceleyemediği yüzeyleri açıkça söyler. Sürümlenmiş sözleşmeli JSON kanıt (schema_version 0.1). Standart Python + Tk: sıfır bağımlılık, sıfır ağ, sıfır ayrıcalık. CLI + GUI, 37 test ve 6 işte yeşil CI. Apache-2.0. 🔒 Antivirüs de EDR de değildir: kalıcılığı, dosya bütünlüğünü veya çekirdek yüzeyini saptamaz. Alfa durumu — fiziksel makinelerde doğrulama henüz yapılmadı, sürümler prerelease olarak yayımlanıyor, yerel paket yok (.deb yok, AppImage yok, ikili dosya yok) ve yapıt imzası yok.
 
 ### Pdf Okuyucu Windows Android · Proje
 
@@ -344,7 +350,11 @@ Bir YouTube videosu, listesi veya KANALIN TAMAMI → zaman damgalı metin. %100 
 
 ### Universal Api Orkestrasıtor · Proje
 
-Gateway autoalojado en HızlıAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 köleler ve 69 operaları, OAuth cifrado, webhooks Addos y escrituras con aprobación e idempotencia: Tanık rahmanca otoriza enviar
+E-posta, mesajlaşma ve işbirliğine bağlanmak için Hızlı API ağ geçidi ev sahipliği yaptı: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio ve daha fazlası. 13 hizmet ve 69 operasyon, şifreli OAuth, webhooks imzalamış ve onay ve idempotency ile yazar: okuma asla gönderme
+
+### ChromeOS File Explorer · Masaüstü
+
+Linux (Crostini) ile Chromebook'lar için Masaüstü dosyası Explorer, Windows 11 tarzı bir arayüzle: sekmeler, komut bar, ekmek yolu 3 views and a details pane. Asla yazmalar veya kalıcı olarak silinmez. .deb paketi checksum ile. Fiziksel bir Chromebook'ta doğrulama hala bekliyor.
 
 ### Mühendislik laboratuvarları
 
@@ -408,7 +418,7 @@ Karşılaştırılan Sınıflar Laboratuvarı: Express, FastAPI, Spring Boot, AS
 
 ### Uygulamalı Veri Analizi ve Değerlendirme Lab · Proje
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
+Uygulamalı analiz laboratuvarı: 14 dizüstü bilgisayarlar ve 20 DTPM problemleri Pandas, Polars, R, SQL ve Excel; grafikler, çapraz-validasyon ve açık sınırlar
 
 ### Uygulamalı Yapay Zeka
 
@@ -440,7 +450,7 @@ Neural Network Training Labs v1.0 · 31 rota (25 laboratuvar + 6 uzmanlık) · 9
 
 ### Modern Siber Güvenlik Programı
 
-İspanyolca'daki en eksiksiz siber güvenlik programı — Temel bilgilerden uzmanlık düzeyine kadar 20 bölümden oluşan 360 ders. Komutla oluşturulabilen Docker laboratuvarları, yazılarla CTF zorlukları, öz değerlendirmeler, PDF/PPTX kılavuzları ve %86-92 kapsama alanıyla 7 sertifikaya (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) eşleme.
+İspanyolca'daki en eksiksiz siber güvenlik programı — Temel bilgilerden uzmanlık düzeyine kadar 22 bölümden oluşan 381 ders. Komutla oluşturulabilen Docker laboratuvarları, yazılarla CTF zorlukları, öz değerlendirmeler, PDF/PPTX kılavuzları ve %86-92 kapsama alanıyla 7 sertifikaya (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) eşleme.
 
 ### Çoklu Bulut Mühendisliği Programı · Proje
 
@@ -472,7 +482,7 @@ AI Evolution Program v0.17.0 · Tam materyalle 15 parça halinde 180 sınıf · 
 
 ### Blockchain Öğrenme Yolu · Proje
 
-Blockchain Öğrenme Yolu v0.14.0 · İspanyolca Program: Sıfırdan programlanabilir finansal altyapıya kadar 28 modül - kripto, Bitcoin, EVM, sözleşmeler, güvenlik, L2, ZK, DeFi, para ve ödeme, stabil paralar, CBDC/MDBC, ödemeler ve FX, tokenizasyon, RWA, sermaye piyasaları, saklama ve düzenleme. 70 pratik, 186 test, çevrimdışı uygulamalar
+Blockchain Learning Path v0.17.1 · İspanyolca dil programı: 66 ders, 91 egzersiz ve 572 test - Bitcoin, Ethereum, Solidity, tokenization, Mahkumlar, adliler, güvenlik uzmanlığı ve kriptografi. Web artı Windows ve Android için çevrimdışı uygulamalar
 
 ### Makine Operatörü Programı
 
@@ -488,7 +498,7 @@ Pazarlama, Satış ve Büyüme Gelişimi Programı v1.6.0 · 24 bölümde 336 s�
 
 ### Şili Okulu Öğrenim Yolu · Projesi
 
-Şili açık okul müfredatı: MINEDUC kaynakları, pedagojik rehberler ve GitHub Sayfalarındaki portal ile 8.841 sınıf, 4.156 entegrasyon ve 1. sınıftan 4. sınıfa kadar 2.823 AE.
+Open Chilean okul müfredatı: 15,795 ders, 4,156 entegrasyonlar ve 4,152 ilk sınıftaki resmi öğrenme hedefleri MINEDUC kaynakları ile, MINEUC kaynaklarıyla, Öğretim rehberleri ve bir GitHub Pages portalı.
 
 ### Mimarlık Yapılı Çevre Öğrenim Programı · Proje
 
@@ -508,7 +518,11 @@ Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 r
 
 ### Öğrenme Path Datasets · Proje
 
-Datasets multiconocimiento en JSONL con procedencia, bitncia y homealuación + temel vektörel yerel (NumPy · Qdrant) · ak: 1° básico chileno, 16.386 Kaydıos · Python 3.11+
+Multi-bilgi JSONL veri setleri kanıtlanmış, lisans ve değerlendirme ile, artı yerel bir vektör veritabanı (NumPy · Qdrant) · ilk paket: Chilean 1st sınıfı, 16,386 kayıtları · Python 3.11+
+
+### Profesyonel İşe Alım Öğrenme Yolu · Program
+
+Personel seçimi hakkında İspanyolca-dil programı: 32 blok ve 8 aşamada 391 ders - rejimler, röportajlar, değerlendirmeler, public-sector yarışmaları, Şili'deki iş hakları, müzakere, dolap, seçim tasarımı ve AI. Henüz bağımsız uzman bir inceleme yok.
 
 ### Bilim ve eğitim
 
@@ -584,6 +598,18 @@ Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralan
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[İniş](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralan
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Web demo](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Salı v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Sürüm v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralan
 
 [Demolara Bakın](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Sürüm v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Salı v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[BENİOKU](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[BENİOKU](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralan
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Sürüm v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Salı v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Genel GitHub ve GitLab API'lerinden yüklenmiştir (güncellemeye göre sıralan
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

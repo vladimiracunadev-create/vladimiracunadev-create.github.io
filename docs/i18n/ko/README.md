@@ -14,7 +14,7 @@ AI 지원 개발 흐름 — ChatGPT Plus · Claude Code · Antigravity — 자�
 
 인터페이스 준비 여러 언어 , 조회수 리크루터 / 노말 / 딥 / 프리랜서 , 테마 밝음 / 어두움 및 배포 웹, PWA 및 APK .
 
-포트폴리오 정보가 업데이트되었습니다. 2026-12-04, 11:49 (미국/산티아고).
+포트폴리오 정보가 업데이트되었습니다. 2026-12-07, 19:45 (미국/산티아고).
 
 ### 직업적으로 나는 누구인가
 
@@ -86,7 +86,7 @@ DB/코드 구성 요소의 대략적인 최적화
 
 <!-- portfolio-section:evolucion -->
 
-전체 검증 가능한 생태계에 걸쳐 횡단적으로 적용되는 업계 표준: AWS 사례 14개, LangGraph 백엔드 운영 25개(100% 적용 범위), Docker 랩 12개, 마이크로시스템 12개, 문제 중심 시스템 랩(12 × 5 스택)의 운영 사례 60개 — 모두 관찰 가능성, 강화 및 재현성을 갖추고 있습니다.
+전체 검증 가능한 생태계에 적용되는 산업 표준: 14 AWS 사례, 25 운영 LangGraph 백엔드 (100% 적용), 12 Docker 실험실, 문제 Driven Systems Lab (12 × 5 스택)의 13 마이크로 시스템 및 60 작동 사례 - 모든 관찰성, 경화 및 재현성.
 
 ### 📈 산업적 관찰 가능성
 
@@ -94,7 +94,7 @@ Docker Labs, 소셜 봇 및 문제 중심(포트 9091/3001)의 Prometheus + Graf
 
 ### 🛡️ 보안 강화
 
-LangGraph에서 8개 레이어를 감사합니다(비루트, 127.0.0.1, grype `fail-build` , nginx TLS, 비밀 감지, 트로이 목마 소스, pip-compile, 종속봇). Microsystems v3.x: 각 릴리스의 3단계 강화 + SBOM. 소셜 봇 v4.3의 퀴즈. TruffleHog + AWS 프로젝트의 비밀 감지.
+LangGraph에서 8개 레이어를 감사합니다(비루트, 127.0.0.1, grype `fail-build` , nginx TLS, 비밀 감지, 트로이 목마 소스, pip-compile, 종속봇). Microsystems v4.0.0: 각 릴리스의 3단계 강화 + SBOM. 소셜 봇 v4.3의 퀴즈. TruffleHog + AWS 프로젝트의 비밀 감지.
 
 ### ♻️ 탄력성 및 연속성
 
@@ -154,7 +154,7 @@ Windows에서 효과적인 작업을 수행하는 로컬 조정자입니다. JSO
 
 ### 마이크로시스템즈 · 생산성 제품군
 
-반복 작업을 위한 12개의 독립형 웹 마이크로앱: 레거시 시스템의 개발, 유지 관리, 진단 및 현대화. 67개 기술의 195개 카타. 릴리스당 3단계 강화 + SBOM.
+반복 작업을 위한 13개의 독립형 웹 마이크로앱: 레거시 시스템의 개발, 유지 관리, 진단 및 현대화. 67개 기술의 195개 카타. 릴리스당 3단계 강화 + SBOM.
 
 ### Unikernel 제어 센터
 
@@ -162,7 +162,7 @@ WSL2 백엔드를 사용하여 Windows에서 Unikraft 서비스를 운영하는 
 
 ### GabySQL · 임베디드 DB + 모델러
 
-Rust에 내장된 데이터베이스(단일 .db 파일, WAL, 비용 기반 최적화 프로그램, SAVEPOINT/ROLLBACK, 828개 테스트, 503.8M 쿼리 퍼징) + GabyModeler 데스크톱 GUI. Windows, macOS arm64 및 Linux x86_64용으로 빌드됩니다.
+Rust에 내장된 데이터베이스(단일 .db 파일, WAL, 비용 기반 최적화 프로그램, SAVEPOINT/ROLLBACK, 850개 테스트, 503.8M 쿼리 퍼징) + GabyModeler 데스크톱 GUI. Windows, macOS arm64 및 Linux x86_64용으로 빌드됩니다.
 
 [착륙](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust에 내장된 데이터베이스(단일 .db 파일, WAL, 비용 기반 최�
 
 [착륙](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust에 내장된 데이터베이스(단일 .db 파일, WAL, 비용 기반 최�
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[.zip 다운로드](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[.zip 다운로드](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[v1.1.0 출시](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[릴리스 v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [.exe 다운로드](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ RootCause Web Inspector v0.2.0 — 브라우저 표면 포렌식 센서: 쿠키,
 
 ### GabySQL
 
-연구 프로젝트로서 처음부터 Rust로 작성된 임베디드 데이터베이스: WAL이 포함된 단일 .db 파일, 전체 관계형 SQL(CTE, 창 함수, 트리거, PL/pgSQL, 행 수준 보안), EXPLAIN ANALYZE가 포함된 비용 기반 최적화 프로그램, 교차 요청 트랜잭션이 포함된 HTTP/JSON API 및 3개 운영 체제에 대한 828 녹색 테스트. 파서 퍼즈: 쿼리 5억 380만 개, 패닉 0개.
+연구 프로젝트로서 처음부터 Rust로 작성된 임베디드 데이터베이스: WAL이 포함된 단일 .db 파일, 전체 관계형 SQL(CTE, 창 함수, 트리거, PL/pgSQL, 행 수준 보안), EXPLAIN ANALYZE가 포함된 비용 기반 최적화 프로그램, 교차 요청 트랜잭션이 포함된 HTTP/JSON API 및 3개 운영 체제에 대한 850 녹색 테스트. 파서 퍼즈: 쿼리 5억 380만 개, 패닉 0개.
 
 ### 오토마 · PC Orchestrator
 
@@ -280,7 +278,7 @@ Agentic-plugins-toolkit · Claude Code, OpenAI/Codex, Copilot, Gemini 및 MCP용
 
 ### AI 에이전트 운영 · 프로젝트
 
-운영 AI 에이전트 · 클로드 코드용 에이전트 13개 · 저장소 진화 · 레거시 현대화 · 커리큘럼 진화 · 포트폴리오 게시 · 보안 교정 · 사고 근본 원인 · 전문 프로필 · 계약 + 휴먼 게이트 + 검증 가능한 증거 · 39개의 결정론적 평가 · 제로뎁스 · 크로스 플랫폼
+데이터 및 고용 + 10 읽기 전용 금융 관리 에이전트 · 계약 + 인간의 문 + 검증 가능한 증거 · 93 deterministic evals · Zero-deps · Operational-ai-agents · Claude Code 또는 Human Execu의 31 운영 에이전트 : 엔지니어링, 교육, 출판, 보안, 콘텐츠, 크로스 플랫폼
 
 ### 칠레 운영회사 · 프로젝트
 
@@ -297,6 +295,14 @@ codex-skills-toolkit · Codex를 위한 19가지 에이전트 기술 · 보안 �
 ### 근본 원인 Qr 검사기 · 프로젝트
 
 rootcause-qr-inspector · 26개의 로컬 신호 및 107개의 테스트 · 카메라, 이미지 및 PDF · 수정된 증거 · Flutter/Dart · 로컬 우선 및 제로 원격 측정 · APK Android v0.1.4 출시
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux 인스펙터
+
+🐧 Linux 워크스테이션용 읽기 전용 단일 스냅샷 진단 센서입니다. CPU, RAM, 루트 디스크, 보이는 프로세스 수, 네트워크 카운터를 측정하고 세 가지 규칙(cpu-pressure, memory-pressure, storage-pressure)을 평가합니다. 자신의 적용 범위를 스스로 밝히며, 검사할 수 없었던 영역을 명시합니다. 증거는 버전이 관리되는 계약을 가진 JSON입니다(schema_version 0.1). 표준 Python + Tk로 의존성 0, 네트워크 0, 권한 0. CLI와 GUI, 37개 테스트, 6개 작업 모두 통과한 CI. Apache-2.0. 🔒 백신도 EDR도 아닙니다. 지속성, 파일 무결성, 커널 영역은 탐지하지 않습니다. 알파 단계로 실제 장비에서의 검증은 아직 남아 있고, 릴리스는 프리릴리스로 공개되며, 네이티브 패키지가 없고(.deb도 AppImage도 바이너리도 없음) 산출물 서명도 없습니다.
 
 ### PDF 리더 Windows Android · Project
 
@@ -344,7 +350,11 @@ YouTube 동영상, 목록 또는 전체 채널 → 타임스탬프가 있는 텍
 
 ### Universal Api Orchestrator · 프로젝트
 
-게이트웨이 autoalojado en FastAPI 파라 conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, 팀, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks companyado y escrituras con aprobación e idempotencia: 카카오스토리
+이메일, 메시징 및 협업을 연결하는 자체 호스팅 FastAPI 게이트웨이: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio 등. 13개의 서비스 및 69의 가동, 암호화된 OAuth는 승인과 idempotency를 가진 webhooks 그리고 쓰기 서명했습니다: 결코 허가하지 않는 읽기
+
+### ChromeOS 파일 탐색기 · 데스크탑
+
+Linux (Crostini)가있는 Chromebook 용 데스크톱 파일 탐색기, Windows 11-style 인터페이스 : 탭, 명령 바, Breadcrumb 경로, 3개의 전망 및 세부사항 pane. 그것은 결코 겹쳐 씁니다 또는 영구적으로 삭제합니다. checksum를 가진 .deb 포장. 물리적 Chromebook의 유효성은 여전히 종료됩니다.
 
 ### 공학 연구실
 
@@ -408,7 +418,7 @@ qemu-kvm-labs · 12개의 실제 가상화 연구소 · QEMU, KVM, libvirt, clou
 
 ### Applied Data Analysis and Assessment Lab · 프로젝트
 
-Laboratorio de análisis aplicado : 14 cuadernos y 20 문제 DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
+어플라이드 분석 실험실 : 14 노트북 및 20 DTPM 문제 Pandas, Polars, R, SQL 및 Excel; 차트, 크로스 유효성 및 명시적 제한
 
 ### AI 응용
 
@@ -440,7 +450,7 @@ Neural Network Training Labs v1.0 · 31개 경로(25개 연구소 + 6개 전문 
 
 ### 현대 사이버 보안 프로그램
 
-스페인어에서 가장 완벽한 사이버 보안 프로그램 — 기초부터 전문가 수준까지 20개 부분으로 구성된 360개 수업. 명령으로 제기할 수 있는 Docker 랩, 작성이 포함된 CTF 과제, 자체 평가, PDF/PPTX 가이드 및 7개 인증(Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS)에 대한 매핑(86~92% 적용 범위).
+스페인어에서 가장 완벽한 사이버 보안 프로그램 — 기초부터 전문가 수준까지 22개 부분으로 구성된 381개 수업. 명령으로 제기할 수 있는 Docker 랩, 작성이 포함된 CTF 과제, 자체 평가, PDF/PPTX 가이드 및 7개 인증(Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS)에 대한 매핑(86~92% 적용 범위).
 
 ### 멀티 클라우드 엔지니어링 프로그램 · 프로젝트
 
@@ -472,7 +482,7 @@ AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 �
 
 ### 블록체인 학습 경로 · 프로젝트
 
-블록체인 학습 경로 v0.14.0 · 스페인어 프로그램: 암호화, 비트코인, EVM, 계약, 보안, L2, ZK, DeFi, 화폐 및 결제, 스테이블 코인, CBDC/MDBC, 결제 및 FX, 토큰화, RWA, 자본 시장, 보관 및 규제 등 0부터 프로그래밍 가능한 금융 인프라까지 28개 모듈. 70개 실습, 186개 테스트, 오프라인 앱
+Blockchain Learning Path v0.17.1 · 스페인어 프로그램 : 66 레슨, 91 운동 및 572 테스트 - Bitcoin, Ethereum, Solidity, 토큰화, custody, 법의학, 보안 특수화 및 응용 암호화. Windows 및 Android 용 웹 플러스 오프라인 앱
 
 ### 기계 운영자 프로그램
 
@@ -488,7 +498,7 @@ AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 �
 
 ### 칠레 학교 학습 경로 · 프로젝트
 
-칠레 개방형 학교 커리큘럼: 1~4학년까지 수업 8,841개, 통합 4,156개, OA 2,823개, MINEDUC 소스, 교육학 가이드 및 GitHub 페이지 포털 포함.
+칠레 학교 커리큘럼 개설: 15,795 레슨, 4,156 통합 및 MINEDUC 소스와 함께 1 차 학교의 마지막 해를 통해 첫 학년에서 4,152 공식 학습 목표, 교육 가이드 및 GitHub 페이지 포털.
 
 ### 건축 구축 환경 학습 프로그램 · 프로젝트
 
@@ -508,7 +518,11 @@ AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 �
 
 ### 학습 경로 Datasets · 프로젝트
 
-Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡터 로컬 (NumPy · Qdrant) 16.386 레지스트라 · Python 3.11+
+입증, 라이센스 및 평가를 가진 Multi-knowledge JSONL 데이터 세트와 로컬 벡터 데이터베이스 (NumPy · Qdrant) · 첫 번째 팩 : Chilean 1st 등급, 16,386 레코드 · Python 3.11+
+
+### 전문 모집 학습 경로 · 프로그램
+
+직원 선택에 스페인어 언어 프로그램을 엽니 다 : 32 블록 및 8 단계의 391 레슨 - résumés, 인터뷰, 평가, 공공 감독 경쟁, 칠레의 노동 권리, 협상, 온보딩, 선택 디자인 및 AI. 아니 독립적 인 전문가 리뷰 아직.
 
 ### 과학 및 교육
 
@@ -584,6 +598,18 @@ Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡�
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[착륙](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[레포(GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [레포(GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡�
 
 [리포 (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[리포 (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[웹 데모](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[릴리스 v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [v1.5.0 출시](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡�
 
 [데모 보기](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[v1.1.0 출시](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[릴리스 v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[읽어보기](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[읽어보기](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[모집자.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[모집자.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡�
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[v3.8.0 출시](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[릴리스 v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Multiconocimiento en JSONL con procedencia, licencia y evaluación + 기본 벡�
 [리포 (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)의](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[리포 (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[팟캐스트](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [레포(GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

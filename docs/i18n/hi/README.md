@@ -14,7 +14,7 @@
 
 के लिए तैयार इंटरफेस एकाधिक भाषाएँ , दृष्टिकोण Responent / Normal / Deep / Freelance , विषय हल्का / गहरा तैनाती वेब, PWA और APK .
 
-अद्यतन पोर्टफोलियो पर सूचना 2026-12-04, 11:49 (अमेरिका / सैंटियागो।
+अद्यतन पोर्टफोलियो पर सूचना 2026-12-07, 19:45 (अमेरिका / सैंटियागो।
 
 ### मैं पेशेवर हूँ
 
@@ -86,7 +86,7 @@ Fortaleres: आधुनिकीकरण विरासत · स्वचा
 
 <!-- portfolio-section:evolucion -->
 
-औद्योगिक मानकों ने सत्यापन योग्य पारिस्थितिकी तंत्र में ट्रांसवर्स लागू किया: 14 एडब्ल्यूएस मामले, 25 लैंगग्राफ बैकेंड ऑपरेटिंग (100% कवरेज), 12 डॉकर लैब्स, 12 माइक्रोसिस्टम्स और 60 ऑपरेटिंग केस इन समस्या ड्राइव सिस्टम लैब (12 × 5 स्टैक) - सभी को अवलोकन, सख्त और पुन: प्रयोज्यता के साथ।
+औद्योगिक मानकों ने सत्यापन योग्य पारिस्थितिकी तंत्र में ट्रांसवर्स लागू किया: 14 एडब्ल्यूएस मामले, 25 लैंगग्राफ बैकेंड ऑपरेटिंग (100% कवरेज), 12 डॉकर लैब्स, 13 माइक्रोसिस्टम्स और 60 ऑपरेटिंग केस इन समस्या ड्राइव सिस्टम लैब (12 × 5 स्टैक) - सभी को अवलोकन, सख्त और पुन: प्रयोज्यता के साथ।
 
 ### 📈 औद्योगिक अवलोकन
 
@@ -94,7 +94,7 @@ Fortaleres: आधुनिकीकरण विरासत · स्वचा
 
 ### 🛡️ सुरक्षा हार्डिंग
 
-8-परत लेखा परीक्षा लैंगग्राफ (गैर-रूट, 127.0.0.1, grype) में `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, निर्भरताबोट). Microsistemas v3.x: Hardening 3 चरणों + प्रत्येक रिलीज में SBOM. Trivy in Social Bot v4.3. TruffleHog + aWS परियोजनाओं में पता लगाने के सचिव.
+8-परत लेखा परीक्षा लैंगग्राफ (गैर-रूट, 127.0.0.1, grype) में `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, निर्भरताबोट). Microsistemas v4.0.0: Hardening 3 चरणों + प्रत्येक रिलीज में SBOM. Trivy in Social Bot v4.3. TruffleHog + aWS परियोजनाओं में पता लगाने के सचिव.
 
 ### ♻️ लचीलापन और निरंतरता
 
@@ -154,7 +154,7 @@ Windows पर प्रभावी कार्यों के स्था�
 
 ### Microsystems · उत्पादकता सूट
 
-12 आवर्ती कार्यों के लिए स्वयं निर्मित वेब माइक्रोएप्स: विकास, रखरखाव, निदान और विरासत प्रणालियों के आधुनिकीकरण। 195 katas 67 प्रौद्योगिकियों में। रिलीज के लिए 3 चरणों + SBOM को सख्त करना।
+13 आवर्ती कार्यों के लिए स्वयं निर्मित वेब माइक्रोएप्स: विकास, रखरखाव, निदान और विरासत प्रणालियों के आधुनिकीकरण। 195 katas 67 प्रौद्योगिकियों में। रिलीज के लिए 3 चरणों + SBOM को सख्त करना।
 
 ### यूनिकेरल कंट्रोल सेंटर
 
@@ -162,7 +162,7 @@ Windows पर प्रभावी कार्यों के स्था�
 
 ### GabySQL · एम्बेडेड डीबी + मॉडललर
 
-Rust-based, लागत आधारित, SAVEPOINT / ROLLBACK, 828 परीक्षण, फ्यूज़िंग 503.8M दावा) + GabyModeler GUI डेस्कटॉप। विंडोज, मैकओएस आर्म 64 और लिनक्स x86 64 इमारत।
+Rust-based, लागत आधारित, SAVEPOINT / ROLLBACK, 850 परीक्षण, फ्यूज़िंग 503.8M दावा) + GabyModeler GUI डेस्कटॉप। विंडोज, मैकओएस आर्म 64 और लिनक्स x86 64 इमारत।
 
 [लैंडिंग](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust-based, लागत आधारित, SAVEPOINT / ROLLBACK, 828 परी
 
 [लैंडिंग](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.छूट](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.ज़िप](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.ज़िप](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.APK](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.APK](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [गिटहब](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust-based, लागत आधारित, SAVEPOINT / ROLLBACK, 828 परी
 
 [गिटहब](https://github.com/vladimiracunadev-create/docker-labs)
 
-[डाउनलोड करें .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[डाउनलोड करें .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[रिलीज v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[गिटहब](https://github.com/vladimiracunadev-create/microsistemas)
+[गिटहब](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [डाउनलोड .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Windows 10 / 11 के लिए साइबर सुरक्षा फोर
 
 ### GabySQL
 
-एक अनुसंधान परियोजना के रूप में फिस्ट आधारित बोतलबंद डेटाबेस: WAL, पूर्ण संबंध SQL (CTEs) विंडो फंक्शन्स, ट्रिगर और PL / pgSQL के साथ अद्वितीय .db फ़ाइल। HTTP / JSON एपीआई क्रॉस-रीक्वेस्ट लेनदेन और 3 ऑपरेटिंग सिस्टम में 828 ग्रीन टेस्ट के साथ।
+एक अनुसंधान परियोजना के रूप में फिस्ट आधारित बोतलबंद डेटाबेस: WAL, पूर्ण संबंध SQL (CTEs) विंडो फंक्शन्स, ट्रिगर और PL / pgSQL के साथ अद्वितीय .db फ़ाइल। HTTP / JSON एपीआई क्रॉस-रीक्वेस्ट लेनदेन और 3 ऑपरेटिंग सिस्टम में 850 ग्रीन टेस्ट के साथ।
 
 ### Automa · पीसी Orchstrator
 
@@ -280,7 +278,7 @@ Agentic-plugins-toolkit · क्लाउड कोड, OpenAI / Codex, Copilot
 
 ### संचालन Ai Agents · परियोजना
 
-क्लाउड कोड के लिए "ए- एजेंट" का संचालन · भंडार - विकास सुरक्षा-remediation · घटना-रूट-काउसे · पेशेवर प्रोफाइल · अनुबंध + मानव गेट्स + सत्यापनीय साक्ष्य · 39 evals determinable क्रॉस-प्लेटफॉर्म
+डेटा और रोजगार + 10 read-only वित्तीय नियंत्रण एजेंट अनुबंध + मानव द्वार + सत्यापन योग्य साक्ष्य 93 deterministic evals परिचालन-ai-agents · क्लाउड कोड या मानव निष्पादन के लिए 31 परिचालन एजेंट: इंजीनियरिंग, प्रशिक्षण, प्रकाशन, सुरक्षा, सामग्री, क्रॉस-प्लेटफॉर्म
 
 ### चिली ऑपरेशनल कंपनी
 
@@ -297,6 +295,14 @@ Codex-skills-toolkit · 19 एजेंट Skills for Codex · सुरक्�
 ### Rotcause Qr Inspector · परियोजना
 
 rootcause-qr-inspector · 26 स्थानीय संकेतों और 107 परीक्षणों · कैमरा, चित्र और पीडीएफ · लिखित साक्ष्य · Flutter / Dart · स्थानीय-first और शून्य टेलीमेट्री · APK Android v0.1.4 प्रकाशित
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Linux वर्कस्टेशन के लिए केवल-पढ़ने वाला, एक क्षण का स्नैपशॉट लेने वाला निदान सेंसर: यह CPU, RAM, रूट डिस्क, दिखाई देने वाली प्रक्रियाओं की गिनती और नेटवर्क काउंटर मापता है, और तीन नियम आँकता है — cpu-pressure, memory-pressure और storage-pressure. यह अपनी पहुँच स्वयं घोषित करता है: बताता है कि किन सतहों की जाँच वह नहीं कर सका. संस्करणित अनुबंध वाले JSON में साक्ष्य (schema_version 0.1). मानक Python + Tk: शून्य निर्भरताएँ, शून्य नेटवर्क, शून्य विशेषाधिकार. CLI + GUI, 37 परीक्षण और 6 जॉब पर हरा CI. Apache-2.0. 🔒 यह न एंटीवायरस है न EDR: यह पर्सिस्टेंस, फ़ाइल अखंडता या कर्नेल सतह का पता नहीं लगाता. अल्फ़ा स्थिति — भौतिक मशीनों पर सत्यापन अभी बाकी है, रिलीज़ prerelease के रूप में प्रकाशित होती हैं, कोई नेटिव पैकेज नहीं (.deb नहीं, AppImage नहीं, बाइनरी नहीं) और आर्टिफ़ैक्ट पर हस्ताक्षर नहीं.
 
 ### पीडीएफ रीडर Windows Android · परियोजना
 
@@ -344,7 +350,11 @@ AI Dataset Foundationry v0.2.0 - स्थानीय कारखाना - �
 
 ### यूनिवर्सल Api Orchestrator
 
-गेटवे autoalojado en FastAPI para conectar correo, mensajería y colaboración: जीमेल, आउटलुक, व्हाट्सएप, टेलीग्राम, स्लैक, टीम, डिसकॉर्ड Twilio y más. 13 servicios y 69 ओपेराciones, OAuth cifrado, Webhooks firmados y escrituras con aprobación e idempotencia: सलाहकार nunca autoriza ईर्ष्या
+ईमेल, संदेश और सहयोग को जोड़ने के लिए स्व-होस्टेड फास्टएपीआई गेटवे: जीमेल, आउटलुक, व्हाट्सएप, टेलीग्राम, स्लैक, टीम्स, डिसकॉर्ड, टीवीआईएलओ और अधिक। 13 सेवाएं और 69 संचालन, एन्क्रिप्टेड ओएथ ने वेबहुक पर हस्ताक्षर किए और अनुमोदन और विचारधारा के साथ लिखते हैं: पढ़ना कभी भेजने को अधिकृत नहीं करता है
+
+### ChromeOS File Explorer
+
+Linux (Crostini) के साथ Chromebooks के लिए डेस्कटॉप फ़ाइल एक्सप्लोरर, विंडोज 11-शैली इंटरफ़ेस: टैब, कमांड बार, ब्रेडक्रंब पथ, 3 विचारों और एक विवरण फलक। यह कभी भी ओवरराइट या स्थायी रूप से हटाता है। चेकसम के साथ डीब पैकेज। एक भौतिक क्रोमबुक पर सत्यापन अभी भी लंबित है।
 
 ### इंजीनियरिंग प्रयोगशाला
 
@@ -408,7 +418,7 @@ Qemu-kvm-labs · 12 वास्तविक वर्चुअलाइजे�
 
 ### एप्लाइड डेटा विश्लेषण और आकलन लैब · परियोजना
 
-लेबोरेटरियो डी Análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL Y Excel; gráficos, मान्य Ación cruzada y límites explicitos
+एप्लाइड विश्लेषण प्रयोगशाला: 14 नोटबुक और 20 DTPM समस्याओं के साथ पांडा, ध्रुवीय, R, SQL और Excel; चार्ट, क्रॉस-वैलिडेशन और स्पष्ट सीमा
 
 ### IA लागू
 
@@ -440,7 +450,7 @@ LangGraph v4.15.0 · 25 / 25 परिचालन बैकेंड (100% क�
 
 ### आधुनिक साइबर सुरक्षा कार्यक्रम
 
-स्पेनिश में सबसे पूर्ण साइबर सुरक्षा कार्यक्रम - विशेषज्ञ स्तर पर बुनियादी सिद्धांतों के 20 भागों में 360 वर्ग। कमांड द्वारा डॉकर प्रयोगशालाएं, ड्राफ्ट, आत्म मूल्यांकन, पीडीएफ / पीपीटीएक्स गाइड और 7 प्रमाणपत्रों (सुरक्षा +, पेनटेस्ट +, सीएसए +, ओएससीपी, सीआईएसएसपी, बीटीएल 1, एसएएनएस) के साथ सीटीएफ चुनौतियों का सामना करती हैं।
+स्पेनिश में सबसे पूर्ण साइबर सुरक्षा कार्यक्रम - विशेषज्ञ स्तर पर बुनियादी सिद्धांतों के 22 भागों में 381 वर्ग। कमांड द्वारा डॉकर प्रयोगशालाएं, ड्राफ्ट, आत्म मूल्यांकन, पीडीएफ / पीपीटीएक्स गाइड और 7 प्रमाणपत्रों (सुरक्षा +, पेनटेस्ट +, सीएसए +, ओएससीपी, सीआईएसएसपी, बीटीएल 1, एसएएनएस) के साथ सीटीएफ चुनौतियों का सामना करती हैं।
 
 ### मल्टी क्लाउड इंजीनियरिंग प्रोग्राम · परियोजना
 
@@ -472,7 +482,7 @@ AI Evolution कार्यक्रम v0.17.0 · 180 कक्षाओं �
 
 ### Blockchain Learning Path
 
-स्पैनिश में ब्लॉकचैन लर्निंग पथ v0.14.0 · कार्यक्रम: प्रोग्राम करने योग्य वित्तीय बुनियादी ढांचे के लिए शून्य के 28 मॉड्यूल - क्रिप्ट, बिटकॉइन, ईवीएम, अनुबंध, सुरक्षा, एल 2, जेडके, डीएफआई, धन और तरलीकरण, स्थिर सिक्के, सीबीडीसी / एमडीबीसी, भुगतान और FX, टोकनाइज़ेशन, आरडब्ल्यूए, पूंजी बाजार, हिरासत और विनियमन। 70 अभ्यास, 186 परीक्षण, ऑफ़लाइन क्षुधा
+ब्लॉकचैन लर्निंग पथ v0.17.1 · स्पेनिश भाषा कार्यक्रम: 66 पाठ, 91 अभ्यास और 572 परीक्षण — बिटकॉइन, एथेरेयम हिरासत, फोरेंसिक, सुरक्षा विशेषज्ञता और लागू क्रिप्टोग्राफी। विंडोज और एंड्रॉइड के लिए वेब प्लस ऑफ़लाइन ऐप
 
 ### मशीन ऑपरेटर प्रोग्राम
 
@@ -488,7 +498,7 @@ Marketing, Sales & Growth Evolution Program v1.6.0 · 336 clases en 24 partes ·
 
 ### चिली स्कूल लर्निंग पथ
 
-ओपन चिली स्कूल पाठ्यक्रम: 8,841 कक्षाएं, 4,156 एकीकरण और 2,823 OA 1 बुनियादी से 4 मध्यम तक, MINEDUC स्रोतों, शैक्षणिक गाइड और गिटहब पेज में पोर्टल के साथ।
+ओपन चिली स्कूल पाठ्यक्रम: 15,795 सबक, 4,156 एकीकरण और माध्यमिक विद्यालय के अंतिम वर्ष के माध्यम से प्रथम श्रेणी से 4,152 आधिकारिक शिक्षण उद्देश्यों, MINEDUC स्रोतों के साथ, शिक्षण गाइड और एक गिटहब पेज पोर्टल।
 
 ### आर्किटेक्चर निर्माण पर्यावरण शिक्षा कार्यक्रम
 
@@ -508,7 +518,11 @@ Marketing, Sales & Growth Evolution Program v1.6.0 · 336 clases en 24 partes ·
 
 ### लर्निंग पथ डाटासेट · परियोजना
 
-Datasets multiconocimiento en JSONL con procedencia, licencia वाई evaluación + आधार वेक्टर स्थानीय (NumPy · Qdrant) · प्राइमर पैक: 1° Básico chileno, 16.386 registros · पायथन 3.11+
+मल्टी-खोज JSONL डेटासेट के साथ सिद्धता, लाइसेंस और मूल्यांकन, साथ ही एक स्थानीय वेक्टर डेटाबेस (NumPy · Qdrant) · पहला पैक: चिली 1st ग्रेड, 16,386 रिकॉर्ड · पायथन 3.11+
+
+### व्यावसायिक भर्ती शिक्षा पथ
+
+कर्मियों के चयन पर स्पेनिश भाषा कार्यक्रम खोलें: 32 ब्लॉकों और 8 चरणों में 391 सबक - résumés, साक्षात्कार, आकलन, सार्वजनिक क्षेत्र की प्रतियोगिताओं, चिली में श्रम अधिकार, वार्ता, ऑनबोर्डिंग, चयन डिजाइन और एआई। अभी तक कोई स्वतंत्र विशेषज्ञ समीक्षा नहीं है।
 
 ### विज्ञान और शिक्षा
 
@@ -584,6 +598,18 @@ My Adventure with the Violin · शैक्षिक अनुप्रयो�
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[लैंडिंग](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ My Adventure with the Violin · शैक्षिक अनुप्रयो�
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[वेब डेमो](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[रिलीज v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [गिटहब](https://github.com/vladimiracunadev-create/docker-labs)
 
 [v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ My Adventure with the Violin · शैक्षिक अनुप्रयो�
 
 [डेमो देखें](https://vladimiracunadev-create.github.io/#demos)
 
-[गिटहब](https://github.com/vladimiracunadev-create/microsistemas)
+[गिटहब](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[रिलीज v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[रीडम](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[रीडम](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[आर्डर](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[आर्डर](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [गिटहब](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ My Adventure with the Violin · शैक्षिक अनुप्रयो�
 
 [गिटहब](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[रिलीज v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[रिलीज v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ My Adventure with the Violin · शैक्षिक अनुप्रयो�
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[पोर्टल](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

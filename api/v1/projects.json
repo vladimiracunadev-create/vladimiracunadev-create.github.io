@@ -93,9 +93,9 @@
         },
         {
             "name": "Microsistemas · Productivity Suite",
-            "description": "🧰 13 herramientas web independientes para arquitectura de sistemas, soporte, DevOps, aprendizaje y modernización de PHP legacy · panel único y Hub CLI · uso local con Docker o PHP 8.2–8.6 y MySQL 8.4",
-            "url": "https://github.com/vladimiracunadev-create/microsistemas",
-            "version": "v1.1.0",
+            "description": "🧰 Suite local de 13 microapps web para diagnóstico, soporte, DevOps, aprendizaje y modernización de PHP legacy · panel único y Hub CLI · Docker o PHP CLI · PHP 8.2–8.6 y MySQL 8.4 · repositorio antes llamado microsistemas",
+            "url": "https://github.com/vladimiracunadev-create/devtools-learning-suite",
+            "version": "v4.0.0",
             "tags": [
                 "PHP 8",
                 "Python",
@@ -303,12 +303,12 @@
                 "Cost-based Optimizer",
                 "SAVEPOINT/ROLLBACK",
                 "Parser Fuzzing",
-                "828 tests",
+                "850 tests",
                 "Cross-platform",
                 "Edge"
             ],
             "category": "data",
-            "tests_passing": 828,
+            "tests_passing": 850,
             "fuzzed_queries": "503.8M"
         },
         {
@@ -370,10 +370,10 @@
             "tests_count": 150
         },
         {
-            "name": "python-data-science-program v3.8.0",
+            "name": "python-data-science-program",
             "description": "🎓 Curso de ciencia de datos en español: 232 clases con notebooks, desde Python y machine learning hasta deep learning, LLMs, causalidad, MLOps e ingeniería de datos. Incluye guías PDF, laboratorio local y apps para Windows y Android.",
             "url": "https://github.com/vladimiracunadev-create/python-data-science-program",
-            "version": "v3.11.0",
+            "version": "v3.12.0",
             "tags": [
                 "Python",
                 "ML clásico",
@@ -474,7 +474,7 @@
         },
         {
             "name": "blockchain-learning-path",
-            "description": "⛓️ Ruta práctica en español: 66 clases, 91 prácticas y 570 pruebas · Bitcoin, Ethereum, Solidity, tokenización, custodia, forensics, especialización de seguridad (EIP-7702) y criptografía aplicada (CA01–CA20) · Web y apps offline para Windows y Android 🌐🪟📱",
+            "description": "⛓️ Ruta práctica en español: 66 clases, 91 prácticas y 572 pruebas · Bitcoin, Ethereum, Solidity, tokenización, custodia, forensics, seguridad (EIP-7702), criptografía aplicada y cultura del ecosistema · Web y apps offline para Windows y Android 🌐🪟📱 · v0.17.1",
             "url": "https://github.com/vladimiracunadev-create/blockchain-learning-path",
             "tags": [],
             "category": "other"
@@ -685,7 +685,7 @@
         },
         {
             "name": "rootcause-chromeos-inspector",
-            "description": "🧪 Sensor forense local para Chromebook: extensión Manifest V3 que mide presión de CPU, RAM y capacidad de discos, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256, panel ES/EN, 31 pruebas, cero dependencias y telemetría cero verificada en CI. No es un antivirus — no detecta malware, procesos, red ni kernel. Sin validar en Chromebook físico y fuera de la Chrome Web Store 🔒",
+            "description": "🧪 Sensor forense local para Chromebook: extensión Manifest V3 que mide presión de CPU, RAM y capacidad de discos, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256, panel ES/EN, 31 pruebas, cero dependencias y telemetría cero verificada en CI. No es un antivirus 🔒",
             "url": "https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector",
             "tags": [
                 "chromeos",
@@ -842,6 +842,20 @@
             "name": "spherex-releases",
             "description": "🛰️ AstroTrack · SPHEREx · descargas oficiales v0.4.2 · instaladores Windows, macOS, Linux y Android + PWA para iPhone · 7 releases con sumas SHA-256 · Tauri 2 + Capacitor + GitHub Actions · datos NASA/IPAC IRSA · NASA Space Apps 2026 · 🐧🍎🪟",
             "url": "https://github.com/vladimiracunadev-create/spherex-releases",
+            "tags": [],
+            "category": "other"
+        },
+        {
+            "name": "professional-recruitment-learning-path",
+            "description": "🎯 Programa abierto en español sobre selección de personas · 391 clases en 32 bloques y 8 etapas, con guía y mapa por bloque, 25 rutas por situación y rol, glosario y PDF · CV, entrevistas, evaluaciones, concursos públicos, derechos laborales en Chile, negociación, incorporación, diseño de selección e IA · sin revisión experta independiente",
+            "url": "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path",
+            "tags": [],
+            "category": "curriculum"
+        },
+        {
+            "name": "chromeos-file-explorer",
+            "description": "🗂️ Explorador de archivos de escritorio para Chromebook con Linux (Crostini) · v0.1.0 · interfaz estilo Windows 11: pestañas, barra de comandos, ruta por segmentos, 3 vistas y panel de detalles · Tauri 2 + Rust, sin Electron · nunca sobrescribe ni borra en permanente · .deb con checksum verificado en CI · validación en Chromebook pendiente 🪟🐧",
+            "url": "https://github.com/vladimiracunadev-create/chromeos-file-explorer",
             "tags": [],
             "category": "other"
         }

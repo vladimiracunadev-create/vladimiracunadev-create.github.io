@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-07 — Sincronización completa con los repositorios públicos
+
+### chore(sync): repos nuevos, repositorio renombrado, cifras al día y PDF regenerados
+
+- Cards nuevas (6 idiomas inline y catálogo de 21 locales): `chromeos-file-explorer` v0.1.1 y
+  `professional-recruitment-learning-path` (391 clases, 32 bloques).
+- `microsistemas` pasó a llamarse `devtools-learning-suite`: se actualizaron enlaces en web, API,
+  datos, `llm.txt`, README y scripts. Release v4.0.0, 13 microapps (contadas en `apps/`).
+- Cifras verificadas contra los repos: Python Data Science v3.12.0 (se retiró el botón `.exe`, el
+  release no publica instalador), GabySQL 850 tests, Operational AI Agents 31 agentes y 93 evals,
+  Ciberseguridad 381 clases y 22 partes, Blockchain v0.17.1 (66 clases, 91 prácticas, 572 pruebas),
+  Currículum escolar 15.795 clases y 4.152 OA oficiales.
+- PDF: se incorporan además RootCause ChromeOS y Linux Inspector, ya presentes en la web.
+- Contadores de grupo corregidos: laboratorios 8 → 13 y currículos 13 → 21 (recuento de cards).
+- `service-worker.js`: `CACHE_NAME` → `v32-sync-20261207`.
+- README del perfil: sin cambios; ya incluía estos repositorios.
+- [BACKUP] `assets/backups/2026-12-07/` — PDF, `api/v1`, `index.html`, catálogo de traducciones,
+  README del perfil y copia ZIP de `HEAD` 35682d0 (solo local).
+
 ## 2026-12-07 — RootCause Linux Inspector en web y API
 
 ### feat(web): ficha de `rootcause-linux-inspector` v0.1.0 (alcance acotado a este repo)

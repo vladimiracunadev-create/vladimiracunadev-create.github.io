@@ -14,7 +14,7 @@
 
 رابط آماده برای زبان های متعدد , دیدگاه View دانلود فیلم Getlute / Normal / Deep / فریلنسر , موضوع موضوع نور / تاریکی و استقرار وب، PWA و APK .
 
-اطلاعات در مورد نمونه کارها به روز شده تا 2026-12-04, 11:49 (آمریکا / سانتیاگو
+اطلاعات در مورد نمونه کارها به روز شده تا 2026-12-07, 19:45 (آمریکا / سانتیاگو
 
 ### چه کسی حرفه ای است
 
@@ -86,7 +86,7 @@ Fortaleres: مدرن سازی میراث اتوماسیون · Cloud / Cic-CD ·
 
 <!-- portfolio-section:evolucion -->
 
-استانداردهای صنعتی در سراسر اکوسیستم قابل راستی آزمایی اعمال می شود: 14 مورد AWS، 25 LangGraph backends عامل ( 100٪ پوشش)، 12 آزمایشگاه Docker، 12 میکروسیستم و 60 مورد عملیاتی در آزمایشگاه سیستم عامل دیسکن (12 × 5 پشته) - همه با قابلیت نگهداری، سخت و تکرار.
+استانداردهای صنعتی در سراسر اکوسیستم قابل راستی آزمایی اعمال می شود: 14 مورد AWS، 25 LangGraph backends عامل ( 100٪ پوشش)، 12 آزمایشگاه Docker، 13 میکروسیستم و 60 مورد عملیاتی در آزمایشگاه سیستم عامل دیسکن (12 × 5 پشته) - همه با قابلیت نگهداری، سخت و تکرار.
 
 ### 📈 قابلیت نظارت صنعتی
 
@@ -94,7 +94,7 @@ Fortaleres: مدرن سازی میراث اتوماسیون · Cloud / Cic-CD ·
 
 ### 🛡️ امنیت سخت
 
-ممیزی 8 لایه در لانگگاف (غیر ریشه، 127.0.0.1، grype `fail-build` , nginx TLS، اسرار، تروجان Source، pip-compile، وابستهabot) Microsistemas v3.x: Hardating 3 فاز + SBOM در هر نسخه.Trivy در Social Bot v4.3. TrHog + اسرار در پروژه های AWS.
+ممیزی 8 لایه در لانگگاف (غیر ریشه، 127.0.0.1، grype `fail-build` , nginx TLS، اسرار، تروجان Source، pip-compile، وابستهabot) Microsistemas v4.0.0: Hardating 3 فاز + SBOM در هر نسخه.Trivy در Social Bot v4.3. TrHog + اسرار در پروژه های AWS.
 
 ### ♻️ انعطاف پذیری و Continuity
 
@@ -154,7 +154,7 @@ Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، D
 
 ### Microsystems · بهره وری Suite
 
-12 برنامه های وب مستقل برای کارهای مکرر: توسعه، نگهداری، تشخیص و مدرن سازی سیستم های میراث. 195 katas در 67 فن آوری سخت کردن 3 مرحله + SBOM برای انتشار.
+13 برنامه های وب مستقل برای کارهای مکرر: توسعه، نگهداری، تشخیص و مدرن سازی سیستم های میراث. 195 katas در 67 فن آوری سخت کردن 3 مرحله + SBOM برای انتشار.
 
 ### مرکز کنترل Unikernel
 
@@ -162,7 +162,7 @@ Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، D
 
 ### GabySQL · جاسازی شده DB + Modeller
 
-بر اساس قیمت، SAVEPOINT / ROLLBACK، 828 تست، 503.8M ادعا می کند) + Gaby Modeler GUI دسکتاپ، macOS Arm64 و Linux x86-64 ساختمان.
+بر اساس قیمت، SAVEPOINT / ROLLBACK، 850 تست، 503.8M ادعا می کند) + Gaby Modeler GUI دسکتاپ، macOS Arm64 و Linux x86-64 ساختمان.
 
 [Landing](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، D
 
 [Landing](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.زیپ های پستی](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.زیپ های پستی](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.دانلود بازی Britney](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.دانلود بازی Britney](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، D
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[دانلود بازی .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[دانلود بازی .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[نسخه v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[انتشار v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [دانلود بازی .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code Scanner v1.1.0 - Flutter Reader of QR code and bars قبل از �
 
 ### GabySQL
 
-پایگاه داده مبتنی بر Fist به عنوان یک پروژه تحقیقاتی: فایل منحصر به فرد .db با WAL، کامل SQL (CTEs) عملکرد پنجره، محرک ها و PL / pgSQL. HTTP / JSON API با معاملات متقابل و 828 آزمایش سبز در 3 سیستم عامل.
+پایگاه داده مبتنی بر Fist به عنوان یک پروژه تحقیقاتی: فایل منحصر به فرد .db با WAL، کامل SQL (CTEs) عملکرد پنجره، محرک ها و PL / pgSQL. HTTP / JSON API با معاملات متقابل و 850 آزمایش سبز در 3 سیستم عامل.
 
 ### Automa · PC Orchstrator
 
@@ -280,7 +278,7 @@ Activeic-plugins-toolkit · 6 پلاگین های عامل برای کد کلو�
 
 ### عملیات Ai Agents · پروژه
 
-عملیات "یک عامل" برای کد کلود - مخزن - تکامل · برنامه درسی میراث مدرن سازی - تکامل · تکامل · انتشار نمونه کارها · امنیت رسانه ای · بحران-به علت ریشه دار شدن قرارداد حرفه ای + انسان + شواهد قابل تایید · 39 evals تعیین کننده صفر · · · Cross-de-platform
+داده ها و اشتغال + 10 عامل کنترل مالی تنها خوانده شده · قرارداد + دروازه های انسانی + شواهد قابل اطمینان · 93 صلاحیت تعیین کننده · ۳۱ عامل عملیاتی برای اجرای کد کلود یا انسان: ۲۱ مورد برای مهندسی، آموزش، انتشار، امنیت، محتوا Cross-platform
 
 ### شرکت عملیاتی شیلی · پروژه
 
@@ -297,6 +295,14 @@ Codex-skills-toolkit · 19 مهارت عامل برای Codex · امنیت و �
 ### پروژه روت Qr Inspector
 
 root Cause-qr-inspector · 26 سیگنال محلی و 107 تست · دوربین، تصاویر و PDF · شواهد نوشته شده · Flutter / Dart · محلی و صفر · Android v0.14 منتشر شده
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 حسگر عیب‌یابی ایستگاه کاری لینوکس، فقط‌خواندنی و با عکس لحظه‌ای: پردازنده، حافظه، دیسک ریشه، شمار فرایندهای قابل‌مشاهده و شمارنده‌های شبکه را اندازه می‌گیرد و سه قاعده را ارزیابی می‌کند — cpu-pressure، memory-pressure و storage-pressure. پوشش خود را اعلام می‌کند: می‌گوید کدام سطح‌ها را نتوانسته بررسی کند. شواهد در JSON با قراردادی نسخه‌دار (schema_version 0.1). پایتون استاندارد + Tk: صفر وابستگی، صفر شبکه، صفر دسترسی ویژه. CLI و GUI، ۳۷ آزمون و CI سبز روی ۶ job. Apache-2.0. 🔒 نه ضدویروس است و نه EDR: پایداری، یکپارچگی فایل و سطح هسته را شناسایی نمی‌کند. وضعیت آلفا — اعتبارسنجی روی دستگاه فیزیکی هنوز انجام نشده، انتشارها به صورت prerelease منتشر می‌شوند، بسته بومی وجود ندارد (نه .deb، نه AppImage، نه فایل اجرایی) و امضای فرآورده‌ها هم نیست.
 
 ### Pdf Reader Windows Android
 
@@ -344,7 +350,11 @@ Wind Dangle · آکادمی تعاملی Cueca از 10 ساله · 24 کلاس،
 
 ### پروژه Universal Api Orchestrator
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+دروازه خودمیزبان با FastAPI برای اتصال ایمیل، پیام‌رسانی و همکاری: Gmail، Outlook، WhatsApp، Telegram، Slack، Teams، Discord، Twilio و بیشتر. ۱۳ سرویس و ۶۹ عملیات، OAuth رمزنگاری‌شده، وب‌هوک امضاشده و نوشتن با تأیید و تکرارپذیری امن: خواندن هرگز مجوز ارسال نیست
+
+### ChromeOS File Explorer
+
+جستجوی فایل دسکتاپ برای کروم بوک ها با لینوکس (Crostini)، با یک رابط ویندوز 11 به سبک: زبانه، نوار فرمان، مسیر Breadcrumb 3 دیدگاه و یک صفحه جزئیات، هرگز بیش از حد یا به طور دائمی حذف نمی شود.deb بسته با چک کردن. اعتباربخشی به کروم بوک فیزیکی هنوز در انتظار است.
 
 ### آزمایشگاه های مهندسی
 
@@ -408,7 +418,7 @@ Laboratorio de clases comparadas: el mismo contrato ejecutable, sin adaptadores,
 
 ### تجزیه و تحلیل داده های کاربردی و آزمایشگاه ارزیابی
 
-Aplicado de análisis: 14 Proadernos y 20 به عنوان DTPM با پاندا، Polars، R، SQL Y Excel؛ gráperos نام انگلیسی: Consuzada yímites
+آزمایشگاه تحلیل کاربردی: ۱۴ دفترچه و ۲۰ مسئله DTPM با Pandas، Polars، R، SQL و Excel؛ نمودارها، اعتبارسنجی متقاطع و محدودیت‌های صریح
 
 ### IA
 
@@ -440,7 +450,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 ### برنامه امنیت سایبری مدرن
 
-کامل ترین برنامه امنیت سایبری در اسپانیایی - 360 کلاس در 20 بخش، از اصول در سطح متخصص. Docker آزمایشگاه تا دستور، چالش های CTF با پیش نویس، خود ارزیابی، راهنماهای PDF / PPTX و نقشه برداری به 7 گواهینامه (امنیت +، PenTest +، CySA، OS، CISSP، SAN1، ۸۶٪)
+کامل ترین برنامه امنیت سایبری در اسپانیایی - 381 کلاس در 22 بخش، از اصول در سطح متخصص. Docker آزمایشگاه تا دستور، چالش های CTF با پیش نویس، خود ارزیابی، راهنماهای PDF / PPTX و نقشه برداری به 7 گواهینامه (امنیت +، PenTest +، CySA، OS، CISSP، SAN1، ۸۶٪)
 
 ### برنامه مهندسی ابر چند منظوره · پروژه
 
@@ -472,7 +482,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 ### مسیر یادگیری بلاک چین · پروژه
 
-برنامه یادگیری بلاک چین v0.14.0 در اسپانیایی: 28 ماژول صفر به زیرساخت های مالی قابل برنامه ریزی - رمزنگاری، بیت کوین، EVM، قراردادها، امنیت، L2، ZK، DeFi، پول و مایع، ثابت کوین، CBDC / MDBC، پرداخت و FX، توکن سازی، RWA، بازار، حضانت و مقررات، 186 برنامه های آفلاین،
+برنامه زبان اسپانیایی: 66 درس، 91 تمرین و 572 تست - Bitcoin، Ethereum، Solidity، Tokenization حضانت، قانونی، تخصص امنیتی و رمزنگاری کاربردی
 
 ### برنامه ماشین اپراتور
 
@@ -488,7 +498,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 ### مسیر یادگیری مدرسه شیلی
 
-برنامه درسی مدرسه شیلی: 8841 کلاس، 4156 ادغام و 2823 OA از 1 پایه به 4، با منابع ذهنی، راهنمایان آموزشی و پورتال در صفحات GitHub.
+برنامه درسی مدرسه شیلی: 1595 درس، 4،156 ادغام و 452 اهداف یادگیری رسمی از درجه اول تا سال آخر دبیرستان با منابع ذهنی, راهنمای تدریس و یک پورتال صفحات GitHub
 
 ### برنامه یادگیری محیط زیست ( Architecture Build Environment Learning Program)
 
@@ -508,7 +518,11 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 ### یادگیری Datasets Path
 
-Datasets Multiconocimiento در JSONL con procedencia، licencia y evaluación + پایه محلی (NumPy Qdrant) بسته اول: 1 درجه Básico chileno، 16.386 registros · پایتون 3.11+
+مجموعه‌داده‌های چنددانشی JSONL با منشأ، مجوز و ارزیابی، همراه پایگاه برداری محلی (NumPy · Qdrant) · نخستین بسته: پایه اول دبستان شیلی، ۱۶٬۳۸۶ رکورد · Python 3.11+
+
+### حرفه ای آموزش مسیر
+
+برنامه اسپانیایی زبان در انتخاب پرسنل: 9.4 درس در 32 بلوک و 8 مرحله - résumés، مصاحبه ها، ارزیابی ها، رقابت های بخش عمومی، حقوق کار در شیلی، مذاکره، پیاده سازی، طراحی انتخاب و هوش مصنوعی هنوز هیچ بررسی مستقل از کارشناسان.
 
 ### علم و آموزش
 
@@ -584,6 +598,18 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Web Demo](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[انتشار v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [نسخه v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [مشاهده دموکراسی](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[نسخه v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[انتشار v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[ReadME](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[ReadME](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md.](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md.](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[انتشار v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Mi Aventura con el Violín · App educativa para aprender violín desde los 10 a
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[پورتال Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

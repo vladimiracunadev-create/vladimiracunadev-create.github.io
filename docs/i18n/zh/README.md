@@ -14,7 +14,7 @@
 
 为下列项目准备接口: 多语种 , 视图 缩放/ 正常/ 深放/ 自由 , 主题 浅/ 暗 部署 网络、太平洋和太平洋共同体秘书处 .
 
-截至2007年12月31日的更新项目组合信息 2026-12-04, 11:49 (美洲/圣地亚哥)。
+截至2007年12月31日的更新项目组合信息 2026-12-07, 19:45 (美洲/圣地亚哥)。
 
 ### 我是谁专业的
 
@@ -86,7 +86,7 @@ DB / 代码组件的大致优化
 
 <!-- portfolio-section:evolucion -->
 
-工业标准适用于可核查生态系统的横向:14个AWS病例、25个LangGraph后端操作(100%覆盖)、12个多克实验室、12个微系统以及60个Proble Driends系统实验室操作病例(12个x5个堆)——所有案例都具有可观察性、硬化性和再生产性。
+工业级标准横向应用于整个可验证生态系统：14个AWS案例、25个LangGraph运行后端（100%覆盖）、12个Docker实验室、13个微系统、Problem Driven Systems Lab 中60个运行案例（12 × 5 技术栈）——全部具备可观测性、安全加固与可复现性。
 
 ### 📈 工业可观察性
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot and problem-Driven (ports 9091/3
 
 ### 🛡️ 安全哈丁
 
-朗格拉夫的8层审计(非根, 127.0.0.1,格里佩) `fail-build` , nginx TLS, detect-secrets, Trojan Source, pip-compile, Dependabot). Microsistemas v3.x: Hardening 3 fases + SBOM en cada release. Trivy en Social Bot v4.3. TruffleHog + detect-secrets en proyectos AWS.
+朗格拉夫的8层审计(非根, 127.0.0.1,格里佩) `fail-build` 、nginx TLS、detect-secrets、Trojan Source、pip-compile、Dependabot）。Microsistemas v4.0.0：3阶段加固 + 每次发布SBOM。Social Bot v4.3集成Trivy。AWS项目集成TruffleHog + detect-secrets。
 
 ### ♻️ 复原力和连续性
 
@@ -154,7 +154,7 @@ Docker / 作曲多堆( PHP, Node.js, Python, BD, DevOps). Hub CLI 多OS和Window
 
 ### 微系统·生产力套件
 
-12个自成一体的网络微应用,用于经常性任务: 后遗症系统的开发,维护,诊断和现代化. 195 katas in 67 Technology. Hardening 3 profile + SBOM for label.
+13 个自包含 Web 微应用，用于常规任务：开发、维护、诊断与遗留系统现代化。涵盖 67 项技术的 195 个 kata。3 阶段加固 + 每次发布 SBOM。
 
 ### Unikernel 控制中心
 
@@ -162,7 +162,7 @@ Docker / 作曲多堆( PHP, Node.js, Python, BD, DevOps). Hub CLI 多OS和Window
 
 ### GabySQL·嵌入式数据库+建模器
 
-以粗糙为主,以成本为主,SAVEPOINT / ROLLBACK,828个测试,模糊503.8M索赔) + GabyModeler GUI桌面. Windows, macOS arm64和Linux x86 64 建筑.
+Rust 嵌入式数据库（单文件 .db、WAL、基于成本的优化器、SAVEPOINT/ROLLBACK、850 个测试、5.038 亿次查询模糊测试）+ GabyModeler 桌面 GUI。支持 Windows、macOS arm64 与 Linux x86_64 构建。
 
 [着陆](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Docker / 作曲多堆( PHP, Node.js, Python, BD, DevOps). Hub CLI 多OS和Window
 
 [着陆](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.执行](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Docker / 作曲多堆( PHP, Node.js, Python, BD, DevOps). Hub CLI 多OS和Window
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[下载.zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[下载.zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[发布 v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[发布 v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [下载.exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Root Beause Web Victor v. 2. 0 - 浏览器表面的法证传感器: cookie,邮�
 
 ### 盖比SQL
 
-以拳为主的瓶装数据库作为研究项目:与WAL独有的.db文件,完整的关系 SQL (CTEs)窗口功能,触发器和PL / pgSQL. HTTP / JSON API 具有交叉请求交易和3个操作系统中的828个绿色测试.
+作为研究项目从零开始用 Rust 编写的嵌入式数据库：单文件 .db + WAL、完整关系型 SQL（CTE、窗口函数、触发器、PL/pgSQL、行级安全）、基于成本的优化器（EXPLAIN ANALYZE）、支持跨请求事务的 HTTP/JSON API，850 个测试在 3 个操作系统上全部通过。解析器模糊测试：5.038 亿次查询，0 次崩溃。
 
 ### Automa PC Orchestrator
 
@@ -280,7 +278,7 @@ o 6个代理插件,用于克劳德代码、OpenAI / Codex、副驾驶、双子�
 
 ### 业务代理 − 项目
 
-· 操作克劳德密码的“a-代理人” · 仓库- 进化- 遗产- 现代化- 课程- 进化- 组合- 出版- 安全- 补救- 事件- 根源- 职业- 人物- 合同+ 人之门- 可核查的证据 · 39 evals decisionable · 0-deps- 跨平台
+operational-ai-agents · 31 个运营代理，可用于 Claude Code 或人工执行：21 个覆盖工程、培训、发布、安全、内容、数据与就业，10 个为只读财务控制 · 契约 + 人工关卡 + 可验证证据 · 93 个确定性评测 · 零依赖 · 跨平台
 
 ### 智利运营公司 − 项目
 
@@ -297,6 +295,14 @@ RotCause macOS Victor v. 0. 0. – 为macOS (Rust) 提供法医网络安全传�
 ### 腐烂的Qr 督察 工程
 
 e. 发布 APK Android v.0.1.4
+
+### RootCause · ChromeOS 检查器
+
+🧪 面向 Chromebook 的本地取证传感器：零依赖的 JavaScript Manifest V3 扩展，测量 CPU、内存压力与存储设备容量，并在界面上声明每一个它无法检查的层面。导出 JSON 带 SHA-256 指纹以发现篡改，西英双语面板（ES/EN），浅色/深色主题，本地保存 100 条快照历史，31 项测试（node:test），CI 覆盖 Node 20/22/24 并验证零遥测。Apache-2.0。🔒 它不是杀毒软件：不检测恶意软件、进程、网络或内核 —— 扩展无权访问这些层面。未在实机 Chromebook 上验证，也未上架 Chrome Web Store。
+
+### RootCause · Linux 检查器
+
+🐧 面向 Linux 工作站的只读、定点快照诊断传感器：测量 CPU、内存、根磁盘、可见进程数与网络计数器，并评估三条规则 — cpu-pressure、memory-pressure 与 storage-pressure。它会声明自身的覆盖范围：告知哪些层面无法检查。JSON 证据采用版本化契约（schema_version 0.1）。标准 Python + Tk：零依赖、零网络、零权限。CLI + GUI，37 项测试，CI 在 6 个 job 上全绿。Apache-2.0。🔒 它既不是杀毒软件也不是 EDR：不检测持久化、文件完整性或内核层面。处于内测（alpha）阶段 — 尚未在物理设备上验证，发布皆为预发布（prerelease），没有原生安装包（无 .deb、无 AppImage、无二进制文件），也没有对产物签名。
 
 ### Pdf 读取器 Windows Android 的项目
 
@@ -344,7 +350,11 @@ OS v. 3. 0 指导6个标签的概念演示:目录、股票、客户关系管理�
 
 ### Universal Api Orchestrator · 项目
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+基于 FastAPI 的自托管网关，用于连接邮件、即时通讯与协作工具：Gmail、Outlook、WhatsApp、Telegram、Slack、Teams、Discord、Twilio 等。13 项服务、69 个操作，OAuth 加密、Webhook 签名，写操作需审批且幂等：查询绝不等于授权发送
+
+### ChromeOS File Explorer · 桌面应用
+
+面向启用 Linux（Crostini）的 Chromebook 的桌面文件管理器，界面采用 Windows 11 风格：标签页、命令栏、分段路径、3 种视图和详细信息面板。从不覆盖文件，也不永久删除。提供带校验和的 .deb 安装包。尚未在实体 Chromebook 上验证。
 
 ### 工程实验室
 
@@ -408,7 +418,7 @@ QEMU-kvm-labs · 12个真正的虚拟化实验室 · QEMU, KVM, libvirt, 云-ini
 
 ### Applied Data Analysis And Assessment Lab · 项目
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
+应用分析实验室：14 个笔记本和 20 个 DTPM 问题，使用 Pandas、Polars、R、SQL 和 Excel；包含图表、交叉验证及明确的局限说明
 
 ### 应用人工智能
 
@@ -440,7 +450,7 @@ Claude Code的15个技能代理(v.2.0):安全-审计.python-lint-guard(当地对
 
 ### 现代网络安全方案
 
-最完整的西班牙语网络安全方案——20个部分的360个课程,是专家级的基本知识. 多克实验室按指令,CTF挑战的草稿,自我评价,PDF/PPTX指南和绘图到7个认证(安全+,PenTest+,CySA+,OSCP,CISSP,BTL1,SANS),覆盖率为86-92%.
+最完整的西班牙语网络安全课程 — 22个部分共381节课，从基础到专家水平。可命令启动的 Docker 实验室、附解题报告的 CTF 挑战、自测、PDF/PPTX 指南，并映射到7项认证（Security+、PenTest+、CySA+、OSCP、CISSP、BTL1、SANS），覆盖率86–92%。
 
 ### 多云工程方案 · 项目
 
@@ -472,7 +482,7 @@ AI Evolution Program v0.17.0 – 180个班,共15个部分,内容完整 + 540个�
 
 ### 区链学习路径 · 项目
 
-区链学习路径 v0.14.0 西班牙语方案:28个模块,零到可编程金融基础设施 - 密码、比特币、EVM、合同、安全、L2、ZK、DeFi、货币和清算、稳定币、CBDC/MDBC、付款和FX、象征性化、RWA、资本市场、保管和监管。
+Blockchain Learning Path v0.17.1 · 西班牙语课程：66节课、91个实践、572项测试——比特币、以太坊、Solidity、代币化、托管、取证、安全专项与应用密码学。提供网页版及 Windows、Android 离线应用
 
 ### 机器操作程序
 
@@ -488,7 +498,7 @@ AI Evolution Program v0.17.0 – 180个班,共15个部分,内容完整 + 540个�
 
 ### 智利学校学习道路项目
 
-开放的智利学校课程:8 841个班级,4 156个综合课程,2 823个OA从1个基础课程到4个中间课程,其中MINEDUC的资料来源,教学指南和门户在GitHub Pages.
+开放的智利学校课程：从小学一年级到中学最后一年共15,795节课、4,156项跨学科整合与4,152个官方学习目标，并提供MINEDUC来源、教学指南和GitHub Pages门户。
 
 ### 建筑建设环境学习方案 · 项目
 
@@ -508,7 +518,11 @@ Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 b
 
 ### Learning Path Datasets · 项目
 
-Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · primer pack: 1° básico chileno, 16.386 registros · Python 3.11+
+多领域知识 JSONL 数据集，含来源、许可证和评估，并配有本地向量库（NumPy · Qdrant）· 首个数据包：智利小学一年级，16,386 条记录 · Python 3.11+
+
+### Professional Recruitment Learning Path · 课程
+
+西班牙语开放课程，主题为人员甄选：8 个阶段、32 个模块、391 节课——简历、面试、测评、公共部门招考、智利劳动权益、谈判、入职、甄选设计与 AI。尚未经过独立专家评审。
 
 ### 科学和教育
 
@@ -584,6 +598,18 @@ Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + ba
 
 [回购协议 (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[着陆页](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[着陆页](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [回购协议 (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [回购协议 (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + ba
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[网页演示](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Release v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [发布 v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + ba
 
 [查看演示](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[发布 v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[发布 v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[自述文件](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[自述文件](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[招聘者.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[招聘者.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + ba
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[发布 v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[发布 v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [回购协议 (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Datasets multiconocimiento en JSONL con procedencia, licencia y evaluación + ba
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[门户](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [回购协议 (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

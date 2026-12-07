@@ -14,7 +14,7 @@ Quy trình phát triển được hỗ trợ bởi AI — ChatGPT Plus · Mã Cl
 
 Giao diện được chuẩn bị cho nhiều ngôn ngữ , lượt xem Nhà tuyển dụng / Bình thường / Chuyên sâu / Freelancer , chủ đề sáng / tối và triển khai web, PWA và APK .
 
-Thông tin danh mục đầu tư được cập nhật kể từ 2026-12-04, 11:49 (Mỹ/Santiago).
+Thông tin danh mục đầu tư được cập nhật kể từ 2026-12-07, 19:45 (Mỹ/Santiago).
 
 ### Tôi là ai một cách chuyên nghiệp
 
@@ -86,7 +86,7 @@ mặt trận đồng thời được phục vụ trong các khoảng thời gian
 
 <!-- portfolio-section:evolucion -->
 
-Các tiêu chuẩn ngành được áp dụng xuyên suốt trên toàn bộ hệ sinh thái có thể kiểm chứng: 14 trường hợp AWS, 25 chương trình phụ trợ LangGraph hoạt động (phạm vi bao phủ 100%), 12 phòng thí nghiệm Docker, 12 hệ thống vi mô và 60 trường hợp vận hành trong Phòng thí nghiệm Hệ thống định hướng sự cố (12 × 5 ngăn xếp) — tất cả đều có khả năng quan sát, tăng cường độ cứng và khả năng tái tạo.
+Các tiêu chuẩn ngành được áp dụng xuyên suốt trên toàn bộ hệ sinh thái có thể kiểm chứng: 14 trường hợp AWS, 25 chương trình phụ trợ LangGraph hoạt động (phạm vi bao phủ 100%), 12 phòng thí nghiệm Docker, 13 hệ thống vi mô và 60 trường hợp vận hành trong Phòng thí nghiệm Hệ thống định hướng sự cố (12 × 5 ngăn xếp) — tất cả đều có khả năng quan sát, tăng cường độ cứng và khả năng tái tạo.
 
 ### 📈 Khả năng quan sát công nghiệp
 
@@ -94,7 +94,7 @@ Prometheus + Grafana trên Docker Labs, Social Bot và Hướng đến sự cố
 
 ### 🛡️ Tăng cường bảo mật
 
-Kiểm tra 8 lớp trong LangGraph (không phải root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Nguồn Trojan, pip-compile, Dependabot). Microsystems v3.x: Làm cứng 3 giai đoạn + SBOM trong mỗi lần phát hành. Trivy trên Social Bot v4.3. TruffleHog + phát hiện bí mật trong các dự án AWS.
+Kiểm tra 8 lớp trong LangGraph (không phải root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Nguồn Trojan, pip-compile, Dependabot). Microsystems v4.0.0: Làm cứng 3 giai đoạn + SBOM trong mỗi lần phát hành. Trivy trên Social Bot v4.3. TruffleHog + phát hiện bí mật trong các dự án AWS.
 
 ### ♻️ Kiên cường & Liên tục
 
@@ -154,7 +154,7 @@ Phòng thí nghiệm vùng chứa Docker/Compose cá nhân trên nhiều ngăn x
 
 ### Microsystems · Bộ năng suất
 
-12 vi ứng dụng web độc lập dành cho các nhiệm vụ định kỳ: phát triển, bảo trì, chẩn đoán và hiện đại hóa các hệ thống cũ. 195 kata trong 67 công nghệ. Làm cứng 3 giai đoạn + SBOM mỗi lần phát hành.
+13 vi ứng dụng web độc lập dành cho các nhiệm vụ định kỳ: phát triển, bảo trì, chẩn đoán và hiện đại hóa các hệ thống cũ. 195 kata trong 67 công nghệ. Làm cứng 3 giai đoạn + SBOM mỗi lần phát hành.
 
 ### Trung tâm điều khiển Unikernel
 
@@ -162,7 +162,7 @@ Bộ phần mềm chuyên nghiệp để vận hành các dịch vụ Unikraft t
 
 ### GabySQL · Trình tạo mô hình DB + nhúng
 
-Cơ sở dữ liệu được nhúng trong Rust (tệp .db đơn, WAL, trình tối ưu hóa dựa trên chi phí, SAVEPOINT/ROLLBACK, 828 bài kiểm tra, làm mờ 503,8 triệu truy vấn) + GUI trên máy tính để bàn GabyModeler. Bản dựng cho Windows, macOS arm64 và Linux x86_64.
+Cơ sở dữ liệu được nhúng trong Rust (tệp .db đơn, WAL, trình tối ưu hóa dựa trên chi phí, SAVEPOINT/ROLLBACK, 850 bài kiểm tra, làm mờ 503,8 triệu truy vấn) + GUI trên máy tính để bàn GabyModeler. Bản dựng cho Windows, macOS arm64 và Linux x86_64.
 
 [Hạ cánh](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Cơ sở dữ liệu được nhúng trong Rust (tệp .db đơn, WAL, trình t�
 
 [Hạ cánh](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Cơ sở dữ liệu được nhúng trong Rust (tệp .db đơn, WAL, trình t�
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Tải xuống .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Tải xuống .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Phát hành v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Phát hành v.4.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Tải xuống .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code Scanner v1.1.0 — Trình đọc mã vạch và QR Flutter diễn
 
 ### GabySQL
 
-Cơ sở dữ liệu nhúng được viết bằng Rust từ đầu như một dự án nghiên cứu: tệp .db đơn với WAL, SQL quan hệ đầy đủ (CTE, hàm cửa sổ, trình kích hoạt, PL/pgSQL, Bảo mật cấp hàng), trình tối ưu hóa dựa trên chi phí với EXPLAIN ANALYZE, HTTP/JSON API với các giao dịch yêu cầu chéo và 828 thử nghiệm xanh trên 3 hệ điều hành. Trình phân tích cú pháp: 503,8 triệu truy vấn, 0 lần hoảng loạn.
+Cơ sở dữ liệu nhúng được viết bằng Rust từ đầu như một dự án nghiên cứu: tệp .db đơn với WAL, SQL quan hệ đầy đủ (CTE, hàm cửa sổ, trình kích hoạt, PL/pgSQL, Bảo mật cấp hàng), trình tối ưu hóa dựa trên chi phí với EXPLAIN ANALYZE, HTTP/JSON API với các giao dịch yêu cầu chéo và 850 thử nghiệm xanh trên 3 hệ điều hành. Trình phân tích cú pháp: 503,8 triệu truy vấn, 0 lần hoảng loạn.
 
 ### Automa · PC Orchestrator
 
@@ -280,7 +278,7 @@ bộ công cụ Agentic-plugins · 6 plugin tác nhân cho Claude Code, OpenAI/C
 
 ### Đại lý Ai vận hành · Dự án
 
-tác nhân hoạt động · 13 tác nhân cho Claude Code · tiến hóa kho lưu trữ · hiện đại hóa kế thừa · tiến hóa chương trình giảng dạy · xuất bản danh mục đầu tư · khắc phục sự cố · nguyên nhân gốc rễ của sự cố · hồ sơ chuyên nghiệp · Hợp đồng + cổng con người + bằng chứng có thể xác minh · 39 đánh giá xác định · Zero-deps · Đa nền tảng
+dữ liệu và công việc + 10 chỉ đọc các tác nhân kiểm soát tài chính . co thắt + cổng của con người + các bằng chứng có thể kiểm tra được . 93 xác định các va li . 0-deps . Hoạt động của các đặc vụ . 31 cho việc thực hiện mã Claude hoặc con người: 21 cho kỹ thuật, đào tạo, xuất bản, an ninh, nội dung, Stencils
 
 ### Công ty điều hành Chile · Dự án
 
@@ -297,6 +295,14 @@ codex-skills-toolkit · 19 Kỹ năng đặc vụ cho Codex · bảo mật và c
 ### Thanh tra Qr nguyên nhân gốc · Dự án
 
 root Cause-qr-inspector · 26 tín hiệu cục bộ và 107 bài kiểm tra · máy ảnh, hình ảnh và PDF · bằng chứng được xử lý lại · Flutter/Dart · đo từ xa cục bộ và không · APK Android v0.1.4 đã được phát hành
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Bộ cảm biến chẩn đoán máy trạm Linux, chỉ đọc và chụp ảnh tại một thời điểm: đo CPU, RAM, đĩa gốc, số tiến trình thấy được và các bộ đếm mạng, rồi đánh giá ba quy tắc — cpu-pressure, memory-pressure và storage-pressure. Nó tự khai báo phạm vi của mình: nói rõ những bề mặt nào nó KHÔNG thể kiểm tra. Bằng chứng JSON với hợp đồng có phiên bản (schema_version 0.1). Python chuẩn + Tk: không phụ thuộc, không mạng, không đặc quyền. CLI + GUI, 37 kiểm thử và CI xanh trên 6 job. Apache-2.0. 🔒 Không phải phần mềm diệt virus, cũng không phải EDR: nó không phát hiện tính bền bỉ, tính toàn vẹn tệp hay bề mặt kernel. Trạng thái alpha — chưa kiểm định trên máy vật lý, các bản phát hành được công bố dưới dạng prerelease, không có gói native (không .deb, không AppImage, không tệp nhị phân) và không có chữ ký cho artefact.
 
 ### Trình đọc Pdf Windows Android · Dự án
 
@@ -344,7 +350,11 @@ La bàn liên kết kết nối 30 tuyến đường thực ở 6 khu vực bằ
 
 ### Một dự án toàn cầu
 
-Gateway Autoalojado en FastAI Conctar cereo, Mensajía y conación: Gmail, Out look, Whats App, Telegram, Slack, Teams, Discord, Twilio yás. 13 phục vụ y 69 operaciones, OAuth cifrado, webhooks colatos y escritas con aprobación e idempotcia: Tham vấn nữ tu tự động
+Tự tạo cánh cổng FastAPI để kết nối email, tin nhắn và hợp tác: Gmail, Out look, Whats App, Telegram, Slack, Teams, Discord, Twilio và nhiều hơn nữa. 13 dịch vụ và 69 hoạt động, mã hóa OAuth, ký kết weboks và viết với sự chấp thuận và quyền hạn: đọc không bao giờ cho phép gửi
+
+### Trình thám hiểm tập tin ChromeOS · Desktop
+
+Explorador de archivos de escritorio para Chromebook con Linux (Crostini), con interfaz estilo Windows 11: pestañas, barra de comandos, ruta por segmentos, 3 vistas y panel de detalles. Nunca sobrescribe ni borra en permanente. Paquete .deb con checksum. Validación en un Chromebook físico pendiente.
 
 ### Phòng thí nghiệm kỹ thuật
 
@@ -408,7 +418,7 @@ Phòng thí nghiệm các lớp được so sánh: Cùng một hợp đồng th�
 
 ### Phân tích dữ liệu ứng dụng và phòng thí nghiệm nghiên cứu dự án ·
 
-Lao độngatorio de análisis aplicado: 14 cuadernos y 20 vấn đề là con con Pandas, Polars, R, loby y Push; gráficos, hợp pháp cruzada y ímites explícitos
+Phòng thí nghiệm phân tích ứng dụng: 14 cuốn sổ tay và 20 vấn đề về Pandas, Poros, R, ThL và Push; biểu đồ, băng ngang và giới hạn rõ ràng
 
 ### Ứng dụng AI
 
@@ -440,7 +450,7 @@ Chương trình phát triển trò chơi điện tử hoàn chỉnh nhất bằn
 
 ### Chương trình an ninh mạng hiện đại
 
-Chương trình an ninh mạng hoàn chỉnh nhất bằng tiếng Tây Ban Nha — 360 lớp gồm 20 phần, từ cấp độ cơ bản đến cấp độ chuyên gia. Các phòng thí nghiệm Docker có thể được nâng lên bằng lệnh, thử thách CTF với các bài viết, tự đánh giá, hướng dẫn PDF/PPTX và ánh xạ tới 7 chứng chỉ (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) với độ phủ 86–92%.
+Chương trình an ninh mạng hoàn chỉnh nhất bằng tiếng Tây Ban Nha — 381 lớp gồm 22 phần, từ cấp độ cơ bản đến cấp độ chuyên gia. Các phòng thí nghiệm Docker có thể được nâng lên bằng lệnh, thử thách CTF với các bài viết, tự đánh giá, hướng dẫn PDF/PPTX và ánh xạ tới 7 chứng chỉ (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) với độ phủ 86–92%.
 
 ### Chương trình kỹ thuật đa đám mây · Dự án
 
@@ -472,7 +482,7 @@ Chương trình lập trình so sánh bằng tiếng Tây Ban Nha — 176 lớp 
 
 ### Lộ trình học tập về Blockchain · Dự án
 
-Lộ trình học tập Blockchain v0.14.0 · Chương trình bằng tiếng Tây Ban Nha: 28 mô-đun từ con số 0 đến cơ sở hạ tầng tài chính có thể lập trình — tiền điện tử, Bitcoin, EVM, hợp đồng, bảo mật, L2, ZK, DeFi, tiền và thanh toán, stablecoin, CBDC/MDBC, thanh toán và FX, mã thông báo, RWA, thị trường vốn, lưu ký và quy định. 70 bài thực hành, 186 bài kiểm tra, ứng dụng ngoại tuyến
+Blockchain Trai học đường dẫn v0.17.1 .3/ Spanish-language Chương trình: 66 bài học, 91 bài tập và 572 bài kiểm tra — Bitcoin, Evanum, tính đoàn kết, giám định pháp y, chuyên gia an ninh và mã hóa.
 
 ### Chương trình vận hành máy
 
@@ -488,7 +498,7 @@ Chương trình phát triển tiếp thị, bán hàng và tăng trưởng v1.6.
 
 ### Lộ trình học tập tại trường Chile · Dự án
 
-Chương trình giảng dạy trường mở của Chile: 8.841 lớp, 4.156 tích hợp và 2.823 OA từ lớp 1 đến lớp 4, với nguồn MINEDUC, hướng dẫn sư phạm và cổng thông tin trên Trang GitHub.
+Mở chương trình giảng dạy ở Chile: 15.795 bài học, 4.156 sự tích hợp và 4.152 mục tiêu chính thức học tập từ năm đầu cho đến năm cuối cấp hai, với nguồn MINDUC, hướng dẫn và cổng GitHub Pages.
 
 ### Chương trình học tập về môi trường xây dựng kiến trúc · Dự án
 
@@ -508,7 +518,11 @@ Chương trình tích hợp của · 2. 2.077 clas plansifialiss· 12 áres · 1
 
 ### Học dữ liệu đường dẫn · Project
 
-Dữ liệu bộ bộ đa phương tiện en JSONL con procedencia, Lvalcia y evalución + cơ sở địa phương (NumPy· Qdrant) · Thủ tướng: 1° básico chileno, 16.386 registros e· Python 3. 11+
+Bộ dữ liệu về JSONL với chứng minh, bằng lái và đánh giá, cộng với cơ sở dữ liệu véc tơ cục bộ (NumPy · Qdrant)* gói đầu tiên: 16,386 hồ sơ · Python 3. 11+
+
+### Chương trình đào tạo chuyên nghiệp
+
+Mở chương trình nói tiếng Tây Ban Nha về sự lựa chọn nhân viên: 331 bài học trong 32 dãy nhà và 8 giai đoạn — hồ sơ, phỏng vấn, đánh giá, Các cuộc thi xã hội, quyền lao động ở Chile, đàm phán, lên tàu, thiết kế chọn lọc và AI.
 
 ### Khoa học và giáo dục
 
@@ -584,6 +598,18 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Hạ cánh](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 
 [Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Bản mẫu web](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Phát hành v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Phát hành v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 
 [Xem bản demo](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Phát hành v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Phát hành v.4.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[README](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[README](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Phát hành v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Phát hành v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục h�
 [Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Ủy thác (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Cổng](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Kho lưu trữ (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

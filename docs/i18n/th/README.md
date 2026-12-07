@@ -14,7 +14,7 @@
 
 เชื่อมต่ออินเทอร์เฟสเรียบร้อยแล้ว หลายภาษา , มุมมอง ความ เข้ม แข็ง / ความ ลึก / ความ ปลอด ภัย , ชุดตกแต่ง ความสว่าง/ มืด และใช้แทน เว็บ, PWA และ AprK .
 
-ข้อมูลในการปรับปรุงแฟ้มถึง 2026-12-04, 11:49 (อเมริกา / ซานติอาโก).
+ข้อมูลในการปรับปรุงแฟ้มถึง 2026-12-07, 19:45 (อเมริกา / ซานติอาโก).
 
 ### ฉันเป็นมืออาชีพ
 
@@ -86,7 +86,7 @@
 
 <!-- portfolio-section:evolucion -->
 
-มาตรฐานอุตสาหกรรมได้ปรับใช้การย้อนกลับผ่านระบบนิเวศที่ตรวจสอบได้: 14 AWS แบ็คเอนเตอร์เทนเมนท์ 25 LangGraph กําลังทํากิจกรรม (100%) 12 Doper Labs 12 ไมโครเซอร์สซิสเตชัน และ 60 กรณีใน Curtive System Lab (12x5 scalls) - ทั้งหมดมี absurvable, แข็งและเปลี่ยนแปลงได้
+มาตรฐานอุตสาหกรรมได้ปรับใช้การย้อนกลับผ่านระบบนิเวศที่ตรวจสอบได้: 14 AWS แบ็คเอนเตอร์เทนเมนท์ 25 LangGraph กําลังทํากิจกรรม (100%) 12 Doper Labs 13 ไมโครเซอร์สซิสเตชัน และ 60 กรณีใน Curtive System Lab (12x5 scalls) - ทั้งหมดมี absurvable, แข็งและเปลี่ยนแปลงได้
 
 ### 📈 ความจุในอุตสาหกรรม
 
@@ -94,7 +94,7 @@
 
 ### 🛡️ การ ผนึก ความ มั่นคง
 
-8- รุ่นตรวจสอบในแลงโกฟ (Non- root, 127.0.1 เกรยป์ `fail-build` , Nginx TLS, ตรวจจับความลับ, Traphot Source, Pip-compile, Monthatobbot). ไมโครสทีส v3. ไมโครสตีม: Hardening 3 เฟส + SBOM ในแต่ละ ปล่อย. Triyy in Societ Vot v4.3. ทรูฟเฟิลฮอก + การตรวจสอบความลับในโครงการ AWS.
+8- รุ่นตรวจสอบในแลงโกฟ (Non- root, 127.0.1 เกรยป์ `fail-build` , Nginx TLS, ตรวจพบความลับ, Septegraphy sources, Pip-compile, Monthabot). Microsistemas v4.0: 3face Hardening + SBOM per open. Trufflehog + ตรวจพบความลับในโครงการ AWS
 
 ### ♻️ ความไม่ต่อเนื่องและความต่อเนื่อง
 
@@ -154,7 +154,7 @@ Doper / Compost in หลายกอง (PHIP, Node.js, Python, BD, Devops). �
 
 ### ไมโครระบบ supeructivity superetle
 
-12 เว็บไซต์ที่ประกอบตัวเอง ไมโครแอปสําหรับงานซ้ํา: การพัฒนา, รักษา, วินิจฉัย และปรับปรุงระบบมรดก . 195 คาตาส ใน 67 เทคโนโลยี การทํางานหนัก 3 ระยะ + SBM เพื่อปลดปล่อย
+13 เว็บไซต์ที่ประกอบตัวเอง ไมโครแอปสําหรับงานซ้ํา: การพัฒนา, รักษา, วินิจฉัย และปรับปรุงระบบมรดก . 195 คาตาส ใน 67 เทคโนโลยี การทํางานหนัก 3 ระยะ + SBM เพื่อปลดปล่อย
 
 ### ศูนย์ควบคุมยูนิเกี้ยน
 
@@ -162,7 +162,7 @@ Doper / Compost in หลายกอง (PHIP, Node.js, Python, BD, Devops). �
 
 ### Gabบี้QL ฝัง DB+ รุ่น
 
-Russt-site, ค่าใช้จ่าย, ProfilePOINT / Rollback, 828 การทดสอบ, razing 503.8M อ้างว่า) + Gaby Modeler Deceler December December. วินโดวส์, MacOS Arch64 และลินุกซ์ x86 64.
+Russt-site, ค่าใช้จ่าย, ProfilePOINT / Rollback, 850 การทดสอบ, razing 503.8M อ้างว่า) + Gaby Modeler Deceler December December. วินโดวส์, MacOS Arch64 และลินุกซ์ x86 64.
 
 [การลง](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Russt-site, ค่าใช้จ่าย, ProfilePOINT / Rollback, 828 กา�
 
 [การลง](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.ตัวอย่าง](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.ซิป](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.ซิป](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.AMK](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.AMK](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [กิตติฮับ](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Russt-site, ค่าใช้จ่าย, ProfilePOINT / Rollback, 828 กา�
 
 [กิตติฮับ](https://github.com/vladimiracunadev-create/docker-labs)
 
-[ดาวน์โหลด .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[ดาวน์โหลด .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[ปล่อย v1. 0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[ปล่อย v4.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[กิตติฮับ](https://github.com/vladimiracunadev-create/microsistemas)
+[กิตติฮับ](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [ดาวน์โหลด .xe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code สแกนเนอร์ v1. 0 - flutter reader reading of QR 
 
 ### แกบบีเอสQL
 
-ฐานข้อมูลแบบขวดกําปั้นเป็นโครงการวิจัย: file.db ที่ไม่ซ้ํากันกับ WAL, ระบบสัมพัทธ์ SQL (CTE), เรียกใช้ และ PL / pgSQL HTTP / Json April กับการแลกเปลี่ยนข้ามและ 828 การทดสอบสีเขียวใน 3 ระบบปฏิบัติการ.
+ฐานข้อมูลแบบขวดกําปั้นเป็นโครงการวิจัย: file.db ที่ไม่ซ้ํากันกับ WAL, ระบบสัมพัทธ์ SQL (CTE), เรียกใช้ และ PL / pgSQL HTTP / Json April กับการแลกเปลี่ยนข้ามและ 850 การทดสอบสีเขียวใน 3 ระบบปฏิบัติการ.
 
 ### Automa as PC orchstrator
 
@@ -280,7 +278,7 @@ Partic-titchit softwares for Perfics, OpenAI/โคเด็กซ์, Codio, Ge
 
 ### ปฏิบัติการ Ai Agents โปรเจกต์
 
-ปฏิบัติการ "A-A-Agent" สําหรับรหัส Claude โค้ด - Evolution parts - Evolution-DAIAAIA-AVE หลักสูตรการจําแนก หลักสูตร "A-A-A-A.A-A.S" เหตุการณ์ที่เกิดขึ้นใน ค.ศ.
+ข้อมูลและงาน + 10 ตัวแทนควบคุมการเงินเท่านั้นที่อ่านได้เท่านั้น มาตรา + ประตูมนุษย์ + หลักฐานที่ยืนยันได้ที่ 93 การประเมินผล Action-ai-Agents as 31 ตัวแทนปฏิบัติการสําหรับ Claude Code หรือการประหารชีวิตมนุษย์ : 21 สําหรับวิศวกรรม, การฝึก, การตีพิมพ์, การรักษาความปลอดภัย, เนื้อหา แบบตัดขวาง
 
 ### บริษัทปฏิบัติการชิลี
 
@@ -297,6 +295,14 @@ Rot Prot Profile spector v.0.0. - ตรวจหาเซ็นเซอร์�
 ### รอตเพราะ Qr Internation โปรเจกต์
 
 รากศัพท์ของกล้องที่ส่งเข้าทางช่อง 26 และทดสอบกล้องในท้องถิ่น 107 ตัว ภาพและ PDF ESC '" เขียนหลักฐานว่า "Hluter" / Dart at local-detry ATH Tembery Tembery Tember Telek AppK Android v.4. ตีพิมพ์เมื่อ 20 พฤษภาคม พ.ศ.
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 เซ็นเซอร์วินิจฉัยเครื่องเวิร์กสเตชัน Linux แบบอ่านอย่างเดียวและเก็บภาพ ณ ช่วงเวลาหนึ่ง: วัด CPU, RAM, ดิสก์ราก, จำนวนโพรเซสที่มองเห็น และตัวนับเครือข่าย แล้วประเมินกฎสามข้อ — cpu-pressure, memory-pressure และ storage-pressure มันประกาศขอบเขตของตัวเอง โดยบอกว่าพื้นผิวใดที่ตรวจสอบไม่ได้ หลักฐานเป็น JSON พร้อมสัญญาที่มีเวอร์ชัน (schema_version 0.1) ใช้ Python มาตรฐาน + Tk: ไม่มีดีเพนเดนซี ไม่มีเครือข่าย ไม่ต้องสิทธิพิเศษ มีทั้ง CLI และ GUI, 37 การทดสอบ และ CI ผ่านครบ 6 job. Apache-2.0. 🔒 ไม่ใช่แอนตีไวรัสและไม่ใช่ EDR: ไม่ตรวจจับการฝังตัว ความสมบูรณ์ของไฟล์ หรือพื้นผิวเคอร์เนล สถานะอัลฟา — ยังไม่ได้ตรวจสอบบนเครื่องจริง รีลีสเผยแพร่เป็น prerelease ไม่มีแพ็กเกจเนทีฟ (ไม่มี .deb ไม่มี AppImage ไม่มีไบนารี) และไม่มีการเซ็นอาร์ติแฟกต์
 
 ### โปรแกรมอ่านหน้าต่าง Pdf Android โครงการ May
 
@@ -344,7 +350,11 @@ Wind Danagle สืบค้นข้อมูลสถาบัน Cueca จา
 
 ### Universal Api October Project
 
-Outalajo เกตเวย์ เอ็นโอเอพี พารา คอนแทกตอร์ โคเรโร, เมนซารียา Y attendicaron: Gmail, August, WhatsApp, Telegraphy, Slack, ทีม, Discord, Tvilio y ams. 13 Curios Y 69 Oraphicones, OAuth Cifrado, webhoks Foundadas y escrituras presis Apropbacion e idemotenia: สืบค้นเมื่อ ค.ศ. ที่ปรึกษา จินากะ ออริซา เอนวีอา
+ประตู Superi ที่ควบคุมตัวเอง เพื่อเชื่อมต่ออีเมล ส่งและประสานงาน: Gmail, Outlook, WhatsApp, Telegraphy, SLACK, ทีม Discord, Twitio และอื่น ๆ 13 บริการและปฏิบัติการ 69 ปฏิบัติการ เข้ารหัส OAuth, เซ็นเว็บฮุค และเขียนด้วยความเห็นชอบและไร้ระเบียบ: การอ่านไม่เคยอนุมัติการส่ง
+
+### พื้นที่ทํางานของ KRomeOS
+
+นักสํารวจแฟ้มพื้นที่ทํางานสําหรับ Charomebooks กับลินุกซ์ (Crosttii) โดยมีส่วนเชื่อมต่อแบบวินโดวส์ 11 สไตล์: แท็บ, แท่งคําสั่ง, เส้นทางของขนมปัง มุมมอง 3 และช่องรายละเอียด มันไม่เคยเขียนทับหรือลบอย่างถาวร แพกเกจ .deb กับ checksum การตรวจสอบในสมุดชร็องกายยังคงดําเนินต่อไป
 
 ### ห้อง ปฏิบัติ การ
 
@@ -408,7 +418,7 @@ Qmu-kvm-lams แล็บจริง 12 แล็บปรับให้เส
 
 ### ประยุกต์วิเคราะห์ข้อมูลและประเมินผลโครงการ
 
-Varterio de Analisis applica: 14 cuadernos y 20 ปัญหา DTP trues, Pollows, R, SQL YE Express; Graphicos, Calacyon cruzada y limite expolisitos
+ห้องปฏิบัติการวิเคราะห์ประยุกต์: 14 โน้ตบุ๊คและปัญหา 20 DTP กับแพนด้า, โพลาร์, R, SQL และ Excell; แผนภูมิ, การตัดขวางและข้อจํากัดโดยตรง
 
 ### ปรับใช้
 
@@ -440,7 +450,7 @@ Neural Network Training Labs v1.0 · 31 rutas (25 labs + 6 especializaciones) ·
 
 ### โปรแกรม ปลอด ภัย ทาง อินเทอร์เน็ต สมัย ใหม่
 
-โครงการรักษาความปลอดภัยไซเบอร์ที่สมบูรณ์ที่สุดในภาษาสเปน - 360 คลาสใน 20 ส่วน พื้นฐานในระดับผู้เชี่ยวชาญ ดอกเกอร์ขึ้นตามคําสั่ง CTF ความท้าทายเกี่ยวกับการร่างร่าง, การคัดเลือกด้วยตนเอง, PDF / PPTX ไกด์ และการจับคู่ข้อมูล 7 มาตราฐาน + กรมตรวจการคลัง, ปากกา, CySEA +, OSCP, CSTP, BTL1, SATIST และ PDF.
+โครงการรักษาความปลอดภัยไซเบอร์ที่สมบูรณ์ที่สุดในภาษาสเปน - 381 คลาสใน 22 ส่วน พื้นฐานในระดับผู้เชี่ยวชาญ ดอกเกอร์ขึ้นตามคําสั่ง CTF ความท้าทายเกี่ยวกับการร่างร่าง, การคัดเลือกด้วยตนเอง, PDF / PPTX ไกด์ และการจับคู่ข้อมูล 7 มาตราฐาน + กรมตรวจการคลัง, ปากกา, CySEA +, OSCP, CSTP, BTL1, SATIST และ PDF.
 
 ### โครงการวิศวะหลายชั้น
 
@@ -472,7 +482,7 @@ AI Evolution AIVE prography v.17.0. คลาสที่เขียน 15 ค�
 
 ### บล็อคชิน พาธในโครงการเรียน สืบค้นเมื่อ 2 September 2015.
 
-บล็อกแชน พาธการเรียนรู้ v.14.0 โปรแกรม สืบค้นคําว่า "" ในภาษาสเปน: 28 โมดูลของศูนย์" เพื่อโปรแกรมโครงสร้างการเงิน - การเข้ารหัสแบบโปรแกรมได้ - บิทโคอิน, เว็บ, อิเล็กทรอนิกส์, ความปลอดภัย, แอลทู, ซีเค, ซีเค, ดีไฟ, เงินและของเหลว, เสถียรภาพ, ซีบีซีซี/ดีซีบีซีบีซี, การจ่ายเงินและค่าธรรมเนียมการจ่ายเงิน, การเซ็นซิชัน, RWA, ตลาดทุน, กรมควบคุมและระเบียบ, 70, pp.
+Blogchain พาธการเรียนรู้ v.17.1 โครงการสเปน-language: 66 บทเรียน, 91, การออกกําลังกาย และ 572 การทดสอบ — บิตโคอิน, อีเททูม, ความแข็ง, การลงนาม, การควบคุม, นิติเวช, ระบบความปลอดภัยพิเศษ และการเข้ารหัสประยุกต์
 
 ### โปรแกรมเครื่องคํานวณ K
 
@@ -488,7 +498,7 @@ Pedagony, การสอนและการเรียนรู้วิท�
 
 ### โรงเรียนชิลี
 
-เปิดหลักสูตรโรงเรียนชิลี: 8,841 ห้องเรียน, 4,156 ผนวกและ 2,823 โอเอ จาก 1 พื้นฐานถึง 4 ตรงกลาง, มีแหล่งตรวจวัด ไกด์และประตูใน Githob Page.
+เปิดหลักสูตรโรงเรียนชิลี: 15,795 บทเรียน 4,156 ผนวกและ 4,152 วัตถุประสงค์การเรียนรู้อย่างเป็นทางการจากชั้นประถมศึกษาที่ 1 จนถึงปีสุดท้ายของมัธยมศึกษา โดยมีแหล่งปริญญาตรี พ.ศ. การสอนคู่มือและประตู Githob Pages
 
 ### โครงการสร้างโครงการเรียนรู้สิ่งแวดล้อม
 
@@ -508,7 +518,11 @@ International en ISAOLELNHEIVLISTICES Claysicdas สืบค้นเมื่�
 
 ### พาธของข้อมูล
 
-Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุฬาลงกรณ์พื้นฐาน (NomPy Qdraint) แพ็คคู่เอก: 1/10 bassiko Chileno, ค.ศ. 16.386 registros ethon 3.11+
+ข้อมูลของ JonsonL ที่มีความรู้หลายแบบ พร้อมกับการตรวจสอบ ใบอนุญาตและการประเมิน รวมทั้งฐานข้อมูลของเวกเตอร์ท้องถิ่น (NumPy Qdrant) แพ็คแรก:ชิลีที่ 1 16,386 บันทึกภาษา Python 3.11+
+
+### โปรแกรมเรียนเรียนแบบมืออาชีพ
+
+เปิดโครงการแปลภาษาสเปน เรื่องคัดเลือกบุคลากร: 391 บทเรียนใน 32 บล็อก และ 8 ระยะ — ประวัติย่อ การสัมภาษณ์ ผลการประเมิน การประกวดนักแสดงทั่วไป สิทธิแรงงานในประเทศชิลี การเจรจา คณะกรรมการคัดเลือก ออกแบบและ AI ยังไม่มีการทบทวนผู้เชี่ยวชาญอิสระ
 
 ### วิทยาศาสตร์และการศึกษา
 
@@ -584,6 +598,18 @@ Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุ�
 
 [Repo (Githob)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[การลง](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (Githob)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (Githob)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (Githob)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุ�
 
 [Repo (Github)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (Github)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[ตัวอย่างเว็บ](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[ปล่อย v0.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [กิตติฮับ](https://github.com/vladimiracunadev-create/docker-labs)
 
 [ปล่อย v1.5. 0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุ�
 
 [ดูโมฮัม](https://vladimiracunadev-create.github.io/#demos)
 
-[กิตติฮับ](https://github.com/vladimiracunadev-create/microsistemas)
+[กิตติฮับ](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[ปล่อย v1. 0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[ปล่อย v4.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[ดึงข้อมูล](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[ดึงข้อมูล](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[Recuruter.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[Recuruter.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [กิตติฮับ](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุ�
 
 [กิตติฮับ](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[ปล่อย v3. 0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[ปล่อย v3. 12. 0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (Githob)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Datsets mulcocimento en Jsonol procedia, Signia YEPerucion + ระบบจุ�
 [Repo (Github)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (Githob)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (Github)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[พอร์ตเพลง](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (Githob)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

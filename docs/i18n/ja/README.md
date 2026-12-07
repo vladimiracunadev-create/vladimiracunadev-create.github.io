@@ -14,7 +14,7 @@ AI 支援開発フロー — ChatGPT Plus · Claude Code · Antigravity — 独�
 
 インターフェースが準備されました 複数の言語 、ビュー リクルーター / ノーマル / ディープ / フリーランス 、 テーマ 明るい/暗い と展開 ウェブ、PWA、APK .
 
-ポートフォリオ情報が更新されました 2026-12-04, 11:49 (アメリカ/サンティアゴ)。
+ポートフォリオ情報が更新されました 2026-12-07, 19:45 (アメリカ/サンティアゴ)。
 
 ### 職業上の私とは
 
@@ -86,7 +86,7 @@ DB/コードコンポーネントの近似最適化
 
 <!-- portfolio-section:evolucion -->
 
-検証可能なエコシステム全体に横断的に適用される業界標準: 14 の AWS ケース、25 の運用 LangGraph バックエンド (100% カバレッジ)、12 の Docker ラボ、12 のマイクロシステム、問題駆動システム ラボ (12 × 5 スタック) の 60 の運用ケース - すべて可観測性、強化性、再現性を備えています。
+検証可能なエコシステム全体に適用される産業基準:14のAWSケース、25個の操作ラングラフバックエンド(100%カバレッジ)、12台のドッカーラボ 問題の運転されたシステム・ラボ(12×5つの積み重ね)の13マイクロシステムそして60操作上の場合–すべては防腐性、堅くおよび再現性と。
 
 ### 📈 産業上の可観測性
 
@@ -94,7 +94,7 @@ Docker Labs 上の Prometheus + Grafana、ソーシャル ボット、および�
 
 ### 🛡️ セキュリティ強化
 
-LangGraph の 8 つのレイヤーを監査する (非 root、127.0.0.1、grype) `fail-build` 、nginx TLS、detect-secrets、トロイの木馬ソース、pip-compile、Dependabot)。 Microsystems v3.x: 各リリースでの 3 フェーズ + SBOM の強化。ソーシャル ボット v4.3 のトリビー。 TruffleHog + AWS プロジェクトのシークレットを検出します。
+LangGraph の 8 つのレイヤーを監査する (非 root、127.0.0.1、grype) `fail-build` 、nginx TLS、detect-secrets、トロイの木馬ソース、pip-compile、Dependabot)。 Microsystems v4.0.0: 各リリースでの 3 フェーズ + SBOM の強化。ソーシャル ボット v4.3 のトリビー。 TruffleHog + AWS プロジェクトのシークレットを検出します。
 
 ### ♻️ 回復力と継続性
 
@@ -154,7 +154,7 @@ Windows 上での効果的なアクションのローカル オーケストレ�
 
 ### マイクロシステム · Productivity Suite
 
-反復的なタスク用の 12 個の自己完結型 Web マイクロアプリ: レガシー システムの開発、メンテナンス、診断、最新化。 67の技術で195の型。リリースごとに 3 フェーズ + SBOM を強化します。
+反復的なタスク用の 13 個の自己完結型 Web マイクロアプリ: レガシー システムの開発、メンテナンス、診断、最新化。 67の技術で195の型。リリースごとに 3 フェーズ + SBOM を強化します。
 
 ### ユニカーネル コントロール センター
 
@@ -162,7 +162,7 @@ WSL2 バックエンドを使用して Windows 上で Unikraft サービスを�
 
 ### GabySQL · 組み込み DB + モデラー
 
-Rust に埋め込まれたデータベース (単一の .db ファイル、WAL、コストベースのオプティマイザー、SAVEPOINT/ROLLBACK、828 のテスト、5 億 380 万のクエリのファジング) + GabyModeler デスクトップ GUI。 Windows、macOS arm64、Linux x86_64 用にビルドします。
+Rust に埋め込まれたデータベース (単一の .db ファイル、WAL、コストベースのオプティマイザー、SAVEPOINT/ROLLBACK、850 のテスト、5 億 380 万のクエリのファジング) + GabyModeler デスクトップ GUI。 Windows、macOS arm64、Linux x86_64 用にビルドします。
 
 [着陸](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust に埋め込まれたデータベース (単一の .db ファイル、WAL�
 
 [着陸](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust に埋め込まれたデータベース (単一の .db ファイル、WAL�
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[.zip をダウンロード](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[.zip をダウンロード](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[リリース v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[リリース v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [.exe をダウンロード](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code Scanner v1.1.0 — 行動する前に解釈する Flutter QR お�
 
 ### GabySQL
 
-研究プロジェクトとして最初からRustで書かれた組み込みデータベース: WALを備えた単一の.dbファイル、完全なリレーショナルSQL (CTE、ウィンドウ関数、トリガー、PL/pgSQL、行レベルのセキュリティ)、EXPLAIN ANALYZEを備えたコストベースのオプティマイザ、クロスリクエストトランザクションを備えたHTTP/JSON API、および3つのオペレーティングシステムでの828のグリーンテスト。パーサー ファズ: 5 億 380 万クエリ、パニック 0。
+研究プロジェクトとして最初からRustで書かれた組み込みデータベース: WALを備えた単一の.dbファイル、完全なリレーショナルSQL (CTE、ウィンドウ関数、トリガー、PL/pgSQL、行レベルのセキュリティ)、EXPLAIN ANALYZEを備えたコストベースのオプティマイザ、クロスリクエストトランザクションを備えたHTTP/JSON API、および3つのオペレーティングシステムでの850のグリーンテスト。パーサー ファズ: 5 億 380 万クエリ、パニック 0。
 
 ### Automa · PC オーケストレーター
 
@@ -280,7 +278,7 @@ Windows で効果的なアクションを実現する Local Orchestrator v0.3.0:
 
 ### 運用型 Ai エージェント · プロジェクト
 
-運用 AI エージェント · クロード コードの 13 エージェント · リポジトリの進化 · レガシーの近代化 · カリキュラムの進化 · ポートフォリオの公開 · セキュリティの修復 · インシデントの根本原因 · プロフェッショナルプロファイル · 契約 + ヒューマンゲート + 検証可能な証拠 · 39 の決定論的評価 · ゼロデプス · クロスプラットフォーム
+データと雇用 + 10 読み取り専用財務管理エージェント ・契約 + ヒューマンゲート + 検証可能な証拠 · 93 デテミニズン evales · ゼロデプス · 業務用AIエージェント ・ クロードコードまたは人的執行のための31の運用代理店:エンジニアリング、トレーニング、出版、セキュリティ、コンテンツの21 クロスプラットフォーム
 
 ### チリの運営会社 · プロジェクト
 
@@ -297,6 +295,14 @@ codex-skills-toolkit · Codex の 19 のエージェント スキル · セキ�
 ### 根本原因 Qr インスペクター · プロジェクト
 
 rootcause-qr-inspector · 26 個のローカル信号と 107 個のテスト · カメラ、画像、PDF · 編集された証拠 · Flutter/Dart · ローカルファーストおよびゼロテレメトリ · APK Android v0.1.4 リリース
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux インスペクター
+
+🐧 Linux ワークステーション向けの読み取り専用・単発スナップショット型の診断センサー。CPU、RAM、ルートディスク、可視プロセス数、ネットワークカウンターを計測し、3 つのルール（cpu-pressure、memory-pressure、storage-pressure）を評価します。自身のカバー範囲を明示し、検査できなかった面をそのまま申告します。証跡はバージョン管理された契約を持つ JSON（schema_version 0.1）。標準 Python + Tk で、依存ゼロ・ネットワークゼロ・権限ゼロ。CLI と GUI、37 件のテスト、6 ジョブすべてグリーンの CI。Apache-2.0。🔒 アンチウイルスでも EDR でもありません。永続化、ファイル完全性、カーネル面は検知しません。アルファ段階であり、実機での検証は未実施、リリースはプレリリースとして公開、ネイティブパッケージはなし（.deb も AppImage もバイナリもなし）、成果物の署名もありません。
 
 ### PDF リーダー Windows Android · プロジェクト
 
@@ -344,7 +350,11 @@ YouTube ビデオ、リスト、またはチャンネル全体 → タイムス�
 
 ### ユニバーサル・アピ・オーケストラ・プロジェクト
 
-ゲートウェイautoalojado en FastAPIパラコンクタールコルレオ, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio y más. 13 servicios y 69 Operaciones, OAuth cifrado, webhooks soados y escrituras con aprobación eidempotencia: コンサルティング nunca autoriza enviar
+電子メール、メッセージングとコラボレーションを接続するためのセルフホストFastAPIゲートウェイ:Gmail、Outlook、WhatsApp、Telegram、Slack、チーム、Discord、Twilioなど。 13サービスおよび69の操作、暗号化されたOAuth、署名されたwebhooksおよび承認と記述:読書は決して送ることを許可しません
+
+### ChromeOSファイルエクスプローラー・デスクトップ
+
+デスクトップファイルエクスプローラは、Linux(Crostini)とChromebooks用のWindows 11スタイルのインターフェイスです。タブ、コマンドバー、パン粉パス、 3ビューと詳細ペイン。 決して上書きや永久削除しません。 checksum でパッケージをデブします。 物理的なChromebookの検証はまだ終わりです。
 
 ### 工学研究所
 
@@ -408,7 +418,7 @@ qemu-kvm-labs · 12 の実際の仮想化ラボ · QEMU、KVM、libvirt、cloud-
 
 ### 応用データ分析と評価ラボ・プロジェクト
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 issuesas DTPM con パンダ, Polars, R, SQL y Excel; gráficos, validación cruzada y límites explícitos
+応用分析ラボ:パンダ、ポーラ、R、SQLおよびExcelの14ノートブックと20 DTPMの問題;チャート、クロスバリデーションと明示的な制限
 
 ### 応用 AI
 
@@ -440,7 +450,7 @@ Neural Network Training Labs v1.0 · 31 ルート (25 ラボ + 6 専門分野) �
 
 ### 最新のサイバーセキュリティ プログラム
 
-スペイン語の最も完全なサイバーセキュリティ プログラム — 基礎から専門家レベルまで、20 部構成の 360 クラス。コマンドによって提起できる Docker ラボ、ライトアップ付きの CTF チャレンジ、自己評価、PDF/PPTX ガイド、および 86 ～ 92% をカバーする 7 つの認定 (Security+、PenTest+、CySA+、OSCP、CISSP、BTL1、SANS) へのマッピング。
+スペイン語の最も完全なサイバーセキュリティ プログラム — 基礎から専門家レベルまで、22 部構成の 381 クラス。コマンドによって提起できる Docker ラボ、ライトアップ付きの CTF チャレンジ、自己評価、PDF/PPTX ガイド、および 86 ～ 92% をカバーする 7 つの認定 (Security+、PenTest+、CySA+、OSCP、CISSP、BTL1、SANS) へのマッピング。
 
 ### マルチクラウド エンジニアリング プログラム · プロジェクト
 
@@ -472,7 +482,7 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 ### ブロックチェーン学習パス · プロジェクト
 
-ブロックチェーン ラーニング パス v0.14.0 · スペイン語プログラム: ゼロからプログラマブルな金融インフラストラクチャまでの 28 モジュール — 暗号通貨、ビットコイン、EVM、契約、セキュリティ、L2、ZK、DeFi、お金と決済、ステーブルコイン、CBDC/MDBC、決済とFX、トークン化、RWA、資本市場、保管と規制。 70 の演習、186 のテスト、オフライン アプリ
+ブロックチェーン学習パスv0.17.1・スペイン語プログラム:66レッスン、91練習と572テスト — Bitcoin、Ethereum、Solidity、トークン化、 custody、フォレンジック、セキュリティの専門化および応用暗号化。 WindowsとAndroid用のWebプラスオフラインアプリ
 
 ### マシンオペレータープログラム
 
@@ -488,7 +498,7 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 ### チリの学校学習パス · プロジェクト
 
-チリのオープンスクール カリキュラム: 1 年生から 4 年生までの 8,841 クラス、4,156 の統合、および 2,823 の OA、MINEDUC ソース、教育ガイド、GitHub ページ上のポータル。
+チリの学校カリキュラムを開く: 15,795 レッスン, 4,156 統合と4,152の正式な学習目標は、第1級から最終学年までです。 ガイドとGitHub Pagesポータルを教えます。
 
 ### 建築環境学習プログラム · プロジェクト
 
@@ -508,7 +518,11 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 ### 学習パスデータセット・プロジェクト
 
-データセット マルチコニエンティオ en JSONL con procedencia, licencia y evaluación +ベース ベクターシャルローカル(NumPy・Qdrant)·プライマーパック:1° básicochileno, 16.386 レジスト・Python 3.11+
+実証、ライセンスおよび評価を備えたマルチナレッジJSONLデータセットとローカルベクターデータベース(NumPy・Qdrant) ・最初のパック:チリ1年生 16,386 レコード・Python 3.11+
+
+### 専門人材募集学習パス・プログラム
+
+人事選択のスペイン語プログラムを開きます。: 32ブロックと8ステージで391レッスン - 再開、インタビュー、評価、 パブリックセクターの競争、チリでの労働権、交渉、オンボーディング、選択設計およびAI。独立した専門家のレビューはまだありません。
 
 ### 科学と教育
 
@@ -584,6 +598,18 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[着陸](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 [レポ(GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[レポ(GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Webデモ](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[リリース v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [リリース v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 [デモを見る](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[リリース v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[リリース v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[読んでください](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[読んでください](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[リクルーター.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[リクルーター.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[リリース v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[リリース v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ AI 進化プログラム v0.17.0 · 完全な資料を含む 15 部構成の 180
 [レポ(GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub) の](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[レポ(GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[サイトマップ](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [リポジトリ (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 

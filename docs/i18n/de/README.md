@@ -14,7 +14,7 @@ Entwicklungsfluss unterstützt durch IA - ChatGPT Plus · Claude Code · Antigra
 
 Interface vorbereitet für Mehrere Sprachen , Sicht Reclute / Normal / Deep / Freelance , Thema hell/dunkel und Einsatz web, PWA und APK .
 
-Informationen über das aktualisierte Portfolio bis zum 2026-12-04, 11:49 (Amerika / Santiago.
+Informationen über das aktualisierte Portfolio bis zum 2026-12-07, 19:45 (Amerika / Santiago.
 
 ### Wer bin ich professionell
 
@@ -86,7 +86,7 @@ gleichzeitige Fronten in bestimmten Zeiträumen besucht
 
 <!-- portfolio-section:evolucion -->
 
-Industriestandards gelten quer durch das überprüfbare Ökosystem: 14 AWS-Fälle, 25 LangGraph-Backends, die funktionieren (100% Abdeckung), 12 Docker-Labs, 12 Mikrosysteme und 60 Betriebsfälle im Problem Driven Systems Lab (12 × 5 Stacks) - alle mit Beobachtbarkeit, Verhärtung und Reproduzierbarkeit.
+Industriestandards gelten quer durch das überprüfbare Ökosystem: 14 AWS-Fälle, 25 LangGraph-Backends, die funktionieren (100% Abdeckung), 12 Docker-Labs, 13 Mikrosysteme und 60 Betriebsfälle im Problem Driven Systems Lab (12 × 5 Stacks) - alle mit Beobachtbarkeit, Verhärtung und Reproduzierbarkeit.
 
 ### 📈 Industrielle Beobachtung
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot und Problem-Driven (Ports 9091 /
 
 ### 🛡️ Sicherheitsverhärtung
 
-8-Schichten-Audit in LangGraph (Nicht-Wurzel, 127.0.0.1, Gripe) `fail-build` , Microsistemas v3.x: Härten von 3 Phasen + SBOM in jedem Release. Trivy in Social Bot v4.3. TruffleHog + Detektiv-Geheimnisse in AWS-Projekten.
+8-Schichten-Audit in LangGraph (Nicht-Wurzel, 127.0.0.1, Gripe) `fail-build` , Microsistemas v4.0.0: Härten von 3 Phasen + SBOM in jedem Release. Trivy in Social Bot v4.3. TruffleHog + Detektiv-Geheimnisse in AWS-Projekten.
 
 ### ♻️ Resilienz & Kontinuität
 
@@ -154,7 +154,7 @@ Docker / Compose in mehreren Stapeln (PHP, Node.js, Python, BD, DevOps). Hub CLI
 
 ### Mikrosysteme · Produktivitätssuite
 
-12 eigenständige Web-Mikroapps für wiederkehrende Aufgaben: Entwicklung, Wartung, Diagnose und Modernisierung von Legacy-Systemen. 195 Katas in 67 Technologien. Härtung von 3 Phasen + SBOM zur Veröffentlichung.
+13 eigenständige Web-Mikroapps für wiederkehrende Aufgaben: Entwicklung, Wartung, Diagnose und Modernisierung von Legacy-Systemen. 195 Katas in 67 Technologien. Härtung von 3 Phasen + SBOM zur Veröffentlichung.
 
 ### Unikerne Kontrollstelle
 
@@ -162,7 +162,7 @@ Professionelle Suite zum Betrieb von Unikraft-Diensten in Windows mit WSL2-Backe
 
 ### GabySQL · Embedded DB + Modell
 
-Rust-basiert, kostenbasiert, SAVEPOINT / ROLLBACK, 828 Tests, Fuzzing 503.8M Ansprüche) + GabyModeler GUI Desktop. Windows, macOS arm64 und Linux x86 64 Gebäude.
+Rust-basiert, kostenbasiert, SAVEPOINT / ROLLBACK, 850 Tests, Fuzzing 503.8M Ansprüche) + GabyModeler GUI Desktop. Windows, macOS arm64 und Linux x86 64 Gebäude.
 
 [Anlandung](https://vladimiracunadev-create.github.io/rootcause-windows-inspector/)
 
@@ -186,11 +186,9 @@ Rust-basiert, kostenbasiert, SAVEPOINT / ROLLBACK, 828 Tests, Fuzzing 503.8M Ans
 
 [Anlandung](https://vladimiracunadev-create.github.io/python-data-science-program/)
 
-[.exe](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_Setup_v3.8.0.exe)
+[.Zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.12.0.zip)
 
-[.Zip](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_windows_portable_v3.8.0.zip)
-
-[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.8.0_debug.apk)
+[.apk](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest/download/PythonDSProgram_android_v3.12.0_debug.apk)
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
@@ -204,11 +202,11 @@ Rust-basiert, kostenbasiert, SAVEPOINT / ROLLBACK, 828 Tests, Fuzzing 503.8M Ans
 
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
-[Download .zip](https://github.com/vladimiracunadev-create/microsistemas/releases/latest/download/microsistemas-v1.1.0.zip)
+[Download .zip](https://github.com/vladimiracunadev-create/devtools-learning-suite/archive/refs/tags/v4.0.0.zip)
 
-[Release v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Release v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
 [Download .exe](https://github.com/vladimiracunadev-create/unikernel-labs/releases/latest/download/UnikernelLabs.Launcher.exe)
 
@@ -256,7 +254,7 @@ Universal Code Scanner v1.1.0 - Flitterleser von QR-Codes und Balken, die er int
 
 ### GabySQL
 
-Faustbasierte Flaschendatenbank als Forschungsprojekt: einzigartige .db-Datei mit WAL, vollständige relationale SQL (CTEs) Fensterfunktionen, Trigger und PL / pgSQL. HTTP / JSON API mit Cross-Request Transaktionen und 828 Green Tests in 3 Betriebssystemen.
+Faustbasierte Flaschendatenbank als Forschungsprojekt: einzigartige .db-Datei mit WAL, vollständige relationale SQL (CTEs) Fensterfunktionen, Trigger und PL / pgSQL. HTTP / JSON API mit Cross-Request Transaktionen und 850 Green Tests in 3 Betriebssystemen.
 
 ### Automa · PC Orchstrator
 
@@ -280,7 +278,7 @@ agentic-plugins-toolkit · 6 agentische Plugins für Claude Code, OpenAI / Codex
 
 ### Operationelle Ai Agenten · Projekt
 
-Betrieb der "a- agenten" für Claude Code · repository -evolution · legacy-modernisierung · curriculum -evolution · portfolio-veröffentlichung · sicherheits-sanierung · incident-root-ursache · professional-profil · contract + human gates + überprüfbare beweise · 39 evals bestimmbar · zero-deps · cross-plattform
+Daten und Beschäftigung + 10 schreibgeschützte Finanzkontrollagenten · Vertrag + menschliche Tore + überprüfbare Beweise · 93 deterministische Evals · Zero-Deps · operational-ai-agents · 31 operative Agenten für Claude Code oder menschliche Ausführung: 21 für Engineering, Training, Publishing, Sicherheit, Inhalte, Plattformübergreifende
 
 ### Chilenische Betriebsgesellschaft · Projekt
 
@@ -297,6 +295,14 @@ codex-skills-toolkit · 19 Agent Skills for Codex · Sicherheit und Lieferkette 
 ### Rotcause Qr Inspector · Projekt
 
 rootcause-qr-inspector · 26 lokale Signale und 107 Tests · Kamera, Bilder und PDF · schriftliche Beweise · Flutter / Dart · Lokale Erst- und Nulltelemetrie · APK Android v0.1.4 veröffentlicht
+
+### RootCause · ChromeOS Inspector
+
+🧪 Sensor forense local para Chromebook: extensión Manifest V3 en JavaScript sin dependencias que mide presión de CPU, RAM y capacidad de los dispositivos de almacenamiento, y declara en pantalla cada superficie que NO puede inspeccionar. Export JSON con huella SHA-256 que detecta manipulación, panel ES/EN, tema claro/oscuro, historial local de 100 capturas, 31 pruebas (node:test) y CI en Node 20/22/24 con telemetría cero verificada. Apache-2.0. 🔒 No es un antivirus: no detecta malware, procesos, red ni kernel — una extensión no tiene acceso a esas superficies. No validado en Chromebook físico y no está en la Chrome Web Store.
+
+### RootCause · Linux Inspector
+
+🐧 Nur lesender Diagnosesensor für eine Linux-Workstation mit Momentaufnahme: misst CPU, RAM, Root-Datenträger, die Anzahl der sichtbaren Prozesse und Netzwerkzähler und wertet drei Regeln aus — cpu-pressure, memory-pressure und storage-pressure. Er erklärt seine eigene Abdeckung: er nennt die Flächen, die er NICHT prüfen konnte. JSON-Nachweise mit versioniertem Vertrag (schema_version 0.1). Standard-Python + Tk: null Abhängigkeiten, null Netzwerk, null Rechte. CLI + GUI, 37 Tests und CI grün über 6 Jobs. Apache-2.0. 🔒 Kein Antivirus und kein EDR: erkennt weder Persistenz noch Dateiintegrität noch die Kernel-Fläche. Alpha-Status — Validierung auf physischen Rechnern steht noch aus, Releases werden als Prerelease veröffentlicht, keine nativen Pakete (kein .deb, kein AppImage, keine Binärdatei) und keine Signatur der Artefakte.
 
 ### Pdf Reader Windows Android · Projekt
 
@@ -344,7 +350,11 @@ Bundeskompass, der 30 echte Touren in 6 Bereichen mit visuellen Karten und einem
 
 ### Universal Api Orchestrator · Projekt
 
-Gateway autoalojado en FastAPI para conectar correo, mensajería y colaboración: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord Twilio y más. 13 servicios y 69 operaciones, OAuth cifrado, webhooks firmados y escrituras con aprobación e idempotencia: consultar nunca autoriza enviar
+Selbst gehostetes FastAPI-Gateway zur Verbindung von E-Mail, Messaging und Zusammenarbeit: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio und mehr. 13 Dienste und 69 Operationen, verschlüsseltes OAuth, signierte Webhooks und schreibt mit Zustimmung und Idempotenz: Lesen autorisiert niemals das Senden
+
+### ChromeOS File Explorer: Desktop
+
+Desktop-Datei-Explorer für Chromebooks mit Linux (Crostini), mit einer Windows 11-Stil-Schnittstelle: Registerkarten, Kommandoleiste, Breadcrumb Pfad; 3 Ansichten und ein Detailbereich. Es wird niemals überschrieben oder dauerhaft gelöscht. .deb-Paket mit Prüfsumme. Die Validierung auf einem physischen Chromebook steht noch aus.
 
 ### Technische Laboratorien
 
@@ -408,7 +418,7 @@ Vergleichendes Klassenlabor: derselbe ausführbare Vertrag, ohne Adapter, gegen 
 
 ### Angewandte Datenanalyse und Assessment Lab · Projekt
 
-Laboratorio de análisis aplicado: 14 cuadernos y 20 problemas DTPM con Pandas, Polars, R, SQL y Excel; gráficos Validación cruzada y límites explícitos
+Angewandtes Analyselabor: 14 Notebooks und 20 DTPM-Probleme mit Pandas, Polars, R, SQL und Excel; Diagramme, Crossvalidation und explizite Limits
 
 ### Angewandte IA
 
@@ -440,7 +450,7 @@ Das umfassendste Videospielentwicklungsprogramm in Spanisch - 352 Klassen in 22 
 
 ### Modernes Cybersecurity-Programm
 
-Das umfassendste Cyber-Sicherheitsprogramm in Spanisch - 360 Klassen in 20 Teilen, Grundlagen auf Expertenebene. Docker-Labors auf Kommando, CTF-Herausforderungen mit Entwürfen, Selbstbewertungen, PDF / PPTX-Guides und Zuordnung zu 7 Zertifizierungen (Security +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) mit 86-92% Abdeckung.
+Das umfassendste Cyber-Sicherheitsprogramm in Spanisch - 381 Klassen in 22 Teilen, Grundlagen auf Expertenebene. Docker-Labors auf Kommando, CTF-Herausforderungen mit Entwürfen, Selbstbewertungen, PDF / PPTX-Guides und Zuordnung zu 7 Zertifizierungen (Security +, PenTest +, CySA +, OSCP, CISSP, BTL1, SANS) mit 86-92% Abdeckung.
 
 ### Multi Cloud Engineering Programm · Projekt
 
@@ -472,7 +482,7 @@ Das Programm wurde in Spanisch verglichen - 176 Klassen in 12 Teilen. Ein Konzep
 
 ### Blockchain-Lernpfad · Projekt
 
-Blockchain Learning Path v0.14.0 · Programm auf Spanisch: 28 Module von Null zur programmierbaren Finanzinfrastruktur - Krypto, Bitcoin, EVM, Verträge, Sicherheit, L2, ZK, DeFi, Geld und Liquidation, Stablecoins, CBDC / MDBC, Zahlungen und FX, Tokenization, RWA, Kapitalmärkte, Verwahrung und Regulierung. 70 Praktiken, 186 Tests, Apps offline
+Spanischsprachiges Programm: 66 Lektionen, 91 Übungen und 572 Tests - Bitcoin, Ethereum, Solidity, Tokenization Verwahrung, Forensik, Spezialisierung auf Sicherheit und angewandte Kryptographie. Web plus Offline-Apps für Windows und Android
 
 ### Maschinenbedienprogramm
 
@@ -488,7 +498,7 @@ Marketing, Sales & Growth Evolution Programm v1.6.0 · 336 Klassen in 24 Teilen 
 
 ### Chilenischer Schulweg · Projekt
 
-Offener chilenischer Schullehrplan: 8.841 Klassen, 4.156 Integrationen und 2.823 OA von 1 Grundschule bis 4 Mitte, mit MINEDUC-Quellen, pädagogischen Führern und Portal in GitHub Pages.
+Offener chilenischer Lehrplan: 15.795 Unterrichtsstunden; 4.156 Integrationen und 4.152 offizielle Lernziele von der ersten Klasse bis zum letzten Jahr der Sekundarstufe, mit MINEDUC-Quellen; Lehrhandbücher und ein GitHub Pages Portal.
 
 ### Architektur bauen Umwelt Lernprogramm
 
@@ -508,7 +518,11 @@ Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 b
 
 ### Lernpfaddatensätze · Projekt
 
-Datensätze multiconocimiento en JSONL con procedencia, licencia y evaluación + base vectorial local (NumPy · Qdrant) · Primerpack: 1° básico chileno 16.386 Register · Python 3.11+
+Multi-Knowledge JSONL Datensätze mit Herkunft, Lizenz und Bewertung sowie eine lokale Vektordatenbank (NumPy · Qdrant) · erste Packung: Chilenische 1. Klasse; 16.386 Datensätze · Python 3.11+
+
+### Professional Recruitment Learning Path · Programm
+
+Offenes spanischsprachiges Programm zur Personalauswahl: 391 Lektionen in 32 Blöcken und 8 Etappen — Lebensläufe, Interviews, Bewertungen; Wettbewerbe des öffentlichen Sektors, Arbeitsrechte in Chile, Verhandlungen, Onboarding, Auswahldesign und AI. Noch keine unabhängige Expertenbewertung.
 
 ### Wissenschaft und Bildung
 
@@ -584,6 +598,18 @@ Es wird von den öffentlichen APIs von GitHub und GitLab geladen (bestellt per U
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-qr-inspector)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector)
+
+[Release v0.1.0](https://github.com/vladimiracunadev-create/rootcause-chromeos-inspector/releases/latest)
+
+[Anlandung](https://vladimiracunadev-create.github.io/rootcause-chromeos-inspector/)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
+
+[Prerelease v0.1.0](https://github.com/vladimiracunadev-create/rootcause-linux-inspector/releases/tag/v0.1.0)
+
+[Landing](https://vladimiracunadev-create.github.io/rootcause-linux-inspector/)
+
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/pdf-reader-windows-android)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/rootcause-server)
@@ -608,6 +634,12 @@ Es wird von den öffentlichen APIs von GitHub und GitLab geladen (bestellt per U
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/universal-api-orchestrator)
 
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/chromeos-file-explorer)
+
+[Web-Demo](https://vladimiracunadev-create.github.io/chromeos-file-explorer/)
+
+[Release v0.1.1](https://github.com/vladimiracunadev-create/chromeos-file-explorer/releases/tag/v0.1.1)
+
 [GitHub](https://github.com/vladimiracunadev-create/docker-labs)
 
 [Release v1.5.0](https://github.com/vladimiracunadev-create/docker-labs/releases/latest)
@@ -628,13 +660,13 @@ Es wird von den öffentlichen APIs von GitHub und GitLab geladen (bestellt per U
 
 [Siehe Demos](https://vladimiracunadev-create.github.io/#demos)
 
-[GitHub](https://github.com/vladimiracunadev-create/microsistemas)
+[GitHub](https://github.com/vladimiracunadev-create/devtools-learning-suite)
 
-[Release v1.1.0](https://github.com/vladimiracunadev-create/microsistemas/releases/latest)
+[Release v4.0.0](https://github.com/vladimiracunadev-create/devtools-learning-suite/releases/latest)
 
-[REISE](https://github.com/vladimiracunadev-create/microsistemas/blob/main/README.md)
+[REISE](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/README.md)
 
-[RECRUITER.md](https://github.com/vladimiracunadev-create/microsistemas/blob/main/docs/RECRUITER.md)
+[RECRUITER.md](https://github.com/vladimiracunadev-create/devtools-learning-suite/blob/main/docs/RECRUITER.md)
 
 [GitHub](https://github.com/vladimiracunadev-create/social-bot-scheduler)
 
@@ -702,7 +734,7 @@ Es wird von den öffentlichen APIs von GitHub und GitLab geladen (bestellt per U
 
 [GitHub](https://github.com/vladimiracunadev-create/python-data-science-program)
 
-[Release v3.8.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
+[Release v3.12.0](https://github.com/vladimiracunadev-create/python-data-science-program/releases/latest)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program)
 
@@ -727,6 +759,10 @@ Es wird von den öffentlichen APIs von GitHub und GitLab geladen (bestellt per U
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/astronomy-astrophysics-space-sciences-aerospace-engineering-learning-program)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/learning-path-datasets)
+
+[Repo (GitHub)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path)
+
+[Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 
 [Repo (GitHub)](https://github.com/vladimiracunadev-create/human-genome-labs)
 
