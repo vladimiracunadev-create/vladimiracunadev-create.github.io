@@ -86,7 +86,7 @@ DB/程式碼元件中的近似最佳化
 
 <!-- portfolio-section:evolucion -->
 
-工業級標準橫向應用於整個可驗證生態系統：14個AWS案例、25個LangGraph執行後端（100%覆蓋）、12個Docker實驗室、13個微系統、Problem Driven Systems Lab 中60個執行案例（12 × 5 技術棧）——全部具備可觀測性、安全加固與可復現性。
+工業級標準橫向應用於整個可驗證生態系統：14個AWS案例、25個LangGraph執行後端（100%覆蓋）、12個Docker實驗室、13個microapps、Problem Driven Systems Lab 中60個執行案例（12 × 5 技術棧）——全部具備可觀測性、安全加固與可復現性。
 
 ### 📈 工業可觀測性
 
@@ -94,7 +94,7 @@ Docker Labs、社交機器人和問題驅動上的 Prometheus + Grafana（連接
 
 ### 🛡️ 安全強化
 
-審計 LangGraph 中的 8 層（非根、127.0.0.1、grype `fail-build` 、nginx TLS、偵測秘密、木馬源、pip-compile、Dependabot）。 Microsystems v4.0.0：每個版本中的強化 3 個階段 + SBOM。 Trivy 社交機器人 v4.3。 AWS 專案中的 TruffleHog + 偵測秘密。
+審計 LangGraph 中的 8 層（非根、127.0.0.1、grype `fail-build` 、nginx TLS、偵測秘密、木馬源、pip-compile、Dependabot）。 DevTools Learning Suite v4.0.0：每個版本中的強化 3 個階段 + SBOM。 Trivy 社交機器人 v4.3。 AWS 專案中的 TruffleHog + 偵測秘密。
 
 ### ♻️ 彈性與連續性
 
@@ -152,7 +152,7 @@ Windows 上有效操作的本機協調器。 27 個 JSON 格式的聲明性流�
 
 多個堆疊（PHP、Node.js、Python、DB、DevOps）上的個人 Docker/Compose 容器實驗室。多作業系統 CLI 中心和簽署的 Windows 安裝程式、醫生/冒煙測試。
 
-### 微系統·生產力套件
+### DevTools Learning Suite
 
 13 個獨立的 Web 微應用，用於重複執行任務：遺留系統的開發、維護、診斷和現代化。 67 種技術的 195 個型。強化 3 個階段 + 每個版本的 SBOM。
 
@@ -244,7 +244,7 @@ Rust 中嵌入的資料庫（單一 .db 檔案、WAL、基於成本的最佳化�
 
 Flutter 中內建的適用於 Android 和 iOS 的取證診斷感測器（原生 Kotlin/Swift 收集器）。本地規則引擎可偵測記憶體、儲存、電池和權限表面的異常扭曲，具有信號量嚴重性、最多 500 次擷取的歷史記錄、偵測活動追蹤軟體以及 JSON 和 PDF（5 種語言）格式的取證證據。 APK v0.8.0 已簽署版本。無網路權限：零遙測，在每個版本中進行驗證。
 
-### 根本原因 Web Inspector · 項目
+### RootCause Web Inspector · 項目
 
 RootCause Web Inspector v0.2.0 — 瀏覽器表面取證感測器：cookie、郵件會話、擴充、下載和網站權限。本地面板位於 127.0.0.1，MV3 擴展，零依賴項和 CI 中驗證的零遙測。 Windows (Rust) 與 Mobile (Flutter) 版本的兄弟
 
@@ -276,15 +276,15 @@ Desktop Launcher v0.5.1 編排了 5 個本地 AI 工具（Qwen3-TTS、whisper.cp
 
 agentic-plugins-toolkit · 6 個適用於 Claude Code、OpenAI/Codex、Copilot、Gemini 和 MCP 的 agentic 插件 · 存儲庫工程 · 遺留現代化 · 學習程序工作室 · 產品演化 · 投資組合 ·零 1
 
-### 經營人工智慧特工·項目
+### Operational AI Agents · 項目
 
 operational-ai-agents · 31 個運營代理，可用於 Claude Code 或人工執行：21 個覆蓋工程、培訓、釋出、安全、內容、資料與就業，10 個為只讀財務控制 · 契約 + 人工關卡 + 可驗證證據 · 93 個確定性評測 · 零依賴 · 跨平臺
 
 ### 智利營運公司·項目
 
-v1.5.0 · 隨著時間的推移創建、運營和控制一家智利公司：有證據的憲法、資本和 CPT、有法律依據的市政專利、VAT/PPM、F29、不可變的年度結算和審計。應用程式內的指南、手冊和術語表。 Android、Windows 和瀏覽器。規則有官方來源。零遙測。 🇨🇱
+v1.8.0 · 隨著時間的推移創建、運營和控制一家智利公司：有證據的憲法、資本和 CPT、有法律依據的市政專利、VAT/PPM、F29、不可變的年度結算和審計。應用程式內的指南、手冊和術語表。 Android、Windows 和瀏覽器。規則有官方來源。零遙測。 🇨🇱
 
-### 根本原因 Macos Inspector · 項目
+### RootCause macOS Inspector · 項目
 
 RootCause macOS Inspector v0.1.0 — 適用於 macOS (Rust) 的網路安全取證感測器：launchd 持久性、Gatekeeper、SIP、FileVault、XProtect、TCC 權限、簽章進程和網路鄰居。將每個表面與已知的良好狀態進行比較，並用證據解釋發生了什麼變化。遙測：零。 Windows、網路和行動裝置的兄弟
 
@@ -292,7 +292,7 @@ RootCause macOS Inspector v0.1.0 — 適用於 macOS (Rust) 的網路安全取�
 
 codex-skills-toolkit · Codex 的 19 項代理技能 · 安全與供應鏈 · 預檢與功能流程 · 彈性與狀態 · 發布證據 · Python 優先 · pnpm · 跨平台
 
-### 根本原因Qr檢查員·項目
+### RootCause QR Inspector · 項目
 
 rootcause-qr-inspector · 26 個本地訊號和 107 個測試 · 相機、影像和 PDF · 編輯證據 · Flutter/Dart · 本地優先和零遙測 · APK Android v0.1.4 發布
 
@@ -304,11 +304,11 @@ rootcause-qr-inspector · 26 個本地訊號和 107 個測試 · 相機、影像
 
 🐧 面向 Linux 工作站的唯讀、定點快照診斷感測器：量測 CPU、記憶體、根磁碟、可見行程數與網路計數器，並評估三條規則 — cpu-pressure、memory-pressure 與 storage-pressure。它會聲明自身的涵蓋範圍：明確指出哪些層面無法檢查。JSON 證據採用版本化合約（schema_version 0.1）。標準 Python + Tk：零依賴、零網路、零權限。CLI + GUI，37 項測試，CI 在 6 個 job 上全綠。Apache-2.0。🔒 它既不是防毒軟體也不是 EDR：不偵測持久化、檔案完整性或核心層面。處於內測（alpha）階段 — 尚未在實體設備上驗證，發行皆為預先發行（prerelease），沒有原生安裝包（無 .deb、無 AppImage、無二進位檔），也沒有對產物簽章。
 
-### Pdf 閱讀器 Windows Android · 項目
+### PDF Reader (Windows · Android) · 項目
 
-PDF Reader v0.3.3 · Android 首款本地唯讀 PDF 閱讀器 · 連續操作、安全區域、有界縮圖和可重新開啟歷史記錄 · Android 7+、Windows 和 Web · 零帳戶、敏感權限和遙測 · 簽名 APK
+PDF Reader v0.3.4 · Android 首款本地唯讀 PDF 閱讀器 · 連續操作、安全區域、有界縮圖和可重新開啟歷史記錄 · Android 7+、Windows 和 Web · 零帳戶、敏感權限和遙測 · 簽名 APK
 
-### 根本原因伺服器·項目
+### RootCause Server · 項目
 
 RootCause Server v0.2.0 — Rust 中的控制平面，用於保護伺服器及其周圍的網路：暴露的表面、驗證突發、突發後授予的存取權限、關鍵檔案完整性和感測器靜默。 18 條帶有證據和操作手冊的規則－從不執行任何事情。不依賴 Web 的本機控制台
 
@@ -316,15 +316,15 @@ RootCause Server v0.2.0 — Rust 中的控制平面，用於保護伺服器及�
 
 AWS Desktop Studio · 15 個常用整合 + 20 個教學 · AWS CLI、Electron 和 localhost · 開發中的部署；沒有通用的Windows
 
-### AI資料集鑄造·項目
+### AI Dataset Foundry · 項目
 
 AI Dataset Foundry v0.2.0 — 本地優先工廠，將 PDF、Word、Web、Git、JSON 和 CSV 轉換為可審計資料集，用於預訓練、微調、RAG 和評估 · Windows + Android 離線
 
-### 區塊鏈安全·專案根源
+### RootCause Blockchain Security · 專案根源
 
 專業的僅限觀看的比特幣、以太坊和 Polygon 區塊鏈取證和根本原因分析實驗室：TX、地址、對帳、圖表、時間表和具有可驗證證據的報告。 CLI + 本機 API，零依賴，永不私鑰
 
-### 根本原因比特幣防禦·項目
+### RootCause Bitcoin Defense · 項目
 
 ₿ RootCause Bitcoin Defense v0.3.0 — 僅監視防禦和 UTXO 取證實驗室：輸入、輸出、費用、變更、出處、交易圖和 regtest 中的會計對帳。本地應用程序，零依賴，從不要求種子或使用真實資金。在 CI 中驗證
 
@@ -336,7 +336,7 @@ decentraland-social-arcade · Decentraland 原生社交 3D 體驗 · 1 個 MVP �
 
 Commerce OS v0.3.0 · 概念演示分為 6 個選項卡：目錄、庫存、CRM、訂單、模擬支付和可追溯性 · Web、Windows 和 Android · 沒有錢或真正的 SII
 
-### 圍巾 Al Viento Cueca 應用程式 · 項目
+### Pañuelo al Viento · Cueca App · 項目
 
 風中的手帕·10歲開始的互動cueca學院·24個班級，腳印和鏡子的道場，手帕實驗室，引導場景和技能進步·Flutter本地優先·Android + Windows·v0.2.0
 
@@ -348,7 +348,7 @@ YouTube 影片、清單或整個頻道 → 帶有時間戳記的文字。 100% �
 
 聯合羅盤，透過可視地圖和可訪問的離線入口網站連接 6 個區域的 30 條真實路線；它不算作附加程式。
 
-### Universal Api Orchestrator · 專案
+### Universal API Orchestrator · 專案
 
 基於 FastAPI 的自託管閘道器，用於連線郵件、即時通訊與協作工具：Gmail、Outlook、WhatsApp、Telegram、Slack、Teams、Discord、Twilio 等。13 項服務、69 個操作，OAuth 加密、Webhook 簽名，寫操作需審批且冪等：查詢絕不等於授權傳送
 
@@ -370,7 +370,7 @@ YouTube 影片、清單或整個頻道 → 帶有時間戳記的文字。 100% �
 
 16 個 AWS 案例 (A–P) — 全部完成，包括在 AWS 上部署和驗證的案例 P（Strands Agents）、GenAI 案例 I（Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk）和加速器 O（分佈式 X-Ray）；僅在全球堆疊：Terraform、OIDC、S3/Amplify/CloudFront、Lambda/SAM、DynamoDB、Cognito/WAF、EventBridge/SQS/SNS、CloudWatch、ECS Fargate、EKS v1.32、FinOps。使用 TruffleHog + detector-secrets + gitleaks + tfsec 實現安全性。覆蓋率 ~68% SAA-C03 / ~68% DVA-C02 / ~50% SOA-C02。
 
-### 微系統·生產力套件
+### DevTools Learning Suite
 
 用於診斷和現代化的模組化套件。它包括 Hub CLI、操作 Makefile、醫生/煙霧驗證和旨在減少實際維護中的摩擦的實用程式。
 
@@ -404,7 +404,7 @@ Linux 隔離實驗室：根據聲明的策略運行外部程式碼、文件和�
 
 不言自明的支付工程實驗室：28個家庭、本地DEMO、狀態、帳本、對帳、安全和實施指南
 
-### Qemu Kvm 實驗室·項目
+### QEMU/KVM Labs · 項目
 
 qemu-kvm-labs · 12 個真實的虛擬化實驗室 · QEMU、KVM、libvirt、cloud-init 和 vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ qemu-kvm-labs · 12 個真實的虛擬化實驗室 · QEMU、KVM、libvirt、clo
 
 比較類實驗室：相同的可執行合約，無適配器，針對 Express、FastAPI、Spring Boot、ASP.NET、Django、Rails、Laravel、React、Vue、Svelte 等。 12 個部分 149 個類別（70 個構建，397 個 CI 驗證案例） · 210 個帶有 ISBN/DOI 的來源 · 安全性、資料、接口
 
-### Applied Data Analysis And Assessment Lab · 專案
+### Applied Data Analysis and Assessment Lab · 專案
 
 應用分析實驗室：14 個筆記本和 20 個 DTPM 問題，使用 Pandas、Polars、R、SQL 和 Excel；包含圖表、交叉驗證及明確的侷限說明
 
@@ -456,7 +456,7 @@ Claude Code (v0.2.0) 的 15 項代理技能：安全審計（12 層 — OSV/KEV/
 
 多雲工程計劃 v2.2.0 · 24 個部分的 288 個課程 · 1,288 小時 · 最完整的西班牙語多雲工程計劃：AWS、Azure、GCP、Kubernetes、Terraform、SRE、FinOps 和系統架構 1, 2023 頁的 CLI、LI20323 個憑證和 PWA 入口網站。
 
-### 金融與銀行演進計畫·項目
+### Finance and Banking Evolution Program · 項目
 
 開放式課程，共 23 個部分，共 356 門課程 · 534 小時 · 從計算百分比到建立和捍衛數位銀行：金融數學、IFRS 會計、信用、風險、巴塞爾 III、合規性、開放金融、可按課程支付、DLT、穩定幣、跨境代幣化和 26 個可驗證的官方案例
 
@@ -474,7 +474,7 @@ Claude Code (v0.2.0) 的 15 項代理技能：安全審計（12 層 — OSV/KEV/
 
 ### 人工智慧進化計劃·項目
 
-AI Evolution Program v0.17.0 · 180 個課程，分為 15 個部分，包含完整的材料 · 540 個筆記本，包含練習和解決方案 · 每個部分的 PDF + 完整程序（約 1,100 頁） · 西班牙的深度
+AI Evolution Program v0.19.0 · 180 個課程，分為 15 個部分，包含完整的材料 · 540 個筆記本，包含練習和解決方案 · 每個部分的 PDF + 完整程序（約 1,100 頁） · 西班牙的深度
 
 ### 多語言程式設計實驗室·項目
 
@@ -504,7 +504,7 @@ Blockchain Learning Path v0.17.1 · 西班牙語課程：66節課、91個實踐�
 
 西班牙語綜合建築環境課程：68 個部分的 680 個課程，從調試到使用壽命結束；歷史、項目、城市、系統、建設、管理、運營和修復 · 8 個研討會（48 節） · 12 條路線 · 每班可追溯源。
 
-### 心理測量與評估計畫·項目
+### Psychometrics and Assessment Program · 項目
 
 心理測量與評估程序 · 5 種工具 · 344 個項目 · 81 個量表 · 可審核的評分 · 課程：40 節課（5 門書面課程） · 可追蹤許可證 · Python 3.11–3.13 · 57 項測驗
 

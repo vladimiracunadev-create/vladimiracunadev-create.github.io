@@ -190,7 +190,7 @@ MAIN_ES = dict(
     h_projects="PROYECTOS DESTACADOS",
     projects=[
         "Cloud/AWS y FinOps \u2014 GitHub + GitLab (15 casos AWS, CI/CD 5 stages)",
-        "Microsistemas \u2014 suite de 11 micro-apps, Hub CLI, MCP server",
+        "DevTools Learning Suite \u2014 suite de 13 micro-apps, Hub CLI, MCP server",
         "Social Bot Scheduler \u2014 matriz 9 ejes, 9 motores DB, n8n, Prometheus/Grafana",
         "Docker Labs \u2014 12 labs, Control Center, instalador Windows",
         "LangGraph \u2014 25 casos reales, 4 operacionales/industriales, agentes con estado",
@@ -199,7 +199,7 @@ MAIN_ES = dict(
     h_training="FORMACI\u00d3N Y ACTIVIDAD RECIENTE",
     training=[
         "Formaci\u00f3n continua en automatizaci\u00f3n pr\u00e1ctica, ML/NLP y herramientas de desarrollo.",
-        "Consolidaci\u00f3n de portafolio t\u00e9cnico con laboratorios cloud, microsistemas y documentaci\u00f3n orientada a reclutadores.",
+        "Consolidaci\u00f3n de portafolio t\u00e9cnico con laboratorios cloud, herramientas web y documentaci\u00f3n orientada a reclutadores.",
     ],
     h_notes="NOTAS",
     notes=[
@@ -263,7 +263,7 @@ MAIN_EN = dict(
     h_projects="SELECTED PROJECTS",
     projects=[
         "Cloud/AWS and FinOps \u2014 GitHub + GitLab (15 AWS cases, 5-stage CI/CD)",
-        "Microsystems \u2014 suite of 11 micro-apps, Hub CLI, MCP server",
+        "DevTools Learning Suite \u2014 suite of 13 micro-apps, Hub CLI, MCP server",
         "Social Bot Scheduler \u2014 9-axis integration matrix, 9 DB engines, n8n, Prometheus/Grafana",
         "Docker Labs \u2014 12 labs, Control Center, Windows installer",
         "LangGraph \u2014 25 real-world cases, 4 operational/industrial, stateful agents",
@@ -272,7 +272,7 @@ MAIN_EN = dict(
     h_training="RECENT TRAINING AND PROJECTS",
     training=[
         "Continuous training in practical automation, ML/NLP, and development tools.",
-        "Consolidation of a technical portfolio with cloud labs, microsystems, and recruiter-oriented documentation.",
+        "Consolidation of a technical portfolio with cloud labs, web tools, and recruiter-oriented documentation.",
     ],
     h_notes="NOTES",
     notes=[

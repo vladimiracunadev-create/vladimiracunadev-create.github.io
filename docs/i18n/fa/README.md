@@ -94,7 +94,7 @@ Fortaleres: مدرن سازی میراث اتوماسیون · Cloud / Cic-CD ·
 
 ### 🛡️ امنیت سخت
 
-ممیزی 8 لایه در لانگگاف (غیر ریشه، 127.0.0.1، grype `fail-build` , nginx TLS، اسرار، تروجان Source، pip-compile، وابستهabot) Microsistemas v4.0.0: Hardating 3 فاز + SBOM در هر نسخه.Trivy در Social Bot v4.3. TrHog + اسرار در پروژه های AWS.
+ممیزی 8 لایه در لانگگاف (غیر ریشه، 127.0.0.1، grype `fail-build` , nginx TLS، اسرار، تروجان Source، pip-compile، وابستهabot) DevTools Learning Suite v4.0.0: Hardating 3 فاز + SBOM در هر نسخه.Trivy در Social Bot v4.3. TrHog + اسرار در پروژه های AWS.
 
 ### ♻️ انعطاف پذیری و Continuity
 
@@ -152,7 +152,7 @@ Orquer of Actions موثر بر ویندوز. 27 جریان های غیر رسم
 
 Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، DevOps) Hub CLI Multi-OS و Windows Installer امضا شده، دکتر / آزمایش های دود.
 
-### Microsystems · بهره وری Suite
+### DevTools Learning Suite
 
 13 برنامه های وب مستقل برای کارهای مکرر: توسعه، نگهداری، تشخیص و مدرن سازی سیستم های میراث. 195 katas در 67 فن آوری سخت کردن 3 مرحله + SBOM برای انتشار.
 
@@ -244,7 +244,7 @@ Docker / Compose در چندین پشته (PHP، Node.js، پایتون، BD، D
 
 سنسور تشخیصی قانونی برای آندروید و iOS ساخته شده در Flutter (مجموعه های بومی Kotlin / Swift) موتور قاعده محلی که حافظه غیر طبیعی، ذخیره سازی، باتری و اجازه تحریف سطح، با نور شدید، ثبت تا 500 جذب، تشخیص فعال ساقه و شواهد قانونی در JSON و PDF (5 زبان) را تشخیص می دهد. APK v0.8.0 امضا شده در بدون اجازه اینترنت: هر ساخت و ساز تایید شده در هر یک از ساخت و ساز.
 
-### پروژه روتپید Web Inspector
+### RootCause Web Inspector · Project
 
 ریشه به دلیل Web Inspector v0.2.0 - سنسور قانونی سطح مرورگر: کوکی ها، جلسات پست، افزونه ها، بارگیری ها و مجوزهای سایت. پنل محلی در 127.0.0.1، گسترش MV3، وابستگی CERO و عدم تقارن صفر تایید شده در CI. برادر ویندوز (Rust) و نسخه های تلفن همراه (Flutter)
 
@@ -276,15 +276,15 @@ Web and Desktop Office Collection از ابتدا ساخته شده است (v0.7
 
 Activeic-plugins-toolkit · 6 پلاگین های عامل برای کد کلود، OpenAI / Codex، Copilot، Gemini و MCP · مهندسی ذخیره سازی میراث مدرن سازی · تولید برنامه نویسی-plan · تکامل · نمونه کارها-governance · علت ریشه-پاسخ · 69 دیدگاه بدون حرکت صفر ·
 
-### عملیات Ai Agents · پروژه
+### Operational AI Agents · پروژه
 
 داده ها و اشتغال + 10 عامل کنترل مالی تنها خوانده شده · قرارداد + دروازه های انسانی + شواهد قابل اطمینان · 93 صلاحیت تعیین کننده · ۳۱ عامل عملیاتی برای اجرای کد کلود یا انسان: ۲۱ مورد برای مهندسی، آموزش، انتشار، امنیت، محتوا Cross-platform
 
 ### شرکت عملیاتی شیلی · پروژه
 
-v1.5.0 · ایجاد، فعالیت و کنترل یک شرکت شیلی در طول زمان: قانون اساسی با شواهد، سرمایه و CPT، ثبت نام شهری با پایه قانونی آن، مالیات بر ارزش افزوده / PPM، F29، بسته شدن و حسابرسی سالانه، راهنمای و براق در آندروید، ویندوز و قوانین برنامه با منبع رسمی.
+v1.8.0 · ایجاد، فعالیت و کنترل یک شرکت شیلی در طول زمان: قانون اساسی با شواهد، سرمایه و CPT، ثبت نام شهری با پایه قانونی آن، مالیات بر ارزش افزوده / PPM، F29، بسته شدن و حسابرسی سالانه، راهنمای و براق در آندروید، ویندوز و قوانین برنامه با منبع رسمی.
 
-### پروژه روت ماوس بازرس
+### RootCause macOS Inspector · Project
 
 روت macOS v0.1.0 - سنسور امنیت سایبری قانونی برای macOS (Rust): ثابت کردن راه اندازی، دروازه بان، SIP، FileVault، XProtect، مجوزهای TCC، فرآیندها با امضا و همسایگان شبکه مقایسه هر سطح با یک حالت شناخته شده و توضیح آنچه که تغییر کرده است، با شواهد Telemetry: صفر.
 
@@ -292,7 +292,7 @@ v1.5.0 · ایجاد، فعالیت و کنترل یک شرکت شیلی در ط
 
 Codex-skills-toolkit · 19 مهارت عامل برای Codex · امنیت و زنجیره تامین · پیش پرواز و جریان های عملکردی · انعطاف پذیری و شواهد دولتی برای انتشار · پایتون-اولین · pnpm · Cross-platform
 
-### پروژه روت Qr Inspector
+### RootCause QR Inspector · Project
 
 root Cause-qr-inspector · 26 سیگنال محلی و 107 تست · دوربین، تصاویر و PDF · شواهد نوشته شده · Flutter / Dart · محلی و صفر · Android v0.14 منتشر شده
 
@@ -304,27 +304,27 @@ root Cause-qr-inspector · 26 سیگنال محلی و 107 تست · دوربی�
 
 🐧 حسگر عیب‌یابی ایستگاه کاری لینوکس، فقط‌خواندنی و با عکس لحظه‌ای: پردازنده، حافظه، دیسک ریشه، شمار فرایندهای قابل‌مشاهده و شمارنده‌های شبکه را اندازه می‌گیرد و سه قاعده را ارزیابی می‌کند — cpu-pressure، memory-pressure و storage-pressure. پوشش خود را اعلام می‌کند: می‌گوید کدام سطح‌ها را نتوانسته بررسی کند. شواهد در JSON با قراردادی نسخه‌دار (schema_version 0.1). پایتون استاندارد + Tk: صفر وابستگی، صفر شبکه، صفر دسترسی ویژه. CLI و GUI، ۳۷ آزمون و CI سبز روی ۶ job. Apache-2.0. 🔒 نه ضدویروس است و نه EDR: پایداری، یکپارچگی فایل و سطح هسته را شناسایی نمی‌کند. وضعیت آلفا — اعتبارسنجی روی دستگاه فیزیکی هنوز انجام نشده، انتشارها به صورت prerelease منتشر می‌شوند، بسته بومی وجود ندارد (نه .deb، نه AppImage، نه فایل اجرایی) و امضای فرآورده‌ها هم نیست.
 
-### Pdf Reader Windows Android
+### PDF Reader (Windows · Android) · Android)
 
 PDF Reader v0.33 · خواننده PDF Android-first Local و خواندن فقط · اقدامات مداوم، مناطق امن، تصاویر و تاریخ قابل بازگشت · Android 7 +، ویندوز و Web · حساب های صفر، مجوزهای حساس و تله سنج · APK امضا شده است
 
-### روتاتور سرور · پروژه
+### RootCause Server · پروژه
 
 روت سرور v0.2.0 - هواپیمای کنترل زنگ که از سرورهای و شبکه اطراف محافظت می کند: سطح، تأیید اعتبار، دسترسی پس از انفجار، یکپارچگی فایل بحرانی و سکوت سنسور اعطا می شود. 18 قوانین با شواهد و کتاب اجرا - هرگز هیچ چیز را اجرا نمی کند.
 
-### پروژه Desktop Studio
+### AWS Desktop Studio · Project
 
 AWS Desktop Studio · 15 ادغام موجودی + 20 آموزش · AWS CLI، Electron و localhost · پیاده سازی توسعه؛ دسترسی غیر جهانی
 
-### پروژه Ai Dataset Foundry
+### AI Dataset Foundry · Project
 
 AI Dataset Foundry v0.2.0 - کارخانه محلی - ابتدا برای تبدیل PDF، Word، وب، Git، JSON و CSV به داده های قابل حسابرسی برای پیش تمرین، آموزش خوب، RAG و ارزیابی · ویندوز + Android آفلاین
 
-### روتچون Blockchain Security · پروژه
+### RootCause Blockchain Security · پروژه
 
 آزمایشگاه تنها ساعت حرفه ای از قفل زنجیره پزشکی قانونی و ریشه تجزیه و تحلیل برای Bitcoin، Etheum و Polygon: TX، آدرس، آشتی، نمودارها، جدول زمانی و گزارش با شواهد قابل اطمینان است. [+]
 
-### پروژه Bitcoin Defence
+### RootCause Bitcoin Defense · Project
 
 ₿ ریشه به این دلیل که Bitcoin Defence v0.3.0 - تنها دفاع و آزمایشگاه قانونی UTXO: ورودی ها، خروجی ها، هزینه ها، تغییر، اثبات، نمودار تراکنش و آشتی حسابداری در برنامه محلی، وابستگی صفر، هرگز برای دانه ها یا استفاده از وجوه واقعی درخواست نمی کنند.
 
@@ -336,7 +336,7 @@ AI Dataset Foundry v0.2.0 - کارخانه محلی - ابتدا برای تبد
 
 سیستم عامل بازرگانی v0.3.0 · نسخه ی مفهومی هدایت شده در 6 زبانه: کاتالوگ، سهام، CRM، سفارش، پرداخت های مسخره و ردیابی · وب، ویندوز و Android · هیچ پولی یا SII واقعی
 
-### پروژه Cueca App Wind Flyer
+### Pañuelo al Viento · Cueca App · Project
 
 Wind Dangle · آکادمی تعاملی Cueca از 10 ساله · 24 کلاس، Dojo با چاپ و آینه، Dangle Lab، سناریو هدایت شده و پیشرفت مهارت - اول · Android + ویندوز · v0.2.0
 
@@ -348,7 +348,7 @@ Wind Dangle · آکادمی تعاملی Cueca از 10 ساله · 24 کلاس،
 
 قطب نمای فدرال که 30 تور واقعی را در 6 زمینه با نقشه های بصری و یک پورتال آفلاین قابل دسترس متصل می کند، به عنوان یک برنامه اضافی شمارش نمی شود.
 
-### پروژه Universal Api Orchestrator
+### Universal API Orchestrator · Project
 
 دروازه خودمیزبان با FastAPI برای اتصال ایمیل، پیام‌رسانی و همکاری: Gmail، Outlook، WhatsApp، Telegram، Slack، Teams، Discord، Twilio و بیشتر. ۱۳ سرویس و ۶۹ عملیات، OAuth رمزنگاری‌شده، وب‌هوک امضاشده و نوشتن با تأیید و تکرارپذیری امن: خواندن هرگز مجوز ارسال نیست
 
@@ -370,7 +370,7 @@ Wind Dangle · آکادمی تعاملی Cueca از 10 ساله · 24 کلاس،
 
 16 casos AWS (A–P) — todos completados, incluidos el Caso P (Strands Agents) desplegado y validado en AWS, el GenAI Caso I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) y el Caso O (X-Ray distribuido); en backlog solo las Fases 2–3 del Caso M (Multi-Región · Global Accelerator). Stack: Terraform, OIDC, S3/Amplify/CloudFront, Lambda/SAM, DynamoDB, Cognito/WAF, EventBridge/SQS/SNS, CloudWatch, ECS Fargate, EKS v1.32, FinOps. Seguridad con TruffleHog + detect-secrets + gitleaks + tfsec. Cobertura ~68% SAA-C03 / ~68% DVA-C02 / ~50% SOA-C02.
 
-### Microsystems · بهره وری Suite
+### DevTools Learning Suite
 
 مجموعه ای از موارد برای تشخیص و مدرن سازی شامل Hub CLI، Operational Makefile، Doctor / Smoke Validation و تاسیسات با هدف کاهش اصطکاک در تعمیر و نگهداری واقعی است.
 
@@ -404,7 +404,7 @@ Laboratorio de aislamiento en Linux: ejecuta código, archivos y modelos de nego
 
 آزمایشگاه خود توضیحی مهندسی پرداخت: 28 خانواده، DEMO محلی، ایالت ها، دفتر، کنفرانس، امنیت و پیاده سازی راهنما
 
-### Qemu Kvm Labs
+### QEMU/KVM Labs · Project
 
 Qemu-kvm-labs · 12 آزمایشگاه مجازی سازی واقعی · QEMU، KVM، Freevirt، Cloud-init و vm-Manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ Qemu-kvm-labs · 12 آزمایشگاه مجازی سازی واقعی · QEMU، 
 
 Laboratorio de clases comparadas: el mismo contrato ejecutable, sin adaptadores, contra Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte y más. 149 clases en 12 partes (70 construidas, 397 casos verificados en CI) · 210 fuentes con ISBN/DOI · seguridad, datos, interfaz
 
-### تجزیه و تحلیل داده های کاربردی و آزمایشگاه ارزیابی
+### Applied Data Analysis and Assessment Lab · Project
 
 آزمایشگاه تحلیل کاربردی: ۱۴ دفترچه و ۲۰ مسئله DTPM با Pandas، Polars، R، SQL و Excel؛ نمودارها، اعتبارسنجی متقاطع و محدودیت‌های صریح
 
@@ -456,7 +456,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 برنامه مهندسی چند ابری v2.2.0 CLI 288 کلاس در 24 بخش · 1.288 ساعت · کامل ترین برنامه مهندسی چند ابر در اسپانیایی: AWS، Azure، GCP، Kubernetes، Terraform، SRE، FinOps و سیستم معماری · 1، 220 صفحه ای PDF، 288 نشانه گذاری با JSON، گواهی و گواهی PW.
 
-### برنامه توسعه مالی و بانکی · پروژه
+### Finance and Banking Evolution Program · پروژه
 
 برنامه باز 356 کلاس در 23 بخش · 534 h · محاسبه درصد برای ساخت و دفاع از یک بانک دیجیتال: ریاضیات مالی، حسابداری، اعتبار، ریسک، بازل III، امور مالی باز، پرداخت های مرزی، DLT، ثابت، توکن سازی و MICA · 26 موارد و منابع رسمی در هر کلاس
 
@@ -504,7 +504,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 برنامه جامع محیط اسپانیایی: 680 کلاس در 68 بخش، از کمیسیون تا پایان زندگی؛ تاریخ، پروژه، شهر، سیستم، ساخت و ساز، مدیریت، عملیات و توانبخشی 8 کارگاه (48 جلسه) 12 مسیر · منابع قابل پخش در هر کلاس.
 
-### برنامه ارزیابی و ارزیابی · پروژه
+### Psychometrics and Assessment Program · پروژه
 
 برنامه های تحلیلی و ارزیابی · 5 ابزار · 344 مورد · 81 مقیاس · برنامه درسی شنیدن: 40 کلاس (5 نوشته) · مجوزهای قابل ردیابی · آزمون پایتون 3.1.13 · 57
 
@@ -532,7 +532,7 @@ LangGraph v4.15.0 · 25 / 25 backend عملیاتی ( 100٪ پوشش، 01-25 م�
 
 ### دانلود بازی های Twilight Adventure
 
-Mi Aventura con el Violín · App educativa para aprender violín desde los 10 años · 24 lecciones en 6 mundos, afinador cromático, metrónomo y práctica guiada · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.0.0, instaladores firmados en Releases
+Mi Aventura con el Violín · App educativa para aprender violín desde los 10 años · 24 lecciones en 6 mundos, afinador cromático, metrónomo y práctica guiada · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.3.0, instaladores firmados en Releases
 
 ⚡ چندین پروژه از این نمونه کارها با جریان کمک IA (کد کلود · ChatGPT Plus · ضد جاذبه) همراه با اعتبار فنی و جهت معماری توسعه یافته است.
 

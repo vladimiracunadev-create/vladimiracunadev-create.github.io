@@ -320,7 +320,7 @@ RMAIN_ES = dict(
     h_projects="PROYECTOS DESTACADOS",
     projects=[
         "Cloud/AWS y FinOps \u2014 GitHub + GitLab (15 casos AWS, CI/CD 5 stages)",
-        "Microsistemas \u2014 suite de 11 micro-apps, Hub CLI, MCP server",
+        "DevTools Learning Suite \u2014 suite de 13 micro-apps, Hub CLI, MCP server",
         "Social Bot Scheduler \u2014 matriz 9 ejes, 9 motores DB, n8n, Prometheus/Grafana",
         "Docker Labs \u2014 12 labs, Control Center, instalador Windows",
         "LangGraph \u2014 25 casos reales, 4 operacionales/industriales, agentes con estado",
@@ -334,7 +334,7 @@ RMAIN_ES = dict(
     h_training="FORMACI\u00d3N Y ACTIVIDAD RECIENTE",
     training=[
         "Formaci\u00f3n continua en automatizaci\u00f3n pr\u00e1ctica, ML/NLP y herramientas de desarrollo.",
-        "Consolidaci\u00f3n de portafolio t\u00e9cnico con laboratorios cloud, microsistemas y documentaci\u00f3n orientada a reclutadores.",
+        "Consolidaci\u00f3n de portafolio t\u00e9cnico con laboratorios cloud, herramientas web y documentaci\u00f3n orientada a reclutadores.",
     ],
 )
 
@@ -361,7 +361,7 @@ RMAIN_EN = dict(
     h_projects="SELECTED PROJECTS",
     projects=[
         "Cloud/AWS and FinOps \u2014 GitHub + GitLab (15 AWS cases, 5-stage CI/CD)",
-        "Microsystems \u2014 suite of 11 micro-apps, Hub CLI, MCP server",
+        "DevTools Learning Suite \u2014 suite of 13 micro-apps, Hub CLI, MCP server",
         "Social Bot Scheduler \u2014 9-axis integration matrix, 9 DB engines, n8n, Prometheus/Grafana",
         "Docker Labs \u2014 12 labs, Control Center, Windows installer",
         "LangGraph \u2014 25 real-world cases, 4 operational/industrial, stateful agents",
@@ -375,7 +375,7 @@ RMAIN_EN = dict(
     h_training="RECENT TRAINING AND PROJECTS",
     training=[
         "Continuous training in practical automation, ML/NLP, and development tools.",
-        "Consolidation of a technical portfolio with cloud labs, microsystems, and recruiter-oriented documentation.",
+        "Consolidation of a technical portfolio with cloud labs, web tools, and recruiter-oriented documentation.",
     ],
 )
 
@@ -395,7 +395,7 @@ ATS_ES = dict(
         "14 a\u00f1os liderando el dise\u00f1o, evoluci\u00f3n y operaci\u00f3n de una plataforma educativa/psicom\u00e9trica (2011-2025), con foco en continuidad operacional.",
         "Modernizaci\u00f3n progresiva (PHP 5.4 \u2192 PHP 8.2+), optimizaci\u00f3n de rendimiento y automatizaci\u00f3n de reportes (PDF/Excel) y procesos de datos.",
         "Experiencia en bases de datos (SQL Server, MySQL/MariaDB) y despliegues/entornos reproducibles con Docker y CI/CD.",
-        "Portafolio t\u00e9cnico con casos pr\u00e1cticos (Cloud/AWS, microsistemas, agentes IA y observabilidad), documentaci\u00f3n y demos verificables en GitHub y GitLab.",
+        "Portafolio t\u00e9cnico con casos pr\u00e1cticos (Cloud/AWS, herramientas web, agentes IA y observabilidad), documentaci\u00f3n y demos verificables en GitHub y GitLab.",
     ],
     h_skills="SKILLS",
     skills=[
@@ -421,7 +421,7 @@ ATS_ES = dict(
     projects=[
         ("Cloud/AWS y FinOps \u2014 GitHub (demos y documentaci\u00f3n):", "https://github.com/vladimiracunadev-create/proyectos-aws"),
         ("Cloud/AWS \u2014 GitLab (15 casos, CI/CD 5 stages, ~80% SAA-C03):", "https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab"),
-        ("Microsistemas (suite de 11 micro-apps, Hub CLI, MCP server):", "https://github.com/vladimiracunadev-create/microsistemas"),
+        ("DevTools Learning Suite (suite de 13 micro-apps, Hub CLI, MCP server):", "https://github.com/vladimiracunadev-create/devtools-learning-suite"),
         ("Social Bot Scheduler (matriz 9 ejes de integraci\u00f3n, 9 motores DB, n8n, Prometheus/Grafana):", "https://github.com/vladimiracunadev-create/social-bot-scheduler"),
         ("Docker Labs (12 labs, Control Center, instalador Windows):", "https://github.com/vladimiracunadev-create/docker-labs"),
         ("LangGraph casos reales (25 casos, 4 operacionales/industriales, agentes con estado):", "https://github.com/vladimiracunadev-create/langgraph-realworld"),
@@ -455,7 +455,7 @@ ATS_EN = dict(
         "14 years leading the design, evolution, and operation of an educational/psychometric platform (2011-2025), with a strong focus on operational continuity.",
         "Progressive modernization (PHP 5.4 \u2192 PHP 8.2+), performance optimization, and automation of PDF/Excel reports and data processes.",
         "Experience with databases (SQL Server, MySQL/MariaDB) and reproducible deployments/environments using Docker and CI/CD.",
-        "Technical portfolio with practical cases (Cloud/AWS, microsystems, AI agents, and observability), documentation, and verifiable demos on GitHub and GitLab.",
+        "Technical portfolio with practical cases (Cloud/AWS, web tools, AI agents, and observability), documentation, and verifiable demos on GitHub and GitLab.",
     ],
     h_skills="SKILLS",
     skills=[
@@ -481,7 +481,7 @@ ATS_EN = dict(
     projects=[
         ("Cloud/AWS and FinOps \u2014 GitHub (demos and documentation):", "https://github.com/vladimiracunadev-create/proyectos-aws"),
         ("Cloud/AWS \u2014 GitLab (15 cases, 5-stage CI/CD, ~80% SAA-C03):", "https://gitlab.com/vladimir.acuna.dev-group/proyectos-aws-gitlab"),
-        ("Microsystems (suite of 11 micro-apps, Hub CLI, MCP server):", "https://github.com/vladimiracunadev-create/microsistemas"),
+        ("DevTools Learning Suite (suite of 13 micro-apps, Hub CLI, MCP server):", "https://github.com/vladimiracunadev-create/devtools-learning-suite"),
         ("Social Bot Scheduler (9-axis integration matrix, 9 DB engines, n8n, Prometheus/Grafana):", "https://github.com/vladimiracunadev-create/social-bot-scheduler"),
         ("Docker Labs (12 labs, Control Center, Windows installer):", "https://github.com/vladimiracunadev-create/docker-labs"),
         ("LangGraph real-world cases (25 cases, 4 operational/industrial, stateful agents):", "https://github.com/vladimiracunadev-create/langgraph-realworld"),

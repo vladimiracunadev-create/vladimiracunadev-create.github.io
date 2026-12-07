@@ -86,7 +86,7 @@ in bepaalde perioden aanwezig zijn geweest
 
 <!-- portfolio-section:evolucion -->
 
-Industriële normen die dwars door het verifieerbare ecosysteem worden toegepast: 14 AWS cases, 25 LangGraph backends die werken (100% dekking), 12 Docker labs, 13 microsystemen en 60 bedrijfscases in Problem Driven Systems Lab (12 × 5 stapels) - allemaal met opmerkzaamheid, verharding en reproduceerbaarheid.
+Industriële normen die dwars door het verifieerbare ecosysteem worden toegepast: 14 AWS cases, 25 LangGraph backends die werken (100% dekking), 12 Docker labs, 13 microapps en 60 bedrijfscases in Problem Driven Systems Lab (12 × 5 stapels) - allemaal met opmerkzaamheid, verharding en reproduceerbaarheid.
 
 ### 📈 Industriële Waarneming
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot en Problem-Driven (poorten 9091 
 
 ### 🛡️ Beveiliging Harding
 
-8-layer audit in LangGraph (niet-root, 127.0.01, grype `fail-build` , nginx TLS, detect-secrets, Trojaanse Bron, pip-compile, Dependabot). Microsistemas v4.0.0: Verharding 3 fasen + SBOM in elke release. Trivy in Social Bot v4.3 TruffleHog + detect-secrets in AWS projecten.
+8-layer audit in LangGraph (niet-root, 127.0.01, grype `fail-build` , nginx TLS, detect-secrets, Trojaanse Bron, pip-compile, Dependabot). DevTools Learning Suite v4.0.0: Verharding 3 fasen + SBOM in elke release. Trivy in Social Bot v4.3 TruffleHog + detect-secrets in AWS projecten.
 
 ### ♻️ Veerkracht & continuiteit
 
@@ -152,7 +152,7 @@ Desktop launcher voor lokale IA. Orquesta 5 tools: Qwen3-TTS, whisper.cpp, FaceF
 
 Docker / Samenstellen in meerdere stapels (PHP, Node.js, Python, BD, DevOps). Hub CLI multi-OS en Windows Installer ondertekend, arts / rooktesten.
 
-### Microsystemen · Productiviteitsssuite
+### DevTools Learning Suite
 
 13 zelfstandige webmicroapps voor terugkerende taken: ontwikkeling, onderhoud, diagnose en modernisering van legacy systemen. 195 katas in 67 technologieën. Verharding 3 fasen + SBOM voor release.
 
@@ -244,7 +244,7 @@ Cyber Security Forensic Software voor Windows 10 / 11 geschreven in Rust: detect
 
 Forensische kenmerkende sensor voor Android en iOS ingebouwd in Flutter (native verzamelaars Kotlin / Swift). Lokale regel motor die abnormaal geheugen, opslag, batterij en machtigingen oppervlakte vervormingen, met een ernst licht, record tot 500 vangsten, actieve stalkerware detectie en forensisch bewijs in JSON en PDF (5 talen) op te sporen. APK v0.8.0 ondertekend in Releases. Zonder INTERNET toestemming: nul telemetrie, geverifieerd in elk gebouw.
 
-### Roccause Web Inspector · Project
+### RootCause Web Inspector · Project
 
 RootCause Web Inspector v0.2.0 - Forensische sensor van het browseroppervlak: cookies, mailsessies, extensies, downloads en sitemachtigingen. Lokaal paneel in 127.0.0,1, uitbreiding MV3, CERO afhankelijkheden en nul telemetrie geverifieerd in CI. Broer van de Windows (Rust) en mobiele edities (Flutter)
 
@@ -276,15 +276,15 @@ Mijn avontuur met Gitaar · Educatieve App om gitaar te leren van 10 jaar of oud
 
 Agentic-plugins-toolkit · 6 agentic plugins voor Claude Code, OpenAI / Codex, Copilot, Gemini en MCP · repository-engineering · legacy-modernization · learning-program-studio · production -evolution · portfolio-governance · root-cause-respons · 69 views gegenereerd zonder drift · Zero-deps
 
-### Operationele Ai Agenten · Project
+### Operational AI Agents · Project
 
 gegevens en werkgelegenheid + 10 alleen-lezen financiële controle agenten · Contract + menselijke poorten + verifieerbaar bewijs · 93 deterministische evaluaties · Zerodeps · operationele agenten · 31 operationele functionarissen voor de code van Claude of menselijke executie: 21 voor engineering, opleiding, publicatie, veiligheid, inhoud; Kruisplatform
 
 ### Chilean Operational Company · Project
 
-v1.5.0 · Creëer, werk en controle een Chileens bedrijf in de loop van de tijd: grondwet met bewijs, kapitaal en CPT, gemeentelijk octrooi met zijn rechtsgrondslag, BTW / PPM, F29, jaarlijkse onveranderlijke sluiting en audit. Gids, handleiding en woordenlijst binnen de Android, Windows en browser app. Regels met officiële bron.
+v1.8.0 · Creëer, werk en controle een Chileens bedrijf in de loop van de tijd: grondwet met bewijs, kapitaal en CPT, gemeentelijk octrooi met zijn rechtsgrondslag, BTW / PPM, F29, jaarlijkse onveranderlijke sluiting en audit. Gids, handleiding en woordenlijst binnen de Android, Windows en browser app. Regels met officiële bron.
 
-### Rotcause Macos Inspector · Project
+### RootCause macOS Inspector · Project
 
 RotCause macOS Inspector v0.1.0 - forensische cyber security sensor voor macOS (Rust): persistentie gelanceerd, Gatekeeper, SIP, FileVault, XProtect, TCC machtigingen, processen met handtekening en netwerk buren. Vergelijk elk oppervlak met een bekende staat en leg uit wat er veranderd, met bewijs. Telemetrie: nul. Windows broer, Web en Mobile
 
@@ -292,7 +292,7 @@ RotCause macOS Inspector v0.1.0 - forensische cyber security sensor voor macOS (
 
 codex-skills-toolkit · 19 Agent Skills for Codex · security and supply chain · preflight and functional flows · resistent and state · proof of release · Python-first · pnpm · Cross-platform
 
-### Project
+### RootCause QR Inspector · Project
 
 rootcause-qr-inspector · 26 lokale signalen en 107 tests · camera, beelden en PDF · schriftelijk bewijs · Flutter / Dart · lokaal-eerste en nul telemetrie · APK Android v0.1.4 gepubliceerd
 
@@ -304,27 +304,27 @@ rootcause-qr-inspector · 26 lokale signalen en 107 tests · camera, beelden en 
 
 🐧 Alleen-lezen diagnosesensor voor een Linux-werkstation, met een momentopname: meet CPU, RAM, de rootschijf, het aantal zichtbare processen en netwerktellers, en toetst drie regels — cpu-pressure, memory-pressure en storage-pressure. Hij verklaart zijn eigen dekking: hij zegt welke oppervlakken hij NIET kon inspecteren. JSON-bewijs met een geversioneerd contract (schema_version 0.1). Standaard Python + Tk: nul afhankelijkheden, nul netwerk, nul rechten. CLI + GUI, 37 tests en CI groen over 6 jobs. Apache-2.0. 🔒 Geen antivirus en geen EDR: het detecteert geen persistentie, geen bestandsintegriteit en niet het kerneloppervlak. Alfastatus — validatie op fysieke machines staat nog open, releases worden als prerelease gepubliceerd, geen native pakketten (geen .deb, geen AppImage, geen binary) en geen ondertekening van artefacten.
 
-### Pdf Reader Windows Android · Project
+### PDF Reader (Windows · Android) · Project
 
-PDF Reader v0.3.3 · PDF lezer Android-eerste lokale en lees alleen · continue acties, veilige gebieden, miniaturen en herhaalbare geschiedenis · Android 7 +, Windows en Web · nul accounts, gevoelige machtigingen en telemetrie · APK ondertekend
+PDF Reader v0.3.4 · PDF lezer Android-eerste lokale en lees alleen · continue acties, veilige gebieden, miniaturen en herhaalbare geschiedenis · Android 7 +, Windows en Web · nul accounts, gevoelige machtigingen en telemetrie · APK ondertekend
 
-### Rotcause-server · Project
+### RootCause Server · Project
 
 RootCause Server v0.2.0 - Rustbesturingsvliegtuig dat servers en het omringende netwerk verdedigt: blootgesteld oppervlak, authenticatie barsten, toegang verleend na de ontploffing, kritieke bestandsintegriteit en sensorstilte. 18 regels met bewijs en runbook - nooit iets uitvoert. Lokale console zonder web afhankelijkheden
 
-### Aws Desktop Studio · Project
+### AWS Desktop Studio · Project
 
 AWS Desktop Studio · 15 inventaris integraties + 20 tutorials · AWS CLI, Electron en localhost · Ontwikkelingsimplementatie; niet-universele toegang · Windows
 
-### Ai Dataset Foundry · Project
+### AI Dataset Foundry · Project
 
 AI Dataset Foundry v0.2.0 - lokale fabriek - eerst om PDF, Word, web, Git, JSON en CSV te converteren naar auditable data voor voortraining, fine-tuning, RAG en evaluatie · Windows + Android offline
 
-### Rotcause Blockchain Security · Project
+### RootCause Blockchain Security · Project
 
 Professionele horloge-alleen laboratorium van lockchain forensics en wortel oorzaak analyse voor Bitcoin, Etheum en Polygon: TX, adressen, verzoening, grafieken, tijdlijnen en rapporten met verifieerbaar bewijs. CLI + lokale API, nul afhankelijkheden, nooit prive-sleutels
 
-### Rotcause Bitcoin Defense · Project
+### RootCause Bitcoin Defense · Project
 
 ₿ RootCause Bitcoin Defense v0.3.0 - horloge-alleen verdediging en forensisch laboratorium UTXO: inputs, outputs, vergoedingen, verandering, herkomst, transactie grafiek en boekhoudkundige verzoening in regtest. Lokale app, nul afhankelijkheden, nooit vragen om zaden of gebruik maken van echte fondsen.
 
@@ -336,7 +336,7 @@ sociale-arcade · Sociale 3D ervaring inheems aan Decentraland · 1 MVP en multi
 
 Commerce OS v0.3.0 · conceptuele demo begeleid in 6 tabbladen: catalogus, voorraad, CRM, bestellingen, spotbetalingen en traceerbaarheid · Web, Windows en Android · Geen geld of echte SII
 
-### De Cueca App Wind Flyer · Project
+### Pañuelo al Viento · Cueca App · Project
 
 Wind Dangle · Interactieve Academie van Cueca vanaf 10 jaar · 24 klassen, Dojo met prints en spiegel, Dangle Lab, Scenario begeleid en vaardigheid vooruitgang · LocalFlutter - eerste · Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ Een video, lijst of een YouTube VOLLE CANAL → tekst met tijdsaanduidingen. Flu
 
 Federaal kompas dat 30 echte tours in 6 gebieden verbindt met visuele kaarten en een toegankelijk offline portaal; het wordt niet gerekend als een aanvullend programma.
 
-### Universele Api Orchestrator · Project
+### Universal API Orchestrator · Project
 
 Zelfgehoste FastAPI gateway om e-mail, berichten en samenwerking te verbinden: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio en meer. 13 diensten en 69 operaties, gecodeerde OAuth, ondertekend webhooks en schrijft met goedkeuring en idempotency: lezen geeft nooit toestemming verzenden
 
@@ -370,7 +370,7 @@ Stack laboratoria met "up at 60s" focus. Inclusief lokaal dashboard, Compose, ec
 
 16 AWS (A-P) - alle voltooide zaken, waaronder de zaak P (Strands Agents) die in AWS is ingezet en gevalideerd, de zaak GenAI I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) en de zaak O (X-Ray gedistribueerd); achterstand alleen de 2-3 Fases van de zaak M (Multi-region Global Accelerator). Stack: Terraform, OIDC, S3 / Amplify / CloudFront, Lambda / SAM, Dynamidt / Cfidt, EfS, EfS / Cdddddd., EfS, Ef.
 
-### Microsystemen · Productiviteitsssuite
+### DevTools Learning Suite
 
 Modulair suite voor diagnose en modernisering. Inclusief Hub CLI, operationele Makefile, Doctor / Rook Validatie en hulpprogramma's gericht op het verminderen van wrijving in echt onderhoud.
 
@@ -404,7 +404,7 @@ Linux isolatie laboratorium: voert code, bestanden en business modellen van ande
 
 Zelf verklarend laboratorium van betaaltechniek: 28 gezinnen, lokale DEMO, staten, grootboek, bemiddeling, beveiliging en implementatie gidsen
 
-### Qemu Kvm Labs · Project
+### QEMU/KVM Labs · Project
 
 qemu-kvm-labs · 12 echte virtualisatielabs · QEMU, KVM, libvirt, cloud-init en vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ Open database engineering programma · 74 klassen in 15 delen · 230 h · Van co
 
 Vergelijkend klasselaboratorium: hetzelfde uitvoerbaar contract, zonder adapters, tegen Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte en meer. 149 klassen in 12 delen (70 gebouwd, 397 gevallen geverifieerd in CI) · 210 bronnen met ISBN / DOI · security, data, interface
 
-### Toegepaste gegevensanalyse en beoordelingslab · Project
+### Applied Data Analysis and Assessment Lab · Project
 
 Toegepast analyse lab: 14 notebooks en 20 DTPM problemen met Pandas, Polars, R, SQL en Excel; grafieken, kruisvalidatie en expliciete limieten
 
@@ -456,7 +456,7 @@ De meest complete cyber security programma in het Spaans - 381 klassen in 22 del
 
 MultiCloud Engineering Program v2.0 · 288 klassen in 24 delen · 1.288 uur · Het meest complete multi-cloud engineering programma in het Spaans: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps en systeemarchitectuur · 1.220-pagina PDF Handleiding, 288 tabbladen Determinist met JSON, CLI bewijs met certificaat en PWA-portaal.
 
-### Evolution Program Financiën en Bankieren · Project
+### Finance and Banking Evolution Program · Project
 
 Open programma van 356 klassen in 23 delen · 534 u · Berekenen van een percentage om een digitale bank te bouwen en verdedigen: financiële wiskunde, IFRS accounting, krediet, risico's, Basel III, compliance, open finance, grensoverschrijdende betalingen, DLT, stallcoins, tokens en MICA · 26 gevallen en officiële bronnen verifieerbaar in elke klasse
 
@@ -474,7 +474,7 @@ Open executive programma van 288 klassen in 24 delen · 720 h · Om uw eerste re
 
 ### Programma voor de ontwikkeling van kunstmatige intelligentie · Project
 
-AI Evolution Programma v0.17.0 · 180 klassen in 15 delen met volledige materie · 540 notebooks met oefeningen en oplossingen · PDF's voor deel + volledig programma (~ 1.100 pagina's) · De evolutie van de IA in het Spaans: symbolisch, ML, diep leren, LLM's, RAG's, agenten, MLOps, veiligheid en grens
+AI Evolution Programma v0.19.0 · 180 klassen in 15 delen met volledige materie · 540 notebooks met oefeningen en oplossingen · PDF's voor deel + volledig programma (~ 1.100 pagina's) · De evolutie van de IA in het Spaans: symbolisch, ML, diep leren, LLM's, RAG's, agenten, MLOps, veiligheid en grens
 
 ### Polyglot Programmering Labs · Project
 
@@ -504,7 +504,7 @@ Open Chileens school curriculum: 15.795 lessen, 4.156 integraties en 4,152 offic
 
 Het uitgebreide programma van de Spaanse omgeving: 680 klassen in 68 delen, van de commissie tot het einde van het leven; geschiedenis, project, stad, systemen, bouw, management, exploitatie en revalidatie · 8 workshops (48 sessies) · 12 routes · verdeelbare bronnen per klasse.
 
-### Psychometrie en beoordelingsprogramma · Project
+### Psychometrics and Assessment Program · Project
 
 Psychometrie en evaluatieprogramma · 5 instrumenten · 344 items · 81 schalen · hoorbare schrikaanjaging · curriculum: 40 klassen (5 geschreven) · Traceerbare licenties · Python 3.11-3.13 · 57 tests
 

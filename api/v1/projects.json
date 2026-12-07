@@ -92,7 +92,7 @@
             "category": "platform"
         },
         {
-            "name": "Microsistemas · Productivity Suite",
+            "name": "DevTools Learning Suite",
             "description": "🧰 Suite local de 13 microapps web para diagnóstico, soporte, DevOps, aprendizaje y modernización de PHP legacy · panel único y Hub CLI · Docker o PHP CLI · PHP 8.2–8.6 y MySQL 8.4 · repositorio antes llamado microsistemas",
             "url": "https://github.com/vladimiracunadev-create/devtools-learning-suite",
             "version": "v4.0.0",
@@ -510,7 +510,7 @@
         },
         {
             "name": "artificial-intelligence-evolution-program",
-            "description": "🧠 Programa evolutivo de inteligencia artificial · v0.17.0 · 184 clases en 15 partes · 708 notebooks · 148 papers fundacionales · de la IA simbólica a LLM, RAG, agentes, seguridad y frontera · apps Windows/Android + PWA offline · Python 🐧🍎🪟",
+            "description": "🧠 Programa evolutivo de inteligencia artificial · v0.19.0 · 184 clases en 15 partes · 708 notebooks · 148 papers fundacionales · de la IA simbólica a LLM, RAG, agentes, seguridad y frontera · apps Windows/Android + PWA offline · Python 🐧🍎🪟",
             "url": "https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program",
             "tags": [],
             "category": "other"
@@ -524,7 +524,7 @@
         },
         {
             "name": "violin-adventure",
-            "description": "🎻 Mi Aventura con el Violín · App educativa para aprender violín desde los 10 años · 24 lecciones en 6 mundos, afinador cromático, metrónomo y práctica guiada · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.0.0, instaladores firmados en Releases 🎶",
+            "description": "🎻 Mi Aventura con el Violín · App educativa para aprender violín desde los 10 años · 24 lecciones en 6 mundos, afinador cromático, metrónomo y práctica guiada · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS y PWA · Sin publicidad, sin cuentas, offline · v1.3.0, instaladores firmados en Releases 🎶",
             "url": "https://github.com/vladimiracunadev-create/violin-adventure",
             "tags": [],
             "category": "other"
@@ -587,7 +587,7 @@
         },
         {
             "name": "empresa-operativa-chile",
-            "description": "Empresa Operativa Chile v1.7.1 · Web/PWA, Windows y Android · Academia: 70 clases + PDF completo · motor CL 2026 multijurisdiccional · 217 pruebas · local-first",
+            "description": "Empresa Operativa Chile v1.8.0 · Web/PWA, Windows y Android · Academia: 70 clases + PDF completo · motor CL 2026 multijurisdiccional · 217 pruebas · local-first",
             "url": "https://github.com/vladimiracunadev-create/empresa-operativa-chile",
             "tags": [],
             "category": "other"
@@ -629,7 +629,7 @@
         },
         {
             "name": "pdf-reader-windows-android",
-            "description": "📄 Lector de PDF local, Android-first y de solo lectura · v0.3.3 · lectura continua sin parpadeo, áreas seguras, miniaturas acotadas e historial reabrible · 🤖 Android 7+ · 🪟 Windows · 🌐 Web · 🔒 cero cuentas, permisos sensibles y telemetría · APK firmado",
+            "description": "📄 Lector de PDF local, Android-first y de solo lectura · v0.3.4 · lectura continua sin parpadeo, áreas seguras, miniaturas acotadas e historial reabrible · 🤖 Android 7+ · 🪟 Windows · 🌐 Web · 🔒 cero cuentas, permisos sensibles y telemetría · APK firmado",
             "url": "https://github.com/vladimiracunadev-create/pdf-reader-windows-android",
             "tags": [],
             "category": "other"

@@ -122,7 +122,7 @@
         "LangGraph v4.2.0: 10 backends operativos (01,02,03,04,05,09,10,13,19,25) con auditoría de seguridad de 8 capas (non-root, 127.0.0.1, grype fail-build, Trojan Source, nginx TLS, detect-secrets, pip-compile, Dependabot), LangSmith opt-in, /metrics y OAuth2/OIDC.",
         "Social Bot Scheduler v4.2.0: Security Hardened con Trivy, runtime isolation, binding 127.0.0.1 y perfil full Prometheus/Grafana — polyglot persistence con 9 lenguajes × 12+ motores de datos.",
         "Docker Labs v1.5.0: 12 labs Docker-first con Hub CLI, Prometheus/Grafana, K8s y Windows Installer firmado.",
-        "Microsistemas v4.0.0: 13 herramientas con Hardening en 3 fases (TruffleHog + Trivy + Dependabot + markdownlint en cada push) y SBOM en cada release.",
+        "DevTools Learning Suite v4.0.0: 13 herramientas con Hardening en 3 fases (TruffleHog + Trivy + Dependabot + markdownlint en cada push) y SBOM en cada release.",
         "Python Data Science Program: 197 clases en 9 partes (Python aplicado, ML clásico, Deep Learning, estadística inferencial, MLOps, ingeniería de datos, sistemas de recomendación, ética en IA, capstones) — Laboratorio Flask interactivo + App Desktop Windows (Edge WebView2) + App Android (Expo).",
         "ChofyAI Studio (Fase 4, macOS Apple Silicon): disco dual, zona de módulos, stats y empaquetado ad-hoc; Tauri + Rust + React centralizando IA local (Qwen3-TTS, whisper.cpp, FaceFusion, AceForge).",
         "Problem Driven Systems Lab: 12 casos PHP OPERATIVOS (01–12) + caso 03 también en Node.js, con Prometheus + Grafana integrados (puertos 9091/3001).",

@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot and Problem-Driven (ports 9091 /
 
 ### 🛡️ بـاء - قوة الأمن
 
-8 - مراجعة حسابات مطالِبة في لانغ راف (غير مُتَجَرَّد، 127.0.0.1، غريبي `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, dependentabot - Microsistemas v4.0.0: Hardening 3 phases + SBOM in each release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets in AWS projects.
+8 - مراجعة حسابات مطالِبة في لانغ راف (غير مُتَجَرَّد، 127.0.0.1، غريبي `fail-build` , Nginx TLS, detect-secrets, Trojan Source, pip-compile, dependentabot - DevTools Learning Suite v4.0.0: Hardening 3 phases + SBOM in each release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets in AWS projects.
 
 ### ♻️ الاستمرارية
 
@@ -152,7 +152,7 @@ Desktop launcher for local IA. Orquesta 5 tools: Qwen3-TTS, marginal.cpp, FaceFu
 
 / Compose in multiple stacks (PHP, Node.js, Python, BD, DevOps). Hub CLI multi-OS and Windows Installer signed, doctor / smoke tests.
 
-### نظام Microsystems · Productivity Suite
+### DevTools Learning Suite
 
 (13) ميكروبات مصغرة ذاتية من أجل المهام المتكررة: تطوير وصيانة وتشخيص وتحديث النظم القديمة. 195 كاتا في 67 تكنولوجيا، مما يجعل من الصعب إطلاق سراح 3 مراحل + SBOM.
 
@@ -244,7 +244,7 @@ Syber Security Forensic Software for Windows 10 / 11 written in Rust: detects ab
 
 محرك تشخيصي تشخيصي فوري للأندرويد واليوس مبني في فولتر (مجمعات محلية، كوتلين/سويفت) - محرك حكم محلي يكشف عن التشوهات السطحية غير الشاذة، مع الضوء على الشدة، ويسجل ما يصل إلى 500 مصيد، وكشف أجهزة التعقب النشطة، والأدلة الشرعية في شركة JSON وPDF (5 لغات).
 
-### مشروع مفتش الشبكة العالمية
+### RootCause Web Inspector · Project
 
 مفتش روتسب على الشبكة العالمية ف-2-0 - جهاز استشعار الطب الشرعي لسطح المصفوف: البسكويت، وجلسات البريد، والتمديدات، والتحميلات، وأذون المواقع.
 
@@ -276,7 +276,7 @@ Mi Aventura con la Guitarra · App educativa para aprender guitarra desde los 10
 
 agentic-plugins-toolkit · 6 plugins agénticos para Claude Code, OpenAI/Codex, Copilot, Gemini y MCP · repository-engineering · legacy-modernization · learning-program-studio · product-evolution · portfolio-governance · rootcause-response · 69 vistas generadas sin drift · Zero-deps
 
-### :: مشروع &quot; العناصر الفاعلة التشغيلية &quot;
+### Operational AI Agents · Project
 
 البيانات والعمالة + 10 من وكلاء الرقابة المالية فقط؛ العقد + البوابات البشرية + أدلة يمكن التحقق منها؛ 93 من الصمامات المحددة :: 31 وكيلا تشغيليا لمدونة كلود أو إعدام بشري: 21 موظفا للهندسة والتدريب والنشر والأمن والمحتوى معلومات شاملة
 
@@ -284,7 +284,7 @@ agentic-plugins-toolkit · 6 plugins agénticos para Claude Code, OpenAI/Codex, 
 
 إنشاء وتشغيل ومراقبة شركة شيلية عبر الزمن: وضع أدلة ورأسمالية وبارصة منع الحمل، وبراءة بلدية لها قاعدتها القانونية، ورقم VAT/PPM، وF29، وإغلاق ومراجعة حسابات غير قابلة للتغيير سنوياً، ودليل وكتيب ومسرد في إطار برنامج أندرويد، وويندو، وأجهزة بروزر.
 
-### مشروع (مفتش ماكوس)
+### RootCause macOS Inspector · Project
 
 RotCause macOS Inspector v. 1.0 - forensic cyber security sensor for macOS (Rust): persistent launchd, Gatekeeper, SIP, FileVault, XProtect, TCC permissions, processes with signature and network neighbours. Compare each surface with a well-known state and explain what changed, with evidence. Telemetry: zero. Windows brother, web and Mobile
 
@@ -292,7 +292,7 @@ RotCause macOS Inspector v. 1.0 - forensic cyber security sensor for macOS (Rust
 
 :: مجموعة من المهارات البرمجية؛ 19 من مهارات العملاء في مجال البرمجيات؛ الأمن وسلسلة الإمداد؛ التدفقات الأولية والوظيفية؛ القدرة على التكيف؛ دليل الإطلاق؛
 
-### مشروع:
+### RootCause QR Inspector · Project
 
 :: 26 إشارة محلية و 107 اختبارات؛ كاميرا وصور ودليل خطي من نوع PDF · Flutter / Dart ; local-first and zero telemetry ; APK Android v0.1.4 published
 
@@ -304,27 +304,27 @@ RotCause macOS Inspector v. 1.0 - forensic cyber security sensor for macOS (Rust
 
 🐧 مستشعر تشخيصي لمحطة عمل Linux، للقراءة فقط وبلقطة لحظة واحدة: يقيس المعالج والذاكرة وقرص الجذر وعدد العمليات الظاهرة وعدّادات الشبكة، ويقيّم ثلاث قواعد — cpu-pressure وmemory-pressure وstorage-pressure. وهو يعلن تغطيته بنفسه: يذكر الأسطح التي لم يستطع فحصها. أدلة بصيغة JSON بعقد موسوم بإصدار (schema_version 0.1). بايثون القياسية + Tk: صفر اعتماديات، صفر شبكة، صفر صلاحيات. واجهة سطر أوامر وواجهة رسومية، 37 اختبارًا، وتكامل مستمر أخضر على 6 مهام. Apache-2.0. 🔒 ليس مضادًا للفيروسات ولا EDR: لا يكتشف الاستمرارية ولا سلامة الملفات ولا سطح النواة. حالته ألفا — التحقق على أجهزة فعلية لم يحدث بعد، والإصدارات تُنشر كإصدارات مسبقة (prerelease)، ولا توجد حزم أصلية (لا .deb ولا AppImage ولا ملف تنفيذي) ولا توقيع للمخرجات.
 
-### Pdf Reader Windows Android · Project
+### PDF Reader (Windows · Android) · Project
 
-PDF Reader v0.3.3 ; PDF reader Android-first local and read only · continuous actions, secure areas, thumbnails and reabreable history · Android 7 +, Windows and Web · zero accounts, sensitive permissions and telemetry APK signed
+PDF Reader v0.3.4 ; PDF reader Android-first local and read only · continuous actions, secure areas, thumbnails and reabreable history · Android 7 +, Windows and Web · zero accounts, sensitive permissions and telemetry APK signed
 
-### مشروع الخادم
+### RootCause Server · Project
 
 RotCause Server v0.2.0 - Rust control plane that defends servers and the surrounding network: exposed surface, authentication blasts, access granted after the blast, critical file integrity and sensor silence. 18 rules with evidence and runbook - never executes anything. Local console without web dependencies
 
-### مشروع استديو مكتبي فصيل عبد الواحد
+### AWS Desktop Studio · Project
 
 :: دراسة استقصائية عن طريق مكتب خدمات الرقابة الداخلية؛ 15 عملية إدماج في قوائم الجرد + 20 دراسة دراسية؛ مشروع &quot; AWS CLI &quot; ، إلكترون، و &quot; محلية &quot; ؛ تنفيذ التنمية؛ الوصول إلى الموارد غير الشاملة؛ &quot; Windows &quot;
 
-### Ai Dataset Foundry · Project
+### AI Dataset Foundry · Project
 
 AI Dataset Foundry v0.2.0 - local factory -first to convert PDF, Word, web, Git, JSON and CSV into auditable data for pretraining, fine-tuning, RAG and evaluation · Windows + Android offline
 
-### مشروع أمن البلوكشاين
+### RootCause Blockchain Security · Project
 
 مختبرات المراقبة المهنية فقط للطب الشرعي للأجهزة القفلية وتحليل الأسباب الجذرية للبتكوين والإيثوم وبوليغون: TX، عناوين، مصالحة، رسوم بيانية، جداول زمنية، تقارير يمكن التحقق منها.
 
-### مشروع دفاع بيتكين
+### RootCause Bitcoin Defense · Project
 
 ₿ RootCause Bitcoin Defense v0.3.0 - watch-only defense and forensic laboratory UTXO: inputs, outputs, fees, change, provenance, transaction graph and accounting reconciliation in regtest. Local app, zero dependencies, never ask for seeds or use real funds.
 
@@ -336,7 +336,7 @@ AI Dataset Foundry v0.2.0 - local factory -first to convert PDF, Word, web, Git,
 
 (أ) التجارة في السلع الأساسية مقابل 0.3.0؛ مخططات تجريبية مصحوبة بـ 6 جداول: فهرس، مخزون، إدارة المخاطر المؤسسية، الأوامر، مدفوعات الركاز وقابلية التعقب النوافذ و(أندرويد) - لا مال أو سلة حقيقية
 
-### مشروع Cueca App Wind Flyer
+### Pañuelo al Viento · Cueca App · Project
 
 فوز Dangle · Interactive Academy of Cueca from 10 years old · 24 classes, Dojo withprints and mirror, Dangle Lab, Scenario guided and skills progress · LocalFlutter -first ; Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ A video, list or a YouTube CompLETE CANAL . text with time marks. Whisper 100% l
 
 - البوصلة الاتحادية التي تربط 30 جولة حقيقية في 6 مناطق بخرائط بصرية وبوابة إلكترونية متاحة؛ ولا تعدّ كبرنامج إضافي.
 
-### مركز الأوركسترات العالمي
+### Universal API Orchestrator · Project
 
 بوابة سريعة الاستيعاب الذاتي لربط البريد الإلكتروني والرسائل والتعاون: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio and more. 13 خدمة و 69 عملية، مشفرة أووث، موقعة على الشبكة العالمية وتكتب بموافقة وإيمان: القراءة لا تأذن أبدا بإرسال
 
@@ -370,7 +370,7 @@ A video, list or a YouTube CompLETE CANAL . text with time marks. Whisper 100% l
 
 (16) قضايا الأسلحة النووية (ألف-P) - جميع الحالات المنجزة، بما في ذلك قضية P (Strands agents) المنتشرة والمصدق عليها في قضية AWS، وقضية GAI (Bedrock + Claude Haiku 4.5 + Lambda + Xray-sdk) وقضية O case (X-Ray distributed)؛ والمتأخرات المتراكمة فقط 2-3 واجهات في قضية M (Multi- Region Global Acceleform).
 
-### نظام Microsystems · Productivity Suite
+### DevTools Learning Suite
 
 جناح نموذجي للتشخيص والتحديث، يشمل مدخلاً من طراز Hub CLI، وعامل التشغيل، والدكتور/السموك، والمرافق الرامية إلى الحد من الاحتكاك في الصيانة الحقيقية.
 
@@ -404,7 +404,7 @@ Unikernel Control Center v2.0.0 ; Suite type "Docker Desktop for Unikernels": op
 
 مختبر للتنبؤ الذاتي بهندسة المدفوعات: 28 أسرة، إدارة الشؤون الاقتصادية والاجتماعية المحلية، الولايات، دفتر الأستاذ، التوفيق، الأمن، دليل التنفيذ
 
-### Qemu Kvm Labs · Project
+### QEMU/KVM Labs · Project
 
 12 مختبراً للافتراضات الحقيقية؛ وحدة التحليل والتقييم، والأشعة السينية، واللافقار، والسحب، والدخان؛
 
@@ -416,7 +416,7 @@ Unikernel Control Center v2.0.0 ; Suite type "Docker Desktop for Unikernels": op
 
 مختبر الطبقة المقارنة: نفس العقد القابل للتنفيذ، دون مكيفين، ضد شركة Express، وشركة FastAPI، و Spring Boot، وASP.NET، وDjango، وRils، وLravel، وRact، وVue، وسفلت، ونحو 149 فصلا في 12 جزءا (70 مادة مدمجة، و397 حالة متحقق منها في سجل التنفيذ المركزي) 210 مصادر مع شركة ISBN / DOI /أمين، بيانات، ووصلية؛
 
-### مشروع تحليل البيانات والتقييم التطبيقي
+### Applied Data Analysis and Assessment Lab · Project
 
 مختبر التحليل التطبيقي: 14 دفتراً و20 مشكلة من مشاكل الـ دي تي بي إم مع باندا، القطبين، R، SQL، Excel؛ مخططات بيانية، حدود واضحة
 
@@ -456,7 +456,7 @@ Local web (FastAPI) + Olama + tools via MCP and persistent in SQLite. Total priv
 
 MultiCloud Engineering Program v2.2.0 ; 288 classes in 24 parts · 1.288 hours · The most complete multi-cloud engineering program in Spanish: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps and system structure · 1,220-page PDF Manual, 288 tabs determinist with JSON, CLI evidence with certificate and PWA
 
-### برنامج التمويل والثورة المصرفية؛ مشروع
+### Finance and Banking Evolution Program · Project
 
 البرنامج المفتوح لـ 356 فصلاً في 23 جزئاً 534 ح حساب نسبة مئوية لبناء مصرف رقمي والدفاع عنه: الرياضيات المالية، وحساب المعايير الدولية للإبلاغ المالي، والائتمان، والمخاطر، وخط الأساس الثالث، والامتثال، والتمويل المفتوح، والمدفوعات عبر الحدود، وداليتا، وثباتات التكسير، وآلية ميكا، و26 حالة، ومصادر رسمية يمكن التحقق منها في كل فئة
 
@@ -474,7 +474,7 @@ MultiCloud Engineering Program v2.2.0 ; 288 classes in 24 parts · 1.288 hours �
 
 ### برنامج تطوير الاستخبارات الفنية
 
-AI Evolution Program v0.17.0 ; 180 classes in 15 parts with complete matter · 540 notebooks with exercises and solutions · PDFs by part + full program (~ 1.100 pages) · The evolution of the IA in Spanish: symbolic, ML, deep learning, LLMs, RAG, agents, MLOps, security and border
+AI Evolution Program v0.19.0 ; 180 classes in 15 parts with complete matter · 540 notebooks with exercises and solutions · PDFs by part + full program (~ 1.100 pages) · The evolution of the IA in Spanish: symbolic, ML, deep learning, LLMs, RAG, agents, MLOps, security and border
 
 ### Polyglot Programming Labs · Project
 
@@ -504,7 +504,7 @@ The documentary basis of the Operation and Simulation of Machines Program: 41 co
 
 البرنامج الشامل للبيئة القائمة على أساس الإسباني: 680 فصلاً في 68 جزءاً، من اللجنة إلى نهاية الحياة؛ التاريخ، المشروع، المدينة، النظم، البناء، الإدارة، التشغيل وإعادة التأهيل؛ 8 حلقات عمل (48 دورة) ▪ 12 طريقاً؛ مصادر قابلة للانتقاص لكل فصل.
 
-### برنامج القياسات النفسية والتقييم
+### Psychometrics and Assessment Program · Project
 
 برنامج المقاييس والتقييمات النفسية: 5 أدوات · 344 صنفاً · 81 جدولاً /
 

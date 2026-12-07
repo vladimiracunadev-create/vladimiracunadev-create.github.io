@@ -86,7 +86,7 @@ belirli dönemlerde hizmet veren eşzamanlı cepheler
 
 <!-- portfolio-section:evolucion -->
 
-Doğrulanabilir ekosistemin tamamında çapraz olarak uygulanan endüstri standartları: 14 AWS vakası, 25 operasyonel LangGraph arka ucu (%100 kapsam), 12 Docker laboratuvarı, 13 mikrosistem ve Problem Odaklı Sistemler Laboratuvarı'nda 60 operasyonel vaka (12 × 5 yığın) — tümü gözlemlenebilirlik, sağlamlaştırma ve tekrarlanabilirlik ile birlikte.
+Doğrulanabilir ekosistemin tamamında çapraz olarak uygulanan endüstri standartları: 14 AWS vakası, 25 operasyonel LangGraph arka ucu (%100 kapsam), 12 Docker laboratuvarı, 13 microapps ve Problem Odaklı Sistemler Laboratuvarı'nda 60 operasyonel vaka (12 × 5 yığın) — tümü gözlemlenebilirlik, sağlamlaştırma ve tekrarlanabilirlik ile birlikte.
 
 ### 📈 Endüstriyel Gözlemlenebilirlik
 
@@ -94,7 +94,7 @@ Docker Labs, Social Bot ve Problem-Driven'da Prometheus + Grafana (bağlantı no
 
 ### 🛡️ Güvenlik Güçlendirmesi
 
-LangGraph'ta 8 katmanı denetleyin (root olmayan, 127.0.0.1, grype) `fail-build` , nginx TLS, tespit sırları, Truva Atı Kaynağı, pip-compile, Dependabot). Microsystems v4.0.0: Her sürümde sertleştirme 3 aşama + SBOM. Sosyal Bot v4.3 ile ilgili Trivy. TruffleHog + AWS projelerinde sırları tespit eder.
+LangGraph'ta 8 katmanı denetleyin (root olmayan, 127.0.0.1, grype) `fail-build` , nginx TLS, tespit sırları, Truva Atı Kaynağı, pip-compile, Dependabot). DevTools Learning Suite v4.0.0: Her sürümde sertleştirme 3 aşama + SBOM. Sosyal Bot v4.3 ile ilgili Trivy. TruffleHog + AWS projelerinde sırları tespit eder.
 
 ### ♻️ Dayanıklılık ve Süreklilik
 
@@ -152,7 +152,7 @@ Yerel yapay zeka için masaüstü başlatıcısı. Orkestra 5 araçları: Qwen3-
 
 Birden fazla yığında (PHP, Node.js, Python, DB, DevOps) Kişisel Docker/Compose konteyner laboratuvarı. Çoklu İşletim Sistemi CLI merkezi ve imzalı Windows Installer, doktor/duman testleri.
 
-### Mikrosistemler · Üretkenlik Paketi
+### DevTools Learning Suite
 
 Tekrarlanan görevler için 13 bağımsız web mikro uygulaması: eski sistemlerin geliştirilmesi, bakımı, teşhisi ve modernizasyonu. 67 teknolojide 195 kata. Sertleştirme 3 faz + sürüm başına SBOM.
 
@@ -244,7 +244,7 @@ Windows 10/11 için Rust'ta yazılmış siber güvenlik adli yazılımı: biline
 
 Android ve iOS için Flutter'da yerleşik adli teşhis sensörü (yerel Kotlin/Swift toplayıcıları). Semafor şiddeti, 500'e kadar yakalama geçmişi, aktif takip yazılımlarının tespiti ve JSON ve PDF'de (5 dilde) adli kanıtlarla bellek, depolama, pil ve izinler yüzeyindeki anormal bozulmaları tespit eden yerel kurallar motoru. APK v0.8.0 Sürümlerinde oturum açıldı. İNTERNET izni yok: sıfır telemetri, her yapıda doğrulandı.
 
-### Kök Neden Web Denetleyicisi · Proje
+### RootCause Web Inspector · Proje
 
 RootCause Web Inspector v0.2.0 — tarayıcı yüzeyi adli sensörü: çerezler, posta oturumları, uzantılar, indirmeler ve site izinleri. 127.0.0.1'deki yerel panel, MV3 uzantısı, SIFIR bağımlılıklar ve CI'da sıfır telemetri doğrulandı. Brother of Windows (Rust) ve Mobile (Flutter) sürümleri
 
@@ -276,15 +276,15 @@ Gitarla Maceram · 10 yaşından itibaren gitar öğrenmek için eğitici uygula
 
 ajan-eklentileri-araç seti · Claude Code, OpenAI/Codex, Copilot, Gemini ve MCP için 6 ajan eklentisi · veri havuzu mühendisliği · eski modernizasyon · öğrenme-program-stüdyosu · ürün gelişimi · portföy yönetimi · kök neden-yanıt · sapma olmadan oluşturulan 69 görüntüleme · Sıfır derinlik
 
-### Operasyonel Yapay Zeka Temsilcileri · Proje
+### Operational AI Agents · Proje
 
 Veriler ve istihdam + 10 okuma-sadece finansal kontrol ajanları · Sözleşme + insan kapıları + Doğrulanabilir kanıtlar · 93 determinist tahliyeler · Zero-deps · Operasyonel işletmeciler · Claude Code veya insan infazı için 31 operasyonel ajan: 21 mühendislik, eğitim, yayın, güvenlik, içerik, içerik Cross-platform
 
 ### Şili'de İşletmeci Şirket · Proje
 
-v1.5.0 · Zaman içinde bir Şili şirketi oluşturun, işletin ve kontrol edin: kanıt, sermaye ve CPT ile anayasa, yasal dayanağıyla belediye patenti, KDV/PPM, F29, değişmez yıllık kapanış ve denetim. Uygulama içindeki kılavuz, kılavuz ve sözlük. Android, Windows ve tarayıcı. Resmi kaynağı olan kurallar. Sıfır telemetri. 🇨🇱
+v1.8.0 · Zaman içinde bir Şili şirketi oluşturun, işletin ve kontrol edin: kanıt, sermaye ve CPT ile anayasa, yasal dayanağıyla belediye patenti, KDV/PPM, F29, değişmez yıllık kapanış ve denetim. Uygulama içindeki kılavuz, kılavuz ve sözlük. Android, Windows ve tarayıcı. Resmi kaynağı olan kurallar. Sıfır telemetri. 🇨🇱
 
-### Kök Neden Macos Denetçisi · Proje
+### RootCause macOS Inspector · Proje
 
 RootCause macOS Inspector v0.1.0 — macOS (Rust) için siber güvenlik adli sensörü: başlatma kalıcılığı, Gatekeeper, SIP, FileVault, XProtect, TCC izinleri, imzalı işlemler ve ağ komşuları. Her yüzeyi bilinen iyi bir durumla karşılaştırın ve neyin değiştiğini kanıtlarla açıklayın. Telemetri: sıfır. Windows, Web ve Mobilin Kardeşi
 
@@ -292,7 +292,7 @@ RootCause macOS Inspector v0.1.0 — macOS (Rust) için siber güvenlik adli sen
 
 codex-becerileri-araç seti · Codex için 19 Temsilci Becerisi · güvenlik ve tedarik zinciri · ön kontrol ve işlevsel akışlar · esneklik ve durum · yayın kanıtı · öncelikli Python · npm · Çapraz platform
 
-### Temel Neden Qr Denetçisi · Proje
+### RootCause QR Inspector · Proje
 
 rootcause-qr-inspector · 26 yerel sinyal ve 107 test · kamera, görüntüler ve PDF · düzeltilmiş kanıtlar · Flutter/Dart · yerel öncelikli ve sıfır telemetri · APK Android v0.1.4 yayınlandı
 
@@ -304,27 +304,27 @@ rootcause-qr-inspector · 26 yerel sinyal ve 107 test · kamera, görüntüler v
 
 🐧 Linux iş istasyonu için salt okunur, anlık görüntü alan teşhis sensörü: CPU, RAM, kök diski, görünür süreç sayısını ve ağ sayaçlarını ölçer ve üç kuralı değerlendirir — cpu-pressure, memory-pressure ve storage-pressure. Kendi kapsamını beyan eder: inceleyemediği yüzeyleri açıkça söyler. Sürümlenmiş sözleşmeli JSON kanıt (schema_version 0.1). Standart Python + Tk: sıfır bağımlılık, sıfır ağ, sıfır ayrıcalık. CLI + GUI, 37 test ve 6 işte yeşil CI. Apache-2.0. 🔒 Antivirüs de EDR de değildir: kalıcılığı, dosya bütünlüğünü veya çekirdek yüzeyini saptamaz. Alfa durumu — fiziksel makinelerde doğrulama henüz yapılmadı, sürümler prerelease olarak yayımlanıyor, yerel paket yok (.deb yok, AppImage yok, ikili dosya yok) ve yapıt imzası yok.
 
-### Pdf Okuyucu Windows Android · Proje
+### PDF Reader (Windows · Android) · Proje
 
-PDF Okuyucu v0.3.3 · Android'in ilk yerel ve salt okunur PDF okuyucusu · sürekli eylemler, güvenli alanlar, sınırlı küçük resimler ve yeniden açılabilir geçmiş · Android 7+, Windows ve Web · sıfır hesap, hassas izinler ve telemetri · İmzalı APK
+PDF Okuyucu v0.3.4 · Android'in ilk yerel ve salt okunur PDF okuyucusu · sürekli eylemler, güvenli alanlar, sınırlı küçük resimler ve yeniden açılabilir geçmiş · Android 7+, Windows ve Web · sıfır hesap, hassas izinler ve telemetri · İmzalı APK
 
-### Kök Neden Sunucusu · Proje
+### RootCause Server · Proje
 
 RootCause Sunucusu v0.2.0 — Rust'ta sunucuları ve etraflarındaki ağı koruyan kontrol düzlemi: açıkta kalan yüzey, kimlik doğrulama patlamaları, patlama sonrasında verilen erişim, kritik dosya bütünlüğü ve sensör sessizliği. Kanıt ve runbook içeren 18 kural — hiçbir şeyi yürütmez. Web bağımlılığı olmayan yerel konsol
 
-### Aws Masaüstü Stüdyosu · Projesi
+### AWS Desktop Studio · Projesi
 
 AWS Desktop Studio · 15 stok entegrasyonu + 20 eğitim · AWS CLI, Electron ve localhost · Geliştirme aşamasında dağıtım; evrensel erişim yok Windows
 
-### Ai Veri Kümesi Dökümhanesi · Projesi
+### AI Dataset Foundry · Projesi
 
 AI Dataset Foundry v0.2.0 — PDF, Word, web, Git, JSON ve CSV'yi ön eğitim, ince ayar, RAG ve değerlendirme için denetlenebilir veri kümelerine dönüştüren yerel ilk fabrika · Windows + Android çevrimdışı
 
-### Blockchain Güvenliğinin Kök Nedeni · Projesi
+### RootCause Blockchain Security · Projesi
 
 Bitcoin, Ethereum ve Polygon: TX, adresler, mutabakat, grafikler, zaman çizelgeleri ve doğrulanabilir kanıtlarla birlikte raporlar için yalnızca izlenebilir profesyonel blockchain adli tıp ve kök neden analiz laboratuvarı. CLI + yerel API, sıfır bağımlılık, hiçbir zaman özel anahtarlar
 
-### Bitcoin Savunmasının Kök Nedeni · Projesi
+### RootCause Bitcoin Defense · Projesi
 
 ₿ RootCause Bitcoin Defense v0.3.0 — yalnızca izleme savunması ve UTXO adli tıp laboratuvarı: kayıt testinde girdiler, çıktılar, ücretler, değişiklik, kaynak, işlem grafiği ve muhasebe mutabakatı. Yerel uygulama, sıfır bağımlılık, hiçbir zaman tohum istemez veya gerçek fon kullanmaz. CI'da doğrulandı
 
@@ -336,7 +336,7 @@ merkezi olmayan-sosyal-oyun salonu · Merkezi olmayan yerel sosyal 3D deneyimi �
 
 Commerce OS v0.3.0 · 6 sekmede rehberli kavramsal demo: katalog, stok, CRM, siparişler, sahte ödemeler ve izlenebilirlik · Web, Windows ve Android · Parasız veya gerçek SII
 
-### Eşarp Al Viento Cueca Uygulaması · Proje
+### Pañuelo al Viento · Cueca App · Proje
 
 Rüzgardaki Mendil · 10 yaşından itibaren etkileşimli cueca akademisi · 24 sınıf, ayak izleri ve aynalı Dojo, Mendil Laboratuvarı, Rehberli senaryo ve becerilere göre ilerleme · Önce yerel flutter · Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ Bir YouTube videosu, listesi veya KANALIN TAMAMI → zaman damgalı metin. %100 
 
 6 bölgedeki 30 gerçek rotayı görsel haritalar ve erişilebilir bir çevrimdışı portalla birbirine bağlayan birleşik pusula; Ek program sayılmaz.
 
-### Universal Api Orkestrasıtor · Proje
+### Universal API Orchestrator · Proje
 
 E-posta, mesajlaşma ve işbirliğine bağlanmak için Hızlı API ağ geçidi ev sahipliği yaptı: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio ve daha fazlası. 13 hizmet ve 69 operasyon, şifreli OAuth, webhooks imzalamış ve onay ve idempotency ile yazar: okuma asla gönderme
 
@@ -370,7 +370,7 @@ Linux (Crostini) ile Chromebook'lar için Masaüstü dosyası Explorer, Windows 
 
 16 AWS vakası (A–P) — tümü tamamlandı; AWS'de dağıtılan ve doğrulanan Vaka P (Strands Agents), GenAI Vaka I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) ve Vaka O (dağıtılmış X-Ray) dahil; yalnızca biriktirme listesinde Durum M'nin 2-3. Aşamaları (Çoklu Bölge · Küresel Hızlandırıcı). Yığın: Terraform, OIDC, S3/Amplify/CloudFront, Lambda/SAM, DynamoDB, Cognito/WAF, EventBridge/SQS/SNS, CloudWatch, ECS Fargate, EKS v1.32, FinOps. TruffleHog + Detect-secrets + gitleaks + tfsec ile güvenlik. Kapsama ~%68 SAA-C03 / ~%68 DVA-C02 / ~%50 SOA-C02.
 
-### Mikrosistemler · Üretkenlik Paketi
+### DevTools Learning Suite
 
 Teşhis ve modernizasyon için modüler paket. Gerçek bakımda sürtünmeyi azaltmayı amaçlayan Hub CLI, operasyonel Makefile, doktor/duman doğrulamaları ve yardımcı programları içerir.
 
@@ -404,7 +404,7 @@ Linux Yalıtım Laboratuvarı: Yabancı kodu, dosyaları ve iş modellerini beya
 
 Açıklamalı ödeme mühendisliği laboratuvarı: 28 aile, yerel DEMO, eyaletler, defter, mutabakat, güvenlik ve uygulama kılavuzları
 
-### Qemu Kvm Laboratuvarları · Proje
+### QEMU/KVM Labs · Proje
 
 qemu-kvm-labs · 12 gerçek sanallaştırma laboratuvarı · QEMU, KVM, libvirt, cloud-init ve vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ Açık veritabanı mühendisliği programı · 15 bölümde 74 sınıf · 230 sa
 
 Karşılaştırılan Sınıflar Laboratuvarı: Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte ve daha fazlasına karşı aynı yürütülebilir sözleşme, bağdaştırıcı yok. 12 bölümde 149 sınıf (70 yerleşik, CI'da doğrulanmış 397 vaka) · ISBN/DOI'li 210 kaynak · güvenlik, veri, arayüz
 
-### Uygulamalı Veri Analizi ve Değerlendirme Lab · Proje
+### Applied Data Analysis and Assessment Lab · Proje
 
 Uygulamalı analiz laboratuvarı: 14 dizüstü bilgisayarlar ve 20 DTPM problemleri Pandas, Polars, R, SQL ve Excel; grafikler, çapraz-validasyon ve açık sınırlar
 
@@ -456,7 +456,7 @@ Neural Network Training Labs v1.0 · 31 rota (25 laboratuvar + 6 uzmanlık) · 9
 
 Çoklu Bulut Mühendisliği Programı v2.2.0 · 24 bölümde 288 ders · 1.288 saat · İspanyolca'daki en eksiksiz çoklu bulut mühendisliği programı: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps ve sistem mimarisi · 1.220 sayfalık PDF kılavuzu, JSON kanıtlarıyla birlikte 288 deterministik laboratuvar, sertifika ve PWA portalıyla CLI.
 
-### Finans ve Bankacılık Gelişimi Programı · Proje
+### Finance and Banking Evolution Program · Proje
 
 23 bölümden oluşan 356 dersten oluşan açık program · 534 saat · Yüzde hesaplamasından dijital banka oluşturmaya ve savunmaya kadar: finansal matematik, IFRS muhasebesi, kredi, riskler, Basel III, uyumluluk, açık finans, sınır ötesi ödemeler, DLT, stablecoin'ler, tokenizasyon ve MiCA · Her sınıfta 26 vaka ve doğrulanabilir resmi kaynaklar
 
@@ -474,7 +474,7 @@ Neural Network Training Labs v1.0 · 31 rota (25 laboratuvar + 6 uzmanlık) · 9
 
 ### Yapay Zeka Gelişim Programı · Proje
 
-AI Evolution Program v0.17.0 · Tam materyalle 15 parça halinde 180 sınıf · Alıştırmalar ve çözümler içeren 540 not defteri · Parça başına PDF + tam program (~1.100 sayfa) · İspanyolcada yapay zekanın evrimi: sembolik, makine öğrenimi, derin öğrenme, LLM'ler, RAG, aracılar, MLOps, güvenlik ve sınır
+AI Evolution Program v0.19.0 · Tam materyalle 15 parça halinde 180 sınıf · Alıştırmalar ve çözümler içeren 540 not defteri · Parça başına PDF + tam program (~1.100 sayfa) · İspanyolcada yapay zekanın evrimi: sembolik, makine öğrenimi, derin öğrenme, LLM'ler, RAG, aracılar, MLOps, güvenlik ve sınır
 
 ### Çok Dilli Programlama Laboratuvarları · Proje
 
@@ -504,7 +504,7 @@ Open Chilean okul müfredatı: 15,795 ders, 4,156 entegrasyonlar ve 4,152 ilk s�
 
 İspanyolca'da kapsamlı yapılı çevre programı: devreye alma aşamasından kullanım ömrünün sonuna kadar 68 bölümden oluşan 680 sınıf; tarih, proje, şehir, sistemler, inşaat, yönetim, işletme ve rehabilitasyon · 8 atölye (48 oturum) · 12 rota · sınıf başına izlenebilir kaynaklar.
 
-### Psikometri ve Değerlendirme Programı · Proje
+### Psychometrics and Assessment Program · Proje
 
 psikometri ve değerlendirme programı · 5 araç · 344 öğe · 81 ölçek · denetlenebilir puanlama · müfredat: 40 sınıf (5 yazılı) · izlenebilir lisanslar · Python 3.11–3.13 · 57 test
 
@@ -532,7 +532,7 @@ Moleküler genetik ve genomik için evrimsel ve tekrarlanabilir bilimsel platfor
 
 ### Keman Macerası · Proje
 
-Kemanla Maceram · 10 yaşından itibaren keman öğrenmek için eğitici uygulama · 6 dünyada 24 ders, kromatik tuner, metronom ve rehberli uygulama · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS ve PWA · Reklam yok, hesap yok, çevrimdışı · v1.0.0, Sürümlerde imzalı yükleyiciler
+Kemanla Maceram · 10 yaşından itibaren keman öğrenmek için eğitici uygulama · 6 dünyada 24 ders, kromatik tuner, metronom ve rehberli uygulama · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS ve PWA · Reklam yok, hesap yok, çevrimdışı · v1.3.0, Sürümlerde imzalı yükleyiciler
 
 ⚡ Bu portföydeki birçok proje, kendi teknik doğrulaması ve mimari yönetimiyle birlikte yapay zeka destekli akış (Claude Code · ChatGPT Plus · Antigravity) ile geliştirildi.
 

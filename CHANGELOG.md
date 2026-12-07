@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 — Corrección de nombres y versiones tras revisión del titular
+
+- «Microsistemas · Productivity Suite» pasa a **DevTools Learning Suite** en web, API, README, página 3D, catálogo de traducciones y PDF: el sync anterior solo había cambiado el enlace al repo renombrado.
+- Nombres armados desde el slug corregidos (RootCause, PDF Reader, Operational AI Agents, AWS Desktop Studio, AI Dataset Foundry, QEMU/KVM Labs, Pañuelo al Viento, Universal API Orchestrator, entre otros).
+- Versiones alineadas con el último release: Empresa Operativa Chile v1.8.0, PDF Reader v0.3.4, AI Evolution Program v0.19.0, Violin Adventure v1.3.0.
+- PDF regenerados y los 198 revisados sin los nombres antiguos; inhabilidades y certificado CEIS sin cambios. `service-worker.js` → v33.
+- `[BACKUP]` (solo local) `assets/backups/2026-12-07/`: `src_v3_rename/`, `src_v4_names/`, `pdf_v2/`.
+
 ## 2026-12-07 — Sincronización completa con los repositorios públicos
 
 ### chore(sync): repos nuevos, repositorio renombrado, cifras al día y PDF regenerados

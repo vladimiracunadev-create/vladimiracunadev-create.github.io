@@ -86,7 +86,7 @@ DB/코드 구성 요소의 대략적인 최적화
 
 <!-- portfolio-section:evolucion -->
 
-전체 검증 가능한 생태계에 적용되는 산업 표준: 14 AWS 사례, 25 운영 LangGraph 백엔드 (100% 적용), 12 Docker 실험실, 문제 Driven Systems Lab (12 × 5 스택)의 13 마이크로 시스템 및 60 작동 사례 - 모든 관찰성, 경화 및 재현성.
+전체 검증 가능한 생태계에 적용되는 산업 표준: 14 AWS 사례, 25 운영 LangGraph 백엔드 (100% 적용), 12 Docker 실험실, 문제 Driven Systems Lab (12 × 5 스택)의 13 microapps 및 60 작동 사례 - 모든 관찰성, 경화 및 재현성.
 
 ### 📈 산업적 관찰 가능성
 
@@ -94,7 +94,7 @@ Docker Labs, 소셜 봇 및 문제 중심(포트 9091/3001)의 Prometheus + Graf
 
 ### 🛡️ 보안 강화
 
-LangGraph에서 8개 레이어를 감사합니다(비루트, 127.0.0.1, grype `fail-build` , nginx TLS, 비밀 감지, 트로이 목마 소스, pip-compile, 종속봇). Microsystems v4.0.0: 각 릴리스의 3단계 강화 + SBOM. 소셜 봇 v4.3의 퀴즈. TruffleHog + AWS 프로젝트의 비밀 감지.
+LangGraph에서 8개 레이어를 감사합니다(비루트, 127.0.0.1, grype `fail-build` , nginx TLS, 비밀 감지, 트로이 목마 소스, pip-compile, 종속봇). DevTools Learning Suite v4.0.0: 각 릴리스의 3단계 강화 + SBOM. 소셜 봇 v4.3의 퀴즈. TruffleHog + AWS 프로젝트의 비밀 감지.
 
 ### ♻️ 탄력성 및 연속성
 
@@ -152,7 +152,7 @@ Windows에서 효과적인 작업을 수행하는 로컬 조정자입니다. JSO
 
 여러 스택(PHP, Node.js, Python, DB, DevOps)의 개인 Docker/Compose 컨테이너 랩. 다중 OS CLI 허브 및 서명된 Windows 설치 프로그램, 의사/연기 테스트.
 
-### 마이크로시스템즈 · 생산성 제품군
+### DevTools Learning Suite
 
 반복 작업을 위한 13개의 독립형 웹 마이크로앱: 레거시 시스템의 개발, 유지 관리, 진단 및 현대화. 67개 기술의 195개 카타. 릴리스당 3단계 강화 + SBOM.
 
@@ -244,7 +244,7 @@ Rust로 작성된 Windows 10/11용 사이버 보안 포렌식 소프트웨어: �
 
 Flutter에 내장된 Android 및 iOS용 포렌식 진단 센서(네이티브 Kotlin/Swift 수집기). 세마포어 심각도, 최대 500개의 캡처 기록, 활성 스토커웨어 탐지 및 JSON 및 PDF(5개 언어)의 포렌식 증거를 통해 메모리, 스토리지, 배터리 및 권한 표면의 변칙적인 왜곡을 탐지하는 로컬 규칙 엔진입니다. APK v0.8.0이 릴리스에 서명되었습니다. 인터넷 권한 없음: 원격 분석이 없으며 각 빌드에서 확인되었습니다.
 
-### 근본 원인 웹 검사기 · 프로젝트
+### RootCause Web Inspector · 프로젝트
 
 RootCause Web Inspector v0.2.0 — 브라우저 표면 포렌식 센서: 쿠키, 메일 세션, 확장 프로그램, 다운로드 및 사이트 권한. 127.0.0.1의 로컬 패널, MV3 확장, ZERO 종속성 및 CI에서 제로 원격 측정이 확인되었습니다. Windows(Rust) 및 Mobile(Flutter) 버전의 형제
 
@@ -276,15 +276,15 @@ Windows에서 효과적인 작업을 위한 Local Orchestrator v0.3.0: 실제 �
 
 Agentic-plugins-toolkit · Claude Code, OpenAI/Codex, Copilot, Gemini 및 MCP용 에이전트 플러그인 6개 · 저장소 엔지니어링 · 레거시 현대화 · 학습 프로그램 스튜디오 · 제품 진화 · 포트폴리오 거버넌스 · 근본 원인 대응 · 드리프트 없이 생성된 69개 보기 · Zero-deps
 
-### AI 에이전트 운영 · 프로젝트
+### Operational AI Agents · 프로젝트
 
 데이터 및 고용 + 10 읽기 전용 금융 관리 에이전트 · 계약 + 인간의 문 + 검증 가능한 증거 · 93 deterministic evals · Zero-deps · Operational-ai-agents · Claude Code 또는 Human Execu의 31 운영 에이전트 : 엔지니어링, 교육, 출판, 보안, 콘텐츠, 크로스 플랫폼
 
 ### 칠레 운영회사 · 프로젝트
 
-v1.5.0 · 시간이 지남에 따라 칠레 회사를 만들고 운영하고 통제합니다. 증거가 있는 구성, 자본 및 CPT, 법적 근거가 있는 지방자치단체 특허, VAT/PPM, F29, 불변의 연간 마감 및 감사. 앱 내 가이드, 매뉴얼, 용어집. 안드로이드, 윈도우, 브라우저. 공식 출처가 있는 규칙. 제로 원격 측정. 🇨🇱
+v1.8.0 · 시간이 지남에 따라 칠레 회사를 만들고 운영하고 통제합니다. 증거가 있는 구성, 자본 및 CPT, 법적 근거가 있는 지방자치단체 특허, VAT/PPM, F29, 불변의 연간 마감 및 감사. 앱 내 가이드, 매뉴얼, 용어집. 안드로이드, 윈도우, 브라우저. 공식 출처가 있는 규칙. 제로 원격 측정. 🇨🇱
 
-### 근본 원인 Macos Inspector · 프로젝트
+### RootCause macOS Inspector · 프로젝트
 
 RootCause macOS Inspector v0.1.0 — macOS(Rust)용 사이버 보안 포렌식 센서: 지속성, Gatekeeper, SIP, FileVault, XProtect, TCC 권한, 서명된 프로세스 및 네트워크 이웃 실행. 각 표면을 알려진 양호한 상태와 비교하고 증거와 함께 무엇이 변경되었는지 설명하십시오. 원격 측정: 0. Windows, 웹, 모바일의 형제
 
@@ -292,7 +292,7 @@ RootCause macOS Inspector v0.1.0 — macOS(Rust)용 사이버 보안 포렌식 �
 
 codex-skills-toolkit · Codex를 위한 19가지 에이전트 기술 · 보안 및 공급망 · 실행 전 및 기능 흐름 · 복원력 및 상태 · 릴리스 증거 · Python 우선 · pnpm · 크로스 플랫폼
 
-### 근본 원인 Qr 검사기 · 프로젝트
+### RootCause QR Inspector · 프로젝트
 
 rootcause-qr-inspector · 26개의 로컬 신호 및 107개의 테스트 · 카메라, 이미지 및 PDF · 수정된 증거 · Flutter/Dart · 로컬 우선 및 제로 원격 측정 · APK Android v0.1.4 출시
 
@@ -304,11 +304,11 @@ rootcause-qr-inspector · 26개의 로컬 신호 및 107개의 테스트 · 카�
 
 🐧 Linux 워크스테이션용 읽기 전용 단일 스냅샷 진단 센서입니다. CPU, RAM, 루트 디스크, 보이는 프로세스 수, 네트워크 카운터를 측정하고 세 가지 규칙(cpu-pressure, memory-pressure, storage-pressure)을 평가합니다. 자신의 적용 범위를 스스로 밝히며, 검사할 수 없었던 영역을 명시합니다. 증거는 버전이 관리되는 계약을 가진 JSON입니다(schema_version 0.1). 표준 Python + Tk로 의존성 0, 네트워크 0, 권한 0. CLI와 GUI, 37개 테스트, 6개 작업 모두 통과한 CI. Apache-2.0. 🔒 백신도 EDR도 아닙니다. 지속성, 파일 무결성, 커널 영역은 탐지하지 않습니다. 알파 단계로 실제 장비에서의 검증은 아직 남아 있고, 릴리스는 프리릴리스로 공개되며, 네이티브 패키지가 없고(.deb도 AppImage도 바이너리도 없음) 산출물 서명도 없습니다.
 
-### PDF 리더 Windows Android · Project
+### PDF Reader (Windows · Android) · Project
 
-PDF Reader v0.3.3 · Android 최초의 로컬 및 읽기 전용 PDF 리더 · 연속 작업, 안전 영역, 제한된 썸네일 및 다시 열 수 있는 기록 · Android 7+, Windows 및 웹 · 계정 없음, 민감한 권한 및 원격 측정 · 서명된 APK
+PDF Reader v0.3.4 · Android 최초의 로컬 및 읽기 전용 PDF 리더 · 연속 작업, 안전 영역, 제한된 썸네일 및 다시 열 수 있는 기록 · Android 7+, Windows 및 웹 · 계정 없음, 민감한 권한 및 원격 측정 · 서명된 APK
 
-### 근본 원인 서버 · 프로젝트
+### RootCause Server · 프로젝트
 
 RootCause Server v0.2.0 — 노출된 표면, 인증 버스트, 버스트 후 액세스 허용, 중요한 파일 무결성 및 센서 침묵 등 서버와 서버 주변 네트워크를 보호하는 Rust의 제어 평면입니다. 증거와 실행서가 포함된 18가지 규칙 — 아무것도 실행하지 않습니다. 웹 종속성이 없는 로컬 콘솔
 
@@ -316,15 +316,15 @@ RootCause Server v0.2.0 — 노출된 표면, 인증 버스트, 버스트 후 �
 
 AWS Desktop Studio · 15개의 기본 통합 + 20개의 튜토리얼 · AWS CLI, Electron 및 localhost · 개발 중인 배포; 범용 액세스 없음 Windows
 
-### Ai 데이터세트 파운드리 · 프로젝트
+### AI Dataset Foundry · 프로젝트
 
 AI Dataset Foundry v0.2.0 — 사전 훈련, 미세 조정, RAG 및 평가를 위해 PDF, Word, 웹, Git, JSON 및 CSV를 감사 가능한 데이터 세트로 변환하는 로컬 우선 공장 · Windows + Android 오프라인
 
-### 근본 원인 블록체인 보안 · 프로젝트
+### RootCause Blockchain Security · 프로젝트
 
 비트코인, 이더리움 및 폴리곤에 대한 전문 감시 전용 블록체인 포렌식 및 근본 원인 분석 연구소: TX, 주소, 조정, 그래프, 타임라인 및 검증 가능한 증거가 포함된 보고서. CLI + 로컬 API, 종속성 없음, 개인 키 없음
 
-### 근본 원인 비트코인 방어 · 프로젝트
+### RootCause Bitcoin Defense · 프로젝트
 
 ₿ RootCause Bitcoin Defense v0.3.0 — 감시 전용 방어 및 UTXO 포렌식 연구소: 등록 테스트의 입력, 출력, 수수료, 변경, 출처, 거래 그래프 및 회계 조정. 의존성이 전혀 없는 로컬 앱은 절대 시드를 요구하거나 실제 자금을 사용하지 않습니다. CI에서 검증됨
 
@@ -336,7 +336,7 @@ Decentraland-social-arcade · Decentraland 기본 소셜 3D 경험 · MVP 및 �
 
 Commerce OS v0.3.0 · 6개 탭으로 안내되는 개념적 데모: 카탈로그, 재고, CRM, 주문, 모의 결제 및 추적성 · 웹, Windows 및 Android · 돈이 없거나 실제 SII
 
-### 스카프 Al Viento Cueca 앱 · 프로젝트
+### Pañuelo al Viento · Cueca App · 프로젝트
 
 바람 속의 손수건 · 10세부터 체험 가능한 쿠에카 아카데미 · 24개 반, 발자국과 거울이 있는 도장, 손수건 연구소, 가이드 시나리오 및 스킬별 진행 · Flutter 로컬 우선 · Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ YouTube 동영상, 목록 또는 전체 채널 → 타임스탬프가 있는 텍
 
 시각적 지도와 접근 가능한 오프라인 포털을 통해 6개 지역의 30개 실제 경로를 연결하는 통합 나침반. 추가 프로그램으로 간주되지 않습니다.
 
-### Universal Api Orchestrator · 프로젝트
+### Universal API Orchestrator · 프로젝트
 
 이메일, 메시징 및 협업을 연결하는 자체 호스팅 FastAPI 게이트웨이: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio 등. 13개의 서비스 및 69의 가동, 암호화된 OAuth는 승인과 idempotency를 가진 webhooks 그리고 쓰기 서명했습니다: 결코 허가하지 않는 읽기
 
@@ -370,7 +370,7 @@ Linux (Crostini)가있는 Chromebook 용 데스크톱 파일 탐색기, Windows 
 
 16개의 AWS 사례(A–P) — AWS에 배포 및 검증된 사례 P(Strands Agents), GenAI 사례 I(Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) 및 사례 O(분산 X-Ray)를 포함하여 모두 완료되었습니다. 백로그에만 사례 M(다중 지역 · 글로벌 액셀러레이터)의 2~3단계. 스택: Terraform, OIDC, S3/Amplify/CloudFront, Lambda/SAM, DynamoDB, Cognito/WAF, EventBridge/SQS/SNS, CloudWatch, ECS Fargate, EKS v1.32, FinOps. TruffleHog + 비밀 감지 + gitleaks + tfsec을 사용한 보안. 적용 범위 ~68% SAA-C03 / ~68% DVA-C02 / ~50% SOA-C02.
 
-### 마이크로시스템즈 · 생산성 제품군
+### DevTools Learning Suite
 
 진단 및 현대화를 위한 모듈형 제품군입니다. 여기에는 실제 유지 관리 시 마찰을 줄이는 것을 목표로 하는 Hub CLI, 운영 Makefile, 의사/연기 검증 및 유틸리티가 포함됩니다.
 
@@ -404,7 +404,7 @@ Linux 격리 연구소: 선언된 정책에 따라 외부 코드, 파일 및 비
 
 설명이 명확한 결제 엔지니어링 연구소: 28개 제품군, 로컬 DEMO, 상태, 원장, 조정, 보안 및 구현 가이드
 
-### Qemu Kvm Labs · 프로젝트
+### QEMU/KVM Labs · 프로젝트
 
 qemu-kvm-labs · 12개의 실제 가상화 연구소 · QEMU, KVM, libvirt, cloud-init 및 vm-manager · Linux + WSL2
 
@@ -456,7 +456,7 @@ Neural Network Training Labs v1.0 · 31개 경로(25개 연구소 + 6개 전문 
 
 멀티 클라우드 엔지니어링 프로그램 v2.2.0 · 24개 부분으로 구성된 288개 수업 · 1,288시간 · 스페인어로 제공되는 가장 완벽한 멀티 클라우드 엔지니어링 프로그램: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps 및 시스템 아키텍처 · 1,220페이지의 PDF 매뉴얼, JSON 증거가 포함된 288개의 결정적 랩, 인증서가 포함된 CLI 및 PWA 포털.
 
-### 금융 및 은행 발전 프로그램 · 프로젝트
+### Finance and Banking Evolution Program · 프로젝트
 
 23개 부분으로 구성된 356개 클래스의 공개 프로그램 · 534시간 · 백분율 계산부터 디지털 은행 구축 및 방어까지: 금융 수학, IFRS 회계, 신용, 위험, 바젤 III, 규정 준수, 공개 금융, 국경 간 결제, DLT, 스테이블 코인, 토큰화 및 MiCA · 각 클래스마다 26개 사례 및 검증 가능한 공식 소스
 
@@ -474,7 +474,7 @@ Neural Network Training Labs v1.0 · 31개 경로(25개 연구소 + 6개 전문 
 
 ### 인공지능 진화 프로그램 · 프로젝트
 
-AI Evolution Program v0.17.0 · 전체 자료가 포함된 15개 부분으로 구성된 180개 클래스 · 연습 및 솔루션이 포함된 540개의 노트북 · 부분당 PDF + 전체 프로그램(~1,100페이지) · 스페인어로 된 AI의 진화: 기호, ML, 딥 러닝, LLM, RAG, 에이전트, MLOps, 보안 및 경계
+AI Evolution Program v0.19.0 · 전체 자료가 포함된 15개 부분으로 구성된 180개 클래스 · 연습 및 솔루션이 포함된 540개의 노트북 · 부분당 PDF + 전체 프로그램(~1,100페이지) · 스페인어로 된 AI의 진화: 기호, ML, 딥 러닝, LLM, RAG, 에이전트, MLOps, 보안 및 경계
 
 ### 다중언어 프로그래밍 연구실 · 프로젝트
 
@@ -504,7 +504,7 @@ Blockchain Learning Path v0.17.1 · 스페인어 프로그램 : 66 레슨, 91 �
 
 스페인어로 된 종합 건축 환경 프로그램: 시운전부터 수명 종료까지 68개 부분으로 구성된 680개 수업. 역사, 프로젝트, 도시, 시스템, 건설, 관리, 운영 및 재활 · 8개 워크숍(48개 세션) · 12개 경로 · 클래스당 추적 가능한 소스.
 
-### 심리 측정 및 평가 프로그램 · 프로젝트
+### Psychometrics and Assessment Program · 프로젝트
 
 심리 측정 및 평가 프로그램 · 5개 도구 · 344개 항목 · 81개 척도 · 감사 가능한 채점 · 커리큘럼: 40개 수업(5개 작성) · 추적 가능한 라이선스 · Python 3.11–3.13 · 57개 테스트
 
@@ -532,7 +532,7 @@ Blockchain Learning Path v0.17.1 · 스페인어 프로그램 : 66 레슨, 91 �
 
 ### 바이올린 모험 · 프로젝트
 
-바이올린과 함께하는 나의 모험 · 10세부터 바이올린을 배우기 위한 교육용 앱 · 6개의 세계에서 24개의 레슨, 반음계 튜너, 메트로놈 및 안내 연습 · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS 및 PWA · 광고 없음, 계정 없음, 오프라인 · v1.0.0, 릴리스에 서명된 설치 프로그램
+바이올린과 함께하는 나의 모험 · 10세부터 바이올린을 배우기 위한 교육용 앱 · 6개의 세계에서 24개의 레슨, 반음계 튜너, 메트로놈 및 안내 연습 · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS 및 PWA · 광고 없음, 계정 없음, 오프라인 · v1.3.0, 릴리스에 서명된 설치 프로그램
 
 ⚡ 이 포트폴리오의 여러 프로젝트는 AI 지원 흐름(Claude Code · ChatGPT Plus · Antigravity)과 자체 기술 검증 및 아키텍처 방향이 결합되어 개발되었습니다.
 

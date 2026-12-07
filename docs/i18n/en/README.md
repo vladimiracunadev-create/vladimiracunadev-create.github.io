@@ -86,7 +86,7 @@ concurrent fronts attended in certain periods
 
 <!-- portfolio-section:evolucion -->
 
-Industrial standards applied across the entire verifiable ecosystem: 14 AWS cases, 25 operational LangGraph backends (100% coverage), 12 Docker labs, 13 microsystems and 60 operational cases in Problem Driven Systems Lab (12 × 5 stacks) — all with observability, hardening and reproducibility.
+Industrial standards applied across the entire verifiable ecosystem: 14 AWS cases, 25 operational LangGraph backends (100% coverage), 12 Docker labs, 13 microapps and 60 operational cases in Problem Driven Systems Lab (12 × 5 stacks) — all with observability, hardening and reproducibility.
 
 ### 📈 Industrial Observability
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot and Problem-Driven (ports 9091 /
 
 ### 🛡️ Security Harding
 
-8-layer audit in LangGraph (non-root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Trojan Source, pip-compile, Dependabot). Microsistemas v4.0.0: 3-phase Hardening + SBOM per release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets across AWS projects.
+8-layer audit in LangGraph (non-root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Trojan Source, pip-compile, Dependabot). DevTools Learning Suite v4.0.0: 3-phase Hardening + SBOM per release. Trivy in Social Bot v4.3. TruffleHog + detect-secrets across AWS projects.
 
 ### ♻️ Resilience & Continuity
 
@@ -152,7 +152,7 @@ Desktop launcher for local IA. Orquesta 5 tools: Qwen3-TTS, whisper.cpp, FaceFus
 
 Docker / Compose in multiple stacks (PHP, Node.js, Python, BD, DevOps). Hub CLI multi-OS and Windows Installer signed, doctor / smoke tests.
 
-### Microsystems · Productivity Suite
+### DevTools Learning Suite
 
 13 self-contained web microapps for recurring tasks: development, maintenance, diagnosis and legacy modernization. 195 katas across 67 technologies. 3-phase Hardening + SBOM per release.
 
@@ -244,7 +244,7 @@ Cyber Security Forensic Software for Windows 10 / 11 written in Rust: detects ab
 
 Forensic diagnostic sensor for Android and iOS built in Flutter (native collectors Kotlin / Swift). Local rule engine that detects abnormal memory, storage, battery and permissions surface distortions, with a severity light, record up to 500 catches, active stalkerware detection and forensic evidence in JSON and PDF (5 languages). APK v0.8.0 signed in Releases. Without INTERNET permission: zero telemetry, verified in each building.
 
-### Rotcause Web Inspector · Project
+### RootCause Web Inspector · Project
 
 RootCause Web Inspector v0.2.0 - Forensic sensor of the browser surface: cookies, mail sessions, extensions, downloads and site permissions. Local panel in 127.0.0.1, extension MV3, CERO dependencies and zero telemetry verified in CI. Brother of the Windows (Rust) and Mobile editions (Flutter)
 
@@ -276,15 +276,15 @@ My Adventure with Guitar · Educational App to learn guitar from 10 years old ·
 
 agentic-plugins-toolkit · 6 agentic plugins for Claude Code, OpenAI / Codex, Copilot, Gemini and MCP · repository-engineering · legacy-modernization · learning-program-studio · production -evolution · portfolio-governance · rootcause-response · 69 views generated without drift · Zero-deps
 
-### Operational Ai Agents · Project
+### Operational AI Agents · Project
 
 operational-ai-agents · 31 operational agents for Claude Code or human execution: 21 for engineering, training, publishing, security, content, data and employment + 10 read-only financial control agents · Contract + human gates + verifiable evidence · 93 deterministic evals · Zero-deps · Cross-platform
 
 ### Chilean Operational Company · Project
 
-v1.5.0 · Create, operate and control a Chilean company over time: constitution with evidence, capital and CPT, municipal patent with its legal base, VAT / PPM, F29, annual unchangeable closure and audit. Guide, manual and glossary within the Android, Windows and browser app. Rules with official source.
+v1.8.0 · Create, operate and control a Chilean company over time: constitution with evidence, capital and CPT, municipal patent with its legal base, VAT / PPM, F29, annual unchangeable closure and audit. Guide, manual and glossary within the Android, Windows and browser app. Rules with official source.
 
-### Rotcause Macos Inspector · Project
+### RootCause macOS Inspector · Project
 
 RotCause macOS Inspector v0.1.0 - forensic cyber security sensor for macOS (Rust): persistence launchd, Gatekeeper, SIP, FileVault, XProtect, TCC permissions, processes with signature and network neighbors. Compare each surface with a well-known state and explain what changed, with evidence. Telemetry: zero. Windows brother, Web and Mobile
 
@@ -292,7 +292,7 @@ RotCause macOS Inspector v0.1.0 - forensic cyber security sensor for macOS (Rust
 
 codex-skills-toolkit · 19 Agent Skills for Codex · security and supply chain · preflight and functional flows · resilience and state · evidence of release · Python-first · pnpm · Cross-platform
 
-### Rotcause Qr Inspector · Project
+### RootCause QR Inspector · Project
 
 rootcause-qr-inspector · 26 local signals and 107 tests · camera, images and PDF · written evidence · Flutter / Dart · local-first and zero telemetry · APK Android v0.1.4 published
 
@@ -304,27 +304,27 @@ rootcause-qr-inspector · 26 local signals and 107 tests · camera, images and P
 
 🐧 Read-only, point-in-time diagnostic sensor for a Linux workstation: it measures CPU, RAM, root disk, the count of visible processes and network counters, and evaluates three rules — cpu-pressure, memory-pressure and storage-pressure. It states its own coverage: it says which surfaces it could NOT inspect. JSON evidence with a versioned contract (schema_version 0.1). Standard Python + Tk: zero dependencies, zero network, zero privileges. CLI + GUI, 37 tests and CI green across 6 jobs. Apache-2.0. 🔒 Not an antivirus and not an EDR: it does not detect persistence, file integrity or the kernel surface. Alpha status — validation on physical machines still pending, releases published as prereleases, no native packages (no .deb, no AppImage, no binary) and no artifact signing.
 
-### Pdf Reader Windows Android · Project
+### PDF Reader (Windows · Android) · Project
 
-PDF Reader v0.3.3 · PDF reader Android-first local and read only · continuous actions, secure areas, thumbnails and reabreable history · Android 7 +, Windows and Web · zero accounts, sensitive permissions and telemetry · APK signed
+PDF Reader v0.3.4 · PDF reader Android-first local and read only · continuous actions, secure areas, thumbnails and reabreable history · Android 7 +, Windows and Web · zero accounts, sensitive permissions and telemetry · APK signed
 
-### Rotcause Server · Project
+### RootCause Server · Project
 
 RootCause Server v0.2.0 - Rust control plane that defends servers and the surrounding network: exposed surface, authentication bursts, access granted after the blast, critical file integrity and sensor silence. 18 rules with evidence and runbook - never executes anything. Local console without web dependencies
 
-### Aws Desktop Studio · Project
+### AWS Desktop Studio · Project
 
 AWS Desktop Studio · 15 inventory integrations + 20 tutorials · AWS CLI, Electron and localhost · Development implementation; non-universal access · Windows
 
-### Ai Dataset Foundry · Project
+### AI Dataset Foundry · Project
 
 AI Dataset Foundry v0.2.0 - local factory -first to convert PDF, Word, web, Git, JSON and CSV into auditable data for pretraining, fine-tuning, RAG and evaluation · Windows + Android offline
 
-### Rotcause Blockchain Security · Project
+### RootCause Blockchain Security · Project
 
 Professional watch-only laboratory of lockchain forensics and root cause analysis for Bitcoin, Etheum and Polygon: TX, addresses, reconciliation, graphs, timelines and reports with verifiable evidence. CLI + local API, zero dependencies, never private keys
 
-### Rotcause Bitcoin Defense · Project
+### RootCause Bitcoin Defense · Project
 
 ₿ RootCause Bitcoin Defense v0.3.0 - watch-only defense and forensic laboratory UTXO: inputs, outputs, fees, change, provenance, transaction graph and accounting reconciliation in regtest. Local app, zero dependencies, never ask for seeds or use real funds.
 
@@ -336,7 +336,7 @@ social-arcade · Social 3D experience native to Decentraland · 1 MVP and multig
 
 Commerce OS v0.3.0 · conceptual demo guided in 6 tabs: catalogue, stock, CRM, orders, mock payments and traceability · Web, Windows and Android · No money or real SII
 
-### The Cueca App Wind Flyer · Project
+### Pañuelo al Viento · Cueca App · Project
 
 Wind Dangle · Interactive Academy of Cueca from 10 years old · 24 classes, Dojo with prints and mirror, Dangle Lab, Scenario guided and skill progress · LocalFlutter -first · Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ A video, list or a YouTube COMPLETE CANAL → text with time marks. Whisper 100%
 
 Federal compass that connects 30 real tours in 6 areas with visual maps and an accessible offline portal; it is not counted as an additional program.
 
-### Universal Api Orchestrator · Project
+### Universal API Orchestrator · Project
 
 Self-hosted FastAPI gateway to connect email, messaging and collaboration: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio and more. 13 services and 69 operations, encrypted OAuth, signed webhooks and writes with approval and idempotency: reading never authorizes sending
 
@@ -370,7 +370,7 @@ Stack laboratories with "up at 60s" focus. Includes local dashboard, Compose, re
 
 16 AWS (A-P) cases - all completed, including the P (Strands Agents) case deployed and validated in AWS, the GenAI case I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) and the O case (X-Ray distributed); backlog only the 2-3 Fases of the M case (Multi- Region Global Accelerator). Stack: Terraform, OIDC, S3 / Amplify / CloudFront, Lambda / SAM, Dynamidt / Cfidt, EfS, EfS / Cdddd., EfS, Ef.
 
-### Microsystems · Productivity Suite
+### DevTools Learning Suite
 
 Modular suite for diagnosis and modernization. Includes Hub CLI, Operational Makefile, Doctor / Smoke Validation and utilities aimed at reducing friction in real maintenance.
 
@@ -404,7 +404,7 @@ Linux isolation laboratory: runs code, files and business models of others under
 
 Self-explanatory laboratory of payment engineering: 28 families, local DEMO, states, ledger, conciliation, security and implementation guides
 
-### Qemu Kvm Labs · Project
+### QEMU/KVM Labs · Project
 
 qemu-kvm-labs · 12 real virtualization labs · QEMU, KVM, libvirt, cloud-init and vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ Open database engineering program · 74 classes in 15 parts · 230 h · From con
 
 Comparative class laboratory: the same executable contract, without adapters, against Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte and more. 149 classes in 12 parts (70 built, 397 cases verified in CI) · 210 sources with ISBN / DOI · security, data, interface
 
-### Applied Data Analysis And Assessment Lab · Project
+### Applied Data Analysis and Assessment Lab · Project
 
 Applied analysis lab: 14 notebooks and 20 DTPM problems with Pandas, Polars, R, SQL and Excel; charts, cross-validation and explicit limits
 
@@ -456,7 +456,7 @@ The most complete cybersecurity program in Spanish — 381 classes across 22 par
 
 MultiCloud Engineering Program v2.2.0 · 288 classes in 24 parts · 1.288 hours · The most complete multi-cloud engineering program in Spanish: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps and system architecture · 1,220-page PDF Manual, 288 tabs determinist with JSON, CLI evidence with certificate and PWA portal.
 
-### Finance And Banking Evolution Program · Project
+### Finance and Banking Evolution Program · Project
 
 Open program of 356 classes in 23 parts · 534 h · To calculate a percentage to build and defend a digital bank: financial mathematics, IFRS accounting, credit, risks, Basel III, compliance, open finance, cross-border payments, DLT, stablecoins, tokenization and MICA · 26 cases and official sources verifiable in each class
 
@@ -474,7 +474,7 @@ Open executive program of 288 classes in 24 parts · 720 h · To assume your fir
 
 ### Artificial Intelligence Evolution Program · Project
 
-AI Evolution Program v0.17.0 · 180 classes in 15 parts with complete matter · 540 notebooks with exercises and solutions · PDFs by part + full program (~ 1.100 pages) · The evolution of the IA in Spanish: symbolic, ML, deep learning, LLMs, RAG, agents, MLOps, security and border
+AI Evolution Program v0.19.0 · 180 classes in 15 parts with complete matter · 540 notebooks with exercises and solutions · PDFs by part + full program (~ 1.100 pages) · The evolution of the IA in Spanish: symbolic, ML, deep learning, LLMs, RAG, agents, MLOps, security and border
 
 ### Polyglot Programming Labs · Project
 
@@ -504,7 +504,7 @@ Open Chilean school curriculum: 15,795 lessons, 4,156 integrations and 4,152 off
 
 The comprehensive programme of the Spanish-based environment: 680 classes in 68 parts, from the commission to the end of life; history, project, city, systems, construction, management, operation and rehabilitation · 8 workshops (48 sessions) · 12 routes · tractable sources per class.
 
-### Psychometrics And Assessment Program · Project
+### Psychometrics and Assessment Program · Project
 
 Psychometrics and assessments program · 5 instruments · 344 items · 81 scales · audible scaring · curriculum: 40 classes (5 written) · Traceable licenses · Python 3.11-3.13 · 57 tests
 
@@ -532,7 +532,7 @@ Evolutionary and reproducible scientific platform for molecular and genomic gene
 
 ### Violin Adventure · Project
 
-My Adventure with the Violin · Educational App to learn violin from the age of 10 · 24 lessons on 6 worlds, chromatic tuner, metronome and guided practice · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS and PWA · No advertising, no accounts, offline · v1.0.0, installers signed in Releases
+My Adventure with the Violin · Educational App to learn violin from the age of 10 · 24 lessons on 6 worlds, chromatic tuner, metronome and guided practice · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS and PWA · No advertising, no accounts, offline · v1.3.0, installers signed in Releases
 
 ⚡ Several projects of this portfolio were developed with the flow assisted by IA (Claude Code · ChatGPT Plus · Antigravity) combined with technical validation and architectural direction.
 

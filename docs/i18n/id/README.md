@@ -152,7 +152,7 @@ Peluncur desktop untuk IA lokal. Orquesta 5 alat: Qwen3-TTS, whisper.cpp, FaceFa
 
 Docker / Compose dalam multiple stacks (PHP, Node.js, Python, BD, DevOps). Hub CLI multi- OS dan Windows Installer ditandatangani, test dokter / asap.
 
-### Mikroskop
+### DevTools Learning Suite
 
 13 mikroaplikasi web yang berisi sendiri untuk tugas-tugas yang berulang: pengembangan, pemeliharaan, diagnosis dan modernisasi sistem warisan. 195 katas dalam 67 teknologi.
 
@@ -244,7 +244,7 @@ Perangkat lunak Forensik Cyber Security for Windows 10 / 11 ditulis dalam Rust: 
 
 Sensor diagnostik forensik untuk Android dan iOS yang dibangun dalam Flutter (kolektor asli Kotlin / Swift). Mesin aturan lokal yang mendeteksi memori yang tidak normal, penyimpanan, baterai dan distorsi permukaan perizinan, dengan lampu secercah, merekam hingga 500 tangkapan, deteksi stalkerware aktif dan bukti forensik di JSON dan PDF (5 bahasa). APK v0.8.0 ditandatangani dalam Pelepasan. Tanpa izin INTERNET: zero telemetri, diverifikasi di setiap bangunan.
 
-### Projek Pemasyarakatan Web
+### RootCause Web Inspector · Project
 
 RootCause Web Inspector v0.2.0 - sensor forensik dari permukaan browser: cookies, sesi surat, ekstensi, download dan situs perizinan. Panel lokal di 127.0.0.1, ekstensi MV3, CIERO ketergantungan dan nol telemetri diverifikasi dalam CI. Saudara Windows (Rust) dan Edisi Mobile (Flutter)
 
@@ -276,7 +276,7 @@ Petualangan saya dengan Guitar: App pendidikan untuk belajar gitar dari 10 tahun
 
 Plugin agentic- plugins - peralatan yang dimodernisasi 6 plugin agentic untuk Claude Codex, Kopilot, Kopilot, Gemini dan MCP
 
-### Operasional Agen Ai
+### Operational AI Agents · Project
 
 data dan pekerjaan + 10 baca-saja agen kontrol keuangan operasi-ai- agen operasional 31 agen untuk eksekusi Claude Kode atau manusia: 21 untuk teknik, pelatihan, penerbitan, keamanan, konten, Platform Cross-
 
@@ -284,7 +284,7 @@ data dan pekerjaan + 10 baca-saja agen kontrol keuangan operasi-ai- agen operasi
 
 v1.5,0 (* 1) (1))) Jalankan dan kontrol perusahaan Chili dari waktu ke waktu: konstitusi dengan bukti, modal dan CPT, paten kota dengan basis hukum, VAT / PPM, F29, penutupan dan audit tahunan yang tak berubah. Panduan, manual dan glossary dalam aplikasi Android, Windows dan browser. Aturan dengan sumber resmi.
 
-### Operasi Operasi Rocause
+### RootCause macOS Inspector · Project
 
 RotCause Macut Inspector v0.1.0 - forensik keamanan cyber sensor untuk mapos (Rust): keselarasan launchd, Gatekeeper, SIP, FiP, FileVault, XProtect, TCC perizinan, proses dengan tanda tangan dan jaringan tetangga. Bandingkan setiap permukaan dengan keadaan yang baik dan jelaskan apa yang berubah, dengan bukti. Telemetry: nol. Windows brother, Web and Mobile.
 
@@ -292,7 +292,7 @@ RotCause Macut Inspector v0.1.0 - forensik keamanan cyber sensor untuk mapos (Ru
 
 codex-skills-toolkit = 19 Agent Skills for Codex = Codex = = Pengamanan dan rantai pasokan = = aliran fungsional dan ketahanan dan negara = Bukti pembebasan = = Pythnpm = = First = = Platform Perbaikan
 
-### Putar Inspektur Qr
+### RootCause QR Inspector · Project
 
 rootcally-qr-exspector
 
@@ -304,27 +304,27 @@ rootcally-qr-exspector
 
 🐧 Sensor diagnostik stasiun kerja Linux, hanya-baca dan berupa potret sesaat: mengukur CPU, RAM, disk root, jumlah proses yang terlihat, dan penghitung jaringan, serta menilai tiga aturan — cpu-pressure, memory-pressure, dan storage-pressure. Ia menyatakan cakupannya sendiri: menyebut permukaan mana yang TIDAK dapat diperiksa. Bukti JSON dengan kontrak berversi (schema_version 0.1). Python standar + Tk: nol dependensi, nol jaringan, nol hak istimewa. CLI + GUI, 37 pengujian, dan CI hijau pada 6 job. Apache-2.0. 🔒 Bukan antivirus dan bukan EDR: tidak mendeteksi persistensi, integritas berkas, maupun permukaan kernel. Status alfa — validasi pada mesin fisik masih tertunda, rilis diterbitkan sebagai prerelease, tanpa paket native (tanpa .deb, tanpa AppImage, tanpa biner) dan tanpa penandatanganan artefak.
 
-### Pdf Reader Windows Android
+### PDF Reader (Windows · Android) · Android)
 
-PDF Reader v0.3.3 Pembaca Android- pertama lokal dan hanya membaca
+PDF Reader v0.3.4 Pembaca Android- pertama lokal dan hanya membaca
 
-### Projek Rocause
+### RootCause Server · Project
 
 RootCause Server v0.2.0 - Rust kontrol pesawat yang mempertahankan server dan jaringan sekitarnya: terekspos permukaan, semburan otentikasi, akses diberikan setelah ledakan, integritas berkas kritis dan sensor keheningan. 18 aturan dengan bukti dan buku-buku panduan - tidak pernah mengeksekusi apa-apa. Konsol lokal tanpa ketergantungan web
 
-### Menawarkan Desktop Studio
+### AWS Desktop Studio · Project
 
 AWS Desktop Studio 15 inventaris integrations + 20 tutorial
 
-### Pembuangan Data Ai
+### AI Dataset Foundry · Project
 
 AI Dataset Found v0.2.0 - pabrik lokal -first to convert PDF, Word, We, Git, JSON dan CSV into audable data for pretraining, fine- tuning, RAG + Android offline
 
-### Rocause Keamanan Blockchain
+### RootCause Blockchain Security · Project
 
 Hanya laboratorium forensik lockchain dan analisis akar untuk Bitcoin, Etheum dan Polygon: TX, alamat, rekonsiliasi, grafik, jadwal dan laporan dengan bukti yang dapat diverifikasi. CLI + lokal API, nol ketergantungan, tidak pernah privasi
 
-### Rotcause Bitcoin Pertahanan
+### RootCause Bitcoin Defense · Project
 
 ₿ Pembelaan saham Bitcoin v0.3.0 - hanya bertahan dan laboratorium forensik UTXO: masukan, output, biaya, perubahan, provenance, grafik transaksi dan rekonsiliasi akuntansi. Aplikasi lokal, nol ketergantungan, tidak pernah meminta benih atau menggunakan dana nyata.
 
@@ -336,7 +336,7 @@ Arcade sosial 3D pengalaman asli untuk Decentraland
 
 Commerce OS v0.3.0
 
-### Filir Angin Cueca
+### Pañuelo al Viento · Cueca App · Project
 
 Dangle Angin Akademi Cueca Interaktif dari 10 tahun
 
@@ -348,7 +348,7 @@ Video, daftar, atau YouTube COMPLETE CLAL dengan tanda waktu. Berbisik 100% loka
 
 Kompas Federal yang menghubungkan 30 tur nyata di 6 area dengan peta visual dan portal offline yang dapat diakses; tidak dihitung sebagai program tambahan.
 
-### Proyek Orchestrator Api Universal
+### Universal API Orchestrator · Project
 
 Self- yang diselenggarakan gerbang FastAPI untuk menghubungkan email, pesan dan kolaborasi: Gmail, Outlook, WhatsApp, Telegram, Slack, Teams, Discord, Twilio dan lagi. 13 layanan dan 69 operasi, dienkripsi OAuth, ditandatangani webhooks dan menulis dengan persetujuan dan idempotensi: membaca tidak pernah otorisasi mengirim
 
@@ -370,7 +370,7 @@ Laboratorium stack dengan fokus "up at 60s". termasuk dashboard lokal, Compose, 
 
 Kasus 16 AWS (AWS) - semuanya selesai, termasuk P (Strands Agents) kasus yang disebar dan disahkan dalam AWS, kasus GenAI I (Bedrock + Fiku 4.5 + Lambda + xray- sdik); kasus tersebut didistribusikan oleh X-Ray, hanya 2-3 Faces dari kasus M (Multi- Restration Global Ascense).
 
-### Mikroskop
+### DevTools Learning Suite
 
 Modular suite untuk diagnosis dan modernisasi, termasuk Hub CRI, Operasional Makefile, Dokter / Smoke Validasi dan utilitas ditujukan untuk mengurangi gesekan dalam pemeliharaan nyata.
 
@@ -404,7 +404,7 @@ Laboratorium isolasi Linux: menjalankan kode, berkas, dan model bisnis orang lai
 
 Lab yang menjelaskan tentang teknik pembayaran: 28 keluarga, DEMO lokal, negara bagian, buku besar, konsiliasi, keamanan dan pemandu implementasi
 
-### Lab Qemu Kvm
+### QEMU/KVM Labs · Project
 
 qemu- kvm-lab-lab: 12 laboratorium virtualisasi nyata
 
@@ -416,7 +416,7 @@ Programa abierto de ingeniería de bases de datos · 74 clases en 15 partes · 2
 
 Laboratorium kelas komparatif: kontrak executable yang sama, tanpa adaptor, Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, Reavel, Vue, Svote dan yang lainnya. 149 kelas di 12 bagian (70 dibangun, 397 kasus yang diverifikasi dalam CI)
 
-### Analisis Data Terapan Dan Lab Assembly
+### Applied Data Analysis and Assessment Lab · Project
 
 Lab analisis terapan: 14 buku catatan dan 20 masalah DTPM dengan Panpas, Polars, R, SQL dan Excel; grafik, cross- validasi dan batas eksplisit
 
@@ -456,7 +456,7 @@ Program keamanan cyber yang paling lengkap di Spanyol - 381 kelas dalam 22 bagia
 
 Program MultiCloud Engineering v2.2.0 kelas Terraform, SRE, FinOps dan Sistem Artificial PDF Manual, AWS, Azure, GCP, Kubernetes, Terraform, Food dan System Manual, 220 halaman PDF, 288 tab determinist dengan JSON, CLI bukti dengan sertifikat dan Portal PWA.
 
-### Finance And Banking Evolution Program
+### Finance and Banking Evolution Program · Project
 
 Program terbuka 356 kelas di 23 bagian. Untuk menghitung persentase untuk membangun dan mempertahankan bank digital: matematika finansial, akuntansi IFRS, kredit, risiko, Basel III, kepatuhan, keuangan terbuka, pembayaran perbatasan, DLT, stalecoin, tokuisasi dan MICA
 
@@ -474,7 +474,7 @@ Program eksekutif terbuka 288 kelas dalam 24 bagian untuk menganggap hasil perta
 
 ### Program Evolution Kecerdasan Buatan
 
-Program Evolution AI V0.17.0 kelas 15 bagian dengan materi lengkap: 540 notebook dengan latihan dan solusi
+Program Evolution AI V0.19.0 kelas 15 bagian dengan materi lengkap: 540 notebook dengan latihan dan solusi
 
 ### Proyek Pemrograman Polyglot
 
@@ -504,7 +504,7 @@ Buka kurikulum sekolah Chili: 15,795 pelajaran, 4.156 integrations dan 4,152 tuj
 
 Program komprehensif dari lingkungan yang berbasis di Spanyol: 680 kelas di 68 bagian, dari komisi sampai akhir kehidupan; sejarah, proyek, sistem, konstruksi, operasi dan rehabilitasi (48 sesi) 12 rute yang dapat digulingkan setiap kelas.
 
-### Psychometrics Dan Assembly Program
+### Psychometrics and Assessment Program · Project
 
 Psychometrics dan program penilaian
 

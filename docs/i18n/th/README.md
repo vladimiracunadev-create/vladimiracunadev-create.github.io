@@ -94,7 +94,7 @@
 
 ### 🛡️ การ ผนึก ความ มั่นคง
 
-8- รุ่นตรวจสอบในแลงโกฟ (Non- root, 127.0.1 เกรยป์ `fail-build` , Nginx TLS, ตรวจพบความลับ, Septegraphy sources, Pip-compile, Monthabot). Microsistemas v4.0: 3face Hardening + SBOM per open. Trufflehog + ตรวจพบความลับในโครงการ AWS
+8- รุ่นตรวจสอบในแลงโกฟ (Non- root, 127.0.1 เกรยป์ `fail-build` , Nginx TLS, ตรวจพบความลับ, Septegraphy sources, Pip-compile, Monthabot). DevTools Learning Suite v4.0: 3face Hardening + SBOM per open. Trufflehog + ตรวจพบความลับในโครงการ AWS
 
 ### ♻️ ความไม่ต่อเนื่องและความต่อเนื่อง
 
@@ -152,7 +152,7 @@ Orqueer ท้องถิ่นของการกระทําที่ม
 
 Doper / Compost in หลายกอง (PHIP, Node.js, Python, BD, Devops). ฮับเบิลซีโอเอสและวินโดวส์เซ็น, Doctopicer, Profile / Scheptember.
 
-### ไมโครระบบ supeructivity superetle
+### DevTools Learning Suite
 
 13 เว็บไซต์ที่ประกอบตัวเอง ไมโครแอปสําหรับงานซ้ํา: การพัฒนา, รักษา, วินิจฉัย และปรับปรุงระบบมรดก . 195 คาตาส ใน 67 เทคโนโลยี การทํางานหนัก 3 ระยะ + SBM เพื่อปลดปล่อย
 
@@ -244,7 +244,7 @@ Russt-site, ค่าใช้จ่าย, ProfilePOINT / Rollback, 850 กา�
 
 CSCII เซ็นเซอร์สําหรับแอนดรอยด์และไอโอเอสที่สร้างขึ้นในฟลอเรนซ์ (นักสะสมที่เชี่ยวชาญ Kotlin / Splick) เครื่องควบคุมการปกครองท้องถิ่นที่ตรวจจับหน่วยความจําผิดปกติ, จัดเก็บ, แบตเตอรี่และสิทธิ์ที่บิดเบือนด้วยไฟแรงสูง บันทึกถึง 500 เทคชัน, การตรวจจับอุปกรณ์ติดตาม และหลักฐานพิสูจน์หลักฐานใน Json และ PDF (5 ภาษา). APK VI.0. ลงนามใน Freekn. โดยไม่ต้องขออนุญาตโดย internet: 0 Teather Telecate, ตรวจสอบในอาคารแต่ละหลัง
 
-### Root เพราะ Internect orter โครงการ Webctor
+### RootCause Web Inspector · Project
 
 Rootten Creet Internations v. 02. 0 - เซ็นเซอร์พิสูจน์หลักฐานของพื้นผิวของเบราว์เซอร์: คุกกี้, เซสชัน, นามสกุล, ดาวน์โหลดและใช้เว็บไซต์ แผงวงจรภายใน 127.0.0.1 ส่วนขยาย MV3 CERO Linemetry และศูนย์ sercycycycycy ใน CI. น้องชายของวินโดวส์ (อังกฤษ) และรุ่นโมบิล (Flut)
 
@@ -276,7 +276,7 @@ Mi Aventura con la Guitarra · App educativa para aprender guitarra desde los 10
 
 Partic-titchit softwares for Perfics, OpenAI/โคเด็กซ์, Codio, German, GEMII และ MCP วิศวกรรมการเก็บทรัพย์สิน เป็นมรดกของ สืบค้นข้อมูล สืบค้นข้อมูล STR-SGGGGGGE-SUDDDE – Evolution search-Grofiles-Grofileese rofile-Root-Reports 69 ditions imations (in อังกฤษ) โดยไม่ได้ผลิตโดย Seroidd-depassing Authorations-de-depassiptops (in)
 
-### ปฏิบัติการ Ai Agents โปรเจกต์
+### Operational AI Agents · Project
 
 ข้อมูลและงาน + 10 ตัวแทนควบคุมการเงินเท่านั้นที่อ่านได้เท่านั้น มาตรา + ประตูมนุษย์ + หลักฐานที่ยืนยันได้ที่ 93 การประเมินผล Action-ai-Agents as 31 ตัวแทนปฏิบัติการสําหรับ Claude Code หรือการประหารชีวิตมนุษย์ : 21 สําหรับวิศวกรรม, การฝึก, การตีพิมพ์, การรักษาความปลอดภัย, เนื้อหา แบบตัดขวาง
 
@@ -284,7 +284,7 @@ Partic-titchit softwares for Perfics, OpenAI/โคเด็กซ์, Codio, Ge
 
 v1.5. 0 ก่อตั้ง, ดําเนินการทํางานและควบคุมบริษัทชิลีแทนเวลา: รัฐธรรมนูญด้วยหลักฐาน, กรมธรรม์, และ กรมอําเภอ, สิทธิบัตรเทศบาลที่มีฐานตามกฎหมาย, VAT / PMP, F29, การปิดและตรวจสอบประจําปี กํากับคู่มือ, คู่มือและมรกตภายในแอนโดว์ส, วินโดวส์ และเว็บ
 
-### รอตเพราะ เม็คอส ผู้ตรวจการโครงการ
+### RootCause macOS Inspector · Project
 
 Rot Prot Profile spector v.0.0. - ตรวจหาเซ็นเซอร์ความปลอดภัยทางไซเบอร์สําหรับ MacOS (Rast) ต่อเนื่องเปิดตัว, About, SIP, fileVlod, XCL, excognment, โพรเซสที่มีลายเซ็นและเครือข่าย เปรียบเทียบพื้นผิวแต่ละพื้นผิวกับสถานะที่รู้จักกันดี และอธิบายสิ่งที่เปลี่ยนไปด้วยหลักฐาน เทเลมีต: 0 Do not translate the keyword between brackets (in อังกฤษ).
 
@@ -292,7 +292,7 @@ Rot Prot Profile spector v.0.0. - ตรวจหาเซ็นเซอร์�
 
 โคเด็กซ์-สโคววิต-บาทคิต เอเย่นต์ ความสามารถของโคเด็กซ์ ความปลอดภัยของโคเด็กซ์ และห่วงโซ่อุปทาน พรีไฟต์ และการทํางานที่ไหลอยู่ ในสภาพความยืดหยุ่นและหลักฐานของรัฐที่ปล่อย entyon-Tird ppm Cross-platiform
 
-### รอตเพราะ Qr Internation โปรเจกต์
+### RootCause QR Inspector · Project
 
 รากศัพท์ของกล้องที่ส่งเข้าทางช่อง 26 และทดสอบกล้องในท้องถิ่น 107 ตัว ภาพและ PDF ESC '" เขียนหลักฐานว่า "Hluter" / Dart at local-detry ATH Tembery Tembery Tember Telek AppK Android v.4. ตีพิมพ์เมื่อ 20 พฤษภาคม พ.ศ.
 
@@ -304,27 +304,27 @@ Rot Prot Profile spector v.0.0. - ตรวจหาเซ็นเซอร์�
 
 🐧 เซ็นเซอร์วินิจฉัยเครื่องเวิร์กสเตชัน Linux แบบอ่านอย่างเดียวและเก็บภาพ ณ ช่วงเวลาหนึ่ง: วัด CPU, RAM, ดิสก์ราก, จำนวนโพรเซสที่มองเห็น และตัวนับเครือข่าย แล้วประเมินกฎสามข้อ — cpu-pressure, memory-pressure และ storage-pressure มันประกาศขอบเขตของตัวเอง โดยบอกว่าพื้นผิวใดที่ตรวจสอบไม่ได้ หลักฐานเป็น JSON พร้อมสัญญาที่มีเวอร์ชัน (schema_version 0.1) ใช้ Python มาตรฐาน + Tk: ไม่มีดีเพนเดนซี ไม่มีเครือข่าย ไม่ต้องสิทธิพิเศษ มีทั้ง CLI และ GUI, 37 การทดสอบ และ CI ผ่านครบ 6 job. Apache-2.0. 🔒 ไม่ใช่แอนตีไวรัสและไม่ใช่ EDR: ไม่ตรวจจับการฝังตัว ความสมบูรณ์ของไฟล์ หรือพื้นผิวเคอร์เนล สถานะอัลฟา — ยังไม่ได้ตรวจสอบบนเครื่องจริง รีลีสเผยแพร่เป็น prerelease ไม่มีแพ็กเกจเนทีฟ (ไม่มี .deb ไม่มี AppImage ไม่มีไบนารี) และไม่มีการเซ็นอาร์ติแฟกต์
 
-### โปรแกรมอ่านหน้าต่าง Pdf Android โครงการ May
+### PDF Reader (Windows · Android) · Project
 
 โปรแกรมอ่าน PDF รุ่น v. 3. 3 โปรแกรมอ่านข้อมูล PDF แบบ Annorer- Terinter และอ่านเฉพาะการกระทําต่อเนื่องเท่านั้น, พื้นที่ปลอดภัย, ภาพตัวอย่างและแก้ไขประวัติที่อ่านได้ที่ access & Android 7 +, Windows and webs-0 บัญชีผู้ใช้, accessive access and Telemetract APK ลงนาม
 
-### Rot เพราะ Server eproject
+### RootCause Server · Project
 
 Rocesserver v. 02. 0 - เครื่องควบคุม Rest ที่ป้องกันเซิร์ฟเวอร์และเครือข่ายรอบๆ: ผิวหน้า, การตรวจสอบสิทธิ์ทํางาน, เข้าถึงหลังจากระเบิด, ความปลอดภัยและเซ็นเซอร์ที่สําคัญ 18 กฎที่มีหลักฐานและข้อมูล - ไม่เคยดําเนินการอะไร. คอนโซลภายในโดยไม่มีการขึ้นต่อกันบนเว็บ
 
-### Aws December Studio โครงการ
+### AWS Desktop Studio · Project
 
 AWS December Studio สืบค้นเมื่อ 15 Septembers + 20 maints as AWS CLI, electron and local Heload gravation previewation positionation actition; เข้าถึงวินโดวส์แบบไม่ใช่ยูนิเวอร์
 
-### ก่อตั้งโครงการ Ai Datetry enterry
+### AI Dataset Foundry · Project
 
 AI Dateset printry v. 02. – โรงพิมพ์ท้องถิ่น - เริ่มแรกในการแปลง PDF, Word, Web, Get, Jonson, JSV เป็นข้อมูลการตรวจสอบการทํางาน, ปรับละเอียด, RAG และการประเมินผลแบบ Windows + Android ออฟไลน์
 
-### ร็อกเพราะบล็อกชิน ความปลอดภัยโครงการ
+### RootCause Blockchain Security · Project
 
 ห้องทดลองของหน่วยพิสูจน์หลักฐานและรากสําหรับบิทคอยส์, อีทูม และโพลีเมนต์: TX, ที่อยู่, การปรองดอง, กราฟ, เวลา และรายงานที่มีหลักฐานที่เชื่อถือได้. CLI + ท้องถิ่น API, ศูนย์ความขึ้นต่อกัน, ไม่เคยมีกุญแจส่วนตัว
 
-### รอร์ตเพราะโครงการป้องกันบิทคอยส์
+### RootCause Bitcoin Defense · Project
 
 ₿ RootCause Bitcoin Defense v0.3.0 — defensa watch-only y laboratorio forense UTXO: inputs, outputs, fees, change, procedencia, grafo de transacciones y reconciliación contable en regtest. App local, cero dependencias, nunca pide semillas ni usa fondos reales. Verificado en CI
 
@@ -336,7 +336,7 @@ AI Dateset printry v. 02. – โรงพิมพ์ท้องถิ่น -
 
 พาณิชย์ OS( 0. 0). 3. 0 มติ "Draphy Empire Delph" ใน 6 แท็บ: Cartcell, สต็อก, CRM, คําสั่งล้อเลียนและติดตามข้อมูล ดูเว็บไซต์ Windows and Anroid ไม่มีเงินหรือ SIIII จริง
 
-### The Cueca App Windflyer Flyproject. สืบค้นเมื่อ 20 พฤษภาคม พ.ศ.
+### Pañuelo al Viento · Cueca App · Project
 
 Wind Danagle สืบค้นข้อมูลสถาบัน Cueca จาก 10 ปี ห้องเรียน Dojo กับการพิมพ์และกระจก Dagle Lab, Scenio นําทางและทักษะก้าวหน้า ท้องถิ่น Flutter - anter - Adird Adroid + วินโดวส์ V.0.
 
@@ -348,7 +348,7 @@ Wind Danagle สืบค้นข้อมูลสถาบัน Cueca จา
 
 เข็มทิศกลางที่เชื่อมต่อกัน 30 เส้นจริงใน 6 เขต กับแผนที่ภาพ และประตูมิติที่เชื่อมต่อได้ ไม่นับเป็นโปรแกรมเพิ่มเติม
 
-### Universal Api October Project
+### Universal API Orchestrator · Project
 
 ประตู Superi ที่ควบคุมตัวเอง เพื่อเชื่อมต่ออีเมล ส่งและประสานงาน: Gmail, Outlook, WhatsApp, Telegraphy, SLACK, ทีม Discord, Twitio และอื่น ๆ 13 บริการและปฏิบัติการ 69 ปฏิบัติการ เข้ารหัส OAuth, เซ็นเว็บฮุค และเขียนด้วยความเห็นชอบและไร้ระเบียบ: การอ่านไม่เคยอนุมัติการส่ง
 
@@ -370,7 +370,7 @@ Wind Danagle สืบค้นข้อมูลสถาบัน Cueca จา
 
 16 casos AWS (A–P) — todos completados, incluidos el Caso P (Strands Agents) desplegado y validado en AWS, el GenAI Caso I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) y el Caso O (X-Ray distribuido); en backlog solo las Fases 2–3 del Caso M (Multi-Región · Global Accelerator). Stack: Terraform, OIDC, S3/Amplify/CloudFront, Lambda/SAM, DynamoDB, Cognito/WAF, EventBridge/SQS/SNS, CloudWatch, ECS Fargate, EKS v1.32, FinOps. Seguridad con TruffleHog + detect-secrets + gitleaks + tfsec. Cobertura ~68% SAA-C03 / ~68% DVA-C02 / ~50% SOA-C02.
 
-### ไมโครระบบ supeructivity superetle
+### DevTools Learning Suite
 
 ห้อง ชุด ที่ มี การ ตรวจ วินิจฉัย และ ปรับ ปรุง ให้ ทัน สมัย.
 
@@ -404,7 +404,7 @@ Unknerel Centerication v2. 0 สืบค้นเมื่อ "Doper Setle": �
 
 ห้องทดลองสําหรับอธิบายด้วยตนเองของวิศวกรรมการชําระเงิน: 28 ครอบครัว ท้องถิ่น DEMO, รัฐ, บัญชี, การควบรวม, ไกด์ความปลอดภัยและการจัดการ
 
-### Qemu Kvm Labs โครงการ May Project
+### QEMU/KVM Labs · Project
 
 Qmu-kvm-lams แล็บจริง 12 แล็บปรับให้เสมือนจริง สืบค้นเมื่อ 27 December, KVM, libvirt, หมอก-ident และ vm-manager สืบค้นเมื่อ Wilter + WSL2
 
@@ -416,7 +416,7 @@ Qmu-kvm-lams แล็บจริง 12 แล็บปรับให้เส
 
 ห้องปฏิบัติการแบบเปรียบเทียบ: สัญญาการประมวลผลเดียวกัน โดยไม่ต้องปรับตัว, กับ Express, SportAPI, Spring Boot, AP.NET, Janga, Rails, Laravel, React, Vue, Sevelte และอื่น ๆ. 149 คลาสใน 12 ส่วน (70 สร้างขึ้น, 397 กรณีตรวจสอบใน CI) แหล่งที่มากับ ISBN / DOI ความปลอดภัยข้อมูล อินเตอร์เฟส
 
-### ประยุกต์วิเคราะห์ข้อมูลและประเมินผลโครงการ
+### Applied Data Analysis and Assessment Lab · Project
 
 ห้องปฏิบัติการวิเคราะห์ประยุกต์: 14 โน้ตบุ๊คและปัญหา 20 DTP กับแพนด้า, โพลาร์, R, SQL และ Excell; แผนภูมิ, การตัดขวางและข้อจํากัดโดยตรง
 
@@ -456,7 +456,7 @@ Neural Network Training Labs v1.0 · 31 rutas (25 labs + 6 especializaciones) ·
 
 2551 หลักสูตรวิชาวิศวกรรมหลายชั้น v2.02.0 คลาสเรียนใน 24 ส่วน สืบค้นเมื่อ 22.00-88 ชั่วโมง โครงการวิศวะศาสตร์ที่สมบูรณ์ที่สุดในภาษาสเปน: AWS Asure, GCP, Kuembernetes, Traphorm, SRE, Finos และระบบสถาปัตยกรรม PDF 2020 หน้า, 288 path text Controlist with Json, หลักฐาน CLI กับใบรับรองและประตู PWA
 
-### การเงินและธนาคารโครงการวิวัฒนาการ โปรเจกต์
+### Finance and Banking Evolution Program · Project
 
 เปิดโปรแกรม 356 คลาสใน 23 ส่วน eth 534 h-to คํานวณเปอร์เซ็นต์ในการสร้างและปกป้องธนาคารดิจิตอล: คณิตศาสตร์การเงิน, IFRS บัญชีบัญชี, เครดิต, ความเสี่ยง BaseI ที่ 3, การปฏิบัติตาม, เปิดเงินทุน, การชําระเงินข้ามรัฐ, DLT, เสถียรภาพ, Signization and MICA 26 cases and แหล่งที่มาอย่างเป็นทางการตรวจสอบได้ในแต่ละชั้นเรียน
 
@@ -504,7 +504,7 @@ Pedagony, การสอนและการเรียนรู้วิท�
 
 โครงการครอบคลุมของสภาพแวดล้อมแบบสเปน: 680 ห้องเรียนใน 68 ชิ้นส่วน ตั้งแต่งานมอบอํานาจจนถึงสิ้นสุดชีวิต ประวัติศาสตร์ โครงการ เมือง ระบบ การก่อสร้าง การจัดการ และฟื้นฟู เวิร์คเวิร์คชั่น (48 เซสชั่น) 12 เส้นทางที่ส่งผลกระทบต่อชั้นเรียน พ.ศ.
 
-### โครงการโรคจิตและความไม่สงบของโครงการ
+### Psychometrics and Assessment Program · Project
 
 โรคจิตและการประเมินผล โปรแกรม สืบค้นข้อมูล สืบค้นเมื่อ 5 SHNN สืบค้นเมื่อ 344 สืบค้นเมื่อ 27-18-20-20-20-20-20.
 

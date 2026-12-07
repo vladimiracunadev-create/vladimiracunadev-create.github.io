@@ -86,7 +86,7 @@ DB / 代码组件的大致优化
 
 <!-- portfolio-section:evolucion -->
 
-工业级标准横向应用于整个可验证生态系统：14个AWS案例、25个LangGraph运行后端（100%覆盖）、12个Docker实验室、13个微系统、Problem Driven Systems Lab 中60个运行案例（12 × 5 技术栈）——全部具备可观测性、安全加固与可复现性。
+工业级标准横向应用于整个可验证生态系统：14个AWS案例、25个LangGraph运行后端（100%覆盖）、12个Docker实验室、13个微应用、Problem Driven Systems Lab 中60个运行案例（12 × 5 技术栈）——全部具备可观测性、安全加固与可复现性。
 
 ### 📈 工业可观察性
 
@@ -94,7 +94,7 @@ Prometheus + Grafana in Docker Labs, Social Bot and problem-Driven (ports 9091/3
 
 ### 🛡️ 安全哈丁
 
-朗格拉夫的8层审计(非根, 127.0.0.1,格里佩) `fail-build` 、nginx TLS、detect-secrets、Trojan Source、pip-compile、Dependabot）。Microsistemas v4.0.0：3阶段加固 + 每次发布SBOM。Social Bot v4.3集成Trivy。AWS项目集成TruffleHog + detect-secrets。
+朗格拉夫的8层审计(非根, 127.0.0.1,格里佩) `fail-build` 、nginx TLS、detect-secrets、Trojan Source、pip-compile、Dependabot）。DevTools Learning Suite v4.0.0：3阶段加固 + 每次发布SBOM。Social Bot v4.3集成Trivy。AWS项目集成TruffleHog + detect-secrets。
 
 ### ♻️ 复原力和连续性
 
@@ -152,7 +152,7 @@ LangGraph v4.15:25 / 25 操作后端(100%覆盖) 有尖端状态和有条件的�
 
 Docker / 作曲多堆( PHP, Node.js, Python, BD, DevOps). Hub CLI 多OS和Windows安装器签名,博士/烟雾测试.
 
-### 微系统·生产力套件
+### DevTools Learning Suite
 
 13 个自包含 Web 微应用，用于常规任务：开发、维护、诊断与遗留系统现代化。涵盖 67 项技术的 195 个 kata。3 阶段加固 + 每次发布 SBOM。
 
@@ -244,7 +244,7 @@ Windows 10/11的网络安全法证软件用Rust写道:根据已知的基线检�
 
 Android和iOS的法医学诊断传感器由Flustter(内地采集者克特林/斯威夫特)所建. 本地规则引擎,用于检测异常记忆,存储,电池和许可的表面扭曲,并有重度光,记录到500个渔获量,在JSON和PDF(5种语言)中活性跟踪器检测和法医学证据. APK v0.8.0在"释放"中被签名. 无INTERNET许可:零遥测,在每个建筑中被验证.
 
-### 网络检查员 —— 项目
+### RootCause Web Inspector · Project
 
 Root Beause Web Victor v. 2. 0 - 浏览器表面的法证传感器: cookie,邮件会话,扩展,下载和站点权限. 本地面板 in 127.0.0.1,扩展MV3,CERO依赖性和0遥测在CI中被验证. Brother of the Windows (Rust) and Mobile (Flutter)
 
@@ -276,15 +276,15 @@ Root Beause Web Victor v. 2. 0 - 浏览器表面的法证传感器: cookie,邮�
 
 o 6个代理插件,用于克劳德代码、OpenAI / Codex、副驾驶、双子座和MCP 的存储器-工程 —— 遗产-现代化 —— 学习-程序-学习-学习-生产- 进取- 组合-治理 —— 根- 回应 —— 生成69个视图,不漂移 —— 0- 解析
 
-### 业务代理 − 项目
+### Operational AI Agents · Project
 
 operational-ai-agents · 31 个运营代理，可用于 Claude Code 或人工执行：21 个覆盖工程、培训、发布、安全、内容、数据与就业，10 个为只读财务控制 · 契约 + 人工关卡 + 可验证证据 · 93 个确定性评测 · 零依赖 · 跨平台
 
 ### 智利运营公司 − 项目
 
-v1.5.0 随着时间的推移,创建、运营和控制智利公司:有证据、资本和CPT的章程、有法律依据的市政专利、增值税/PPM、F29、不可更改的年度关闭和审计、Android、Windows和浏览器应用程序内的指南、手册和词汇表、有官方来源的规则。
+v1.8.0 随着时间的推移,创建、运营和控制智利公司:有证据、资本和CPT的章程、有法律依据的市政专利、增值税/PPM、F29、不可更改的年度关闭和审计、Android、Windows和浏览器应用程序内的指南、手册和词汇表、有官方来源的规则。
 
-### 烂掉的Macos检查员 —— 项目
+### RootCause macOS Inspector · Project
 
 RotCause macOS Victor v. 0. 0. – 为macOS (Rust) 提供法医网络安全传感器: 已启动、守门员、SIP、FileVault、XProtect、TCC权限、签名和网络相邻的流程。 将每个表面与一个众所周知的状态进行比较,并解释变化之处, 并附证据。 遥测: 0。 Windows兄弟、 Web和Mobile
 
@@ -292,7 +292,7 @@ RotCause macOS Victor v. 0. 0. – 为macOS (Rust) 提供法医网络安全传�
 
 代码技能-工具kit – 19 代理技能 代码安全与供应链 – 飞行前和功能流 – 恢复力和状态 – 释放证据 – Python-first – pnpm – 跨平台
 
-### 腐烂的Qr 督察 工程
+### RootCause QR Inspector · Project
 
 e. 发布 APK Android v.0.1.4
 
@@ -304,27 +304,27 @@ e. 发布 APK Android v.0.1.4
 
 🐧 面向 Linux 工作站的只读、定点快照诊断传感器：测量 CPU、内存、根磁盘、可见进程数与网络计数器，并评估三条规则 — cpu-pressure、memory-pressure 与 storage-pressure。它会声明自身的覆盖范围：告知哪些层面无法检查。JSON 证据采用版本化契约（schema_version 0.1）。标准 Python + Tk：零依赖、零网络、零权限。CLI + GUI，37 项测试，CI 在 6 个 job 上全绿。Apache-2.0。🔒 它既不是杀毒软件也不是 EDR：不检测持久化、文件完整性或内核层面。处于内测（alpha）阶段 — 尚未在物理设备上验证，发布皆为预发布（prerelease），没有原生安装包（无 .deb、无 AppImage、无二进制文件），也没有对产物签名。
 
-### Pdf 读取器 Windows Android 的项目
+### PDF Reader (Windows · Android) · Project
 
 PDF 阅读器 v. 3.3 ^ PDF 阅读器 Android 本地首个并只读 ^ 连续动作,安全区域,缩略图和可再录历史 ^ Android 7 +, Windows and Web ^ 0帐号,敏感权限和遥测 ^ APK 已签名 ^
 
-### 调用服务器 ・ 项目
+### RootCause Server · Project
 
 Root Cause Server v. 2.0 - 保护服务器和周围网络的 Rust控制平面: 被曝光的表面,认证突起,爆炸后允许的访问, 关键文件完整性和传感器沉默。 18 有证据和运行本的规则 - 永远不执行任何东西。 本地控制台没有网络依赖性 。
 
-### Aws 桌面工作室 ・ 项目
+### AWS Desktop Studio · Project
 
 AWS桌面工作室 · 15个库存集成+ 20个辅导课程 · AWS CLI, Electron and localhost · 开发实施;非普遍访问 · Windows
 
-### Ai 数据集创建公司 · 项目
+### AI Dataset Foundry · 项目
 
 AI Dataset Foundry v. 0. 2. 0 - 本地工厂 - 首先将PDF, Word, Web, Git, JSON和CSV 转换成可审计数据,用于预训,微调,RAG和评价 ^ Windows + Android下线
 
-### 废品链安全项目
+### RootCause Blockchain Security · Project
 
 仅限观察的专业链法医学实验室和Bitcoin, Etheum和Polygon的根由分析:TX,地址,对齐,图表,时间表和有可核实证据的报告. CLI + 本地API,零依赖性,永远不私钥.
 
-### 烂掉是因为比特币防御工程
+### RootCause Bitcoin Defense · Project
 
 ₿ Root Beause Bitcoin Defense v. 3.0 - 仅限守望防御和法医实验室UTXO:输入,输出,收费,变更,出处,交易图和会计调节在regtest中. local app, 0依赖性,从不要求种子或使用真资金.
 
@@ -336,7 +336,7 @@ AI Dataset Foundry v. 0. 2. 0 - 本地工厂 - 首先将PDF, Word, Web, Git, JSO
 
 OS v. 3. 0 指导6个标签的概念演示:目录、股票、客户关系管理、订单、模拟付款和可追踪性 网上、视窗和Android ——没有钱或真正的SII
 
-### Cueca App风起雨起雨起雨出行项目
+### Pañuelo al Viento · Cueca App · Project
 
 风·邓格勒 克克卡互动学院,10岁 24个班,道克有指纹和镜子,邓格勒实验室,情景指导与技能进步 · 本地Flutter - 第一名 · Android + Windows ^ v.0.2.0
 
@@ -348,7 +348,7 @@ OS v. 3. 0 指导6个标签的概念演示:目录、股票、客户关系管理�
 
 联邦指南针,将6个地区的30个真人游览与可视地图和一个可访问的离线门户相接;它不算作是附加程序.
 
-### Universal Api Orchestrator · 项目
+### Universal API Orchestrator · 项目
 
 基于 FastAPI 的自托管网关，用于连接邮件、即时通讯与协作工具：Gmail、Outlook、WhatsApp、Telegram、Slack、Teams、Discord、Twilio 等。13 项服务、69 个操作，OAuth 加密、Webhook 签名，写操作需审批且幂等：查询绝不等于授权发送
 
@@ -370,7 +370,7 @@ OS v. 3. 0 指导6个标签的概念演示:目录、股票、客户关系管理�
 
 16 AWS(A-P)案件----全部结案,包括AWS部署和验证的P(Strands Agents)案件、GenAI案件一(Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk)和O案件(X-Ray分布);仅积压了M案件2-3个Fases (多区域全球加速器). Stack: Terraform, OIDC, S3 / 放大 / Cloudront, Lambda / SAM, Dfidt, EfS, EfS /Cddddd., EfS, EfS, Efdddd.
 
-### 微系统·生产力套件
+### DevTools Learning Suite
 
 诊断和现代化模块套件,包括中央液化液化物、操作性成份、医生/烟雾鉴定和减少实际维修摩擦的公用事业。
 
@@ -404,7 +404,7 @@ Linux隔离实验室:运行他人在申报政策下的代码、档案和商业�
 
 支付工程自解实验室:28个家庭、地方DEMO、州、分类账、调解、安全和执行指南
 
-### Qemu Kvm 实验室项目
+### QEMU/KVM Labs · Project
 
 QEMU-kvm-labs · 12个真正的虚拟化实验室 · QEMU, KVM, libvirt, 云-init和vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ QEMU-kvm-labs · 12个真正的虚拟化实验室 · QEMU, KVM, libvirt, 云-ini
 
 比较级实验室:同一份可执行合同,没有适配器,与快递、快递、春靴、ASP.NET、Django、Rails、Laravel、React、Vue、Svelte等公司对接。 149个班,共12个部分(70个建造,397个案例在CI中核实) ^ 210个来源,有ISBN /DOI 安全、数据、接口
 
-### Applied Data Analysis And Assessment Lab · 项目
+### Applied Data Analysis and Assessment Lab · 项目
 
 应用分析实验室：14 个笔记本和 20 个 DTPM 问题，使用 Pandas、Polars、R、SQL 和 Excel；包含图表、交叉验证及明确的局限说明
 
@@ -456,7 +456,7 @@ Claude Code的15个技能代理(v.2.0):安全-审计.python-lint-guard(当地对
 
 多云工程方案 v2.2.0 ^ 288个班,共24个部分 1.288小时 ^ 西班牙语最完整的多云工程方案:AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps and system architecture ^ 1,220页 PDF手册,288个带有JSON的分页标签确定器,带有证书的CLI证据和PWA门户网站.
 
-### · 财务和银行业演变方案
+### Finance and Banking Evolution Program · 财务和银行业演变方案
 
 23个部分的356个班级的公开方案 · 534 h · 计算一个百分比以建立和维护一个数字银行:金融数学、《国际财务报告准则》会计、信贷、风险、巴塞尔三、合规、公开金融、跨境支付、DLT、稳定币、象征性化和多边投资协议 · 每个班级26个案例和可核实的官方来源
 
@@ -474,7 +474,7 @@ Claude Code的15个技能代理(v.2.0):安全-审计.python-lint-guard(当地对
 
 ### 人工智能进化方案 · 项目
 
-AI Evolution Program v0.17.0 – 180个班,共15个部分,内容完整 + 540个笔记本,内容包括练习和解决方案 + PDF + 完整程序 + 1.100页 西班牙语IA的演变:符号化,ML,深层学习,LLMS,RAG,代理,MLOPS,安全和边界
+AI Evolution Program v0.19.0 – 180个班,共15个部分,内容完整 + 540个笔记本,内容包括练习和解决方案 + PDF + 完整程序 + 1.100页 西班牙语IA的演变:符号化,ML,深层学习,LLMS,RAG,代理,MLOPS,安全和边界
 
 ### · Polyglot编程实验室项目
 
@@ -504,7 +504,7 @@ Blockchain Learning Path v0.17.1 · 西班牙语课程：66节课、91个实践�
 
 西班牙环境综合方案:从委员会到生命结束,共68个部分680个班级;历史、项目、城市、系统、建筑、管理、运作和康复——8个讲习班(48个班级)——12个路线——每个班级可携带源。
 
-### 心理测量和评估方案
+### Psychometrics and Assessment Program · Project
 
 心理计量和评估方案 5个仪器 344个物品 81个分级 防吓 课程:40个班(5个书面班) 追踪许可证 平通 3.11-3.13 57个测试
 
@@ -532,7 +532,7 @@ Programa integral en español · 2.077 clases planificadas · 12 áreas · 133 b
 
 ### · 虚拟冒险项目
 
-我与维奥林的冒险 —— 教育应用 从10岁开始学习小提琴 —— 关于6个世界的24个课,色调调调奏器, * Windows、Android、Linux、macOS、iOS和PWA。 离线 ^ v1.0.0, 安装器在版本中签名
+我与维奥林的冒险 —— 教育应用 从10岁开始学习小提琴 —— 关于6个世界的24个课,色调调调奏器, * Windows、Android、Linux、macOS、iOS和PWA。 离线 ^ v1.3.0, 安装器在版本中签名
 
 ⚡ 这套组合的几个项目是在国际审计署的协助下开发的(Claude Code → ChatGPT Plus → Antigravity),再加上技术验证和建筑方向.
 

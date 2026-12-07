@@ -204,7 +204,7 @@ crítico.
 | `proyectos-aws` | Mirror/docs de los 15 casos AWS |
 | `social-bot-scheduler` | n8n + polyglot persistence (9 lenguajes × 12+ DBs) + observabilidad |
 | `docker-labs` | 12 labs integrados con Hub CLI, Prometheus/Grafana, K8s |
-| `microsistemas` | 11 herramientas de productividad + MCP server |
+| `devtools-learning-suite` (antes `microsistemas`) | 13 microapps web + Hub CLI + servidor MCP |
 | `langgraph-realworld` | 25 casos agentes IA con estado tipado |
 | `mcp-ollama-local` | IA local: FastAPI + MCP tools + SQLite + K8s |
 | `vladimiracunadev-create` | README del perfil GitHub |

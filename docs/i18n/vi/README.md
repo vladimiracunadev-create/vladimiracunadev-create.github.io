@@ -94,7 +94,7 @@ Prometheus + Grafana trên Docker Labs, Social Bot và Hướng đến sự cố
 
 ### 🛡️ Tăng cường bảo mật
 
-Kiểm tra 8 lớp trong LangGraph (không phải root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Nguồn Trojan, pip-compile, Dependabot). Microsystems v4.0.0: Làm cứng 3 giai đoạn + SBOM trong mỗi lần phát hành. Trivy trên Social Bot v4.3. TruffleHog + phát hiện bí mật trong các dự án AWS.
+Kiểm tra 8 lớp trong LangGraph (không phải root, 127.0.0.1, grype `fail-build` , nginx TLS, detect-secrets, Nguồn Trojan, pip-compile, Dependabot). DevTools Learning Suite v4.0.0: Làm cứng 3 giai đoạn + SBOM trong mỗi lần phát hành. Trivy trên Social Bot v4.3. TruffleHog + phát hiện bí mật trong các dự án AWS.
 
 ### ♻️ Kiên cường & Liên tục
 
@@ -152,7 +152,7 @@ Trình khởi chạy máy tính để bàn dành cho AI cục bộ. Dàn nhạc 
 
 Phòng thí nghiệm vùng chứa Docker/Compose cá nhân trên nhiều ngăn xếp (PHP, Node.js, Python, DB, DevOps). Trung tâm CLI đa hệ điều hành và Trình cài đặt Windows có chữ ký, các bài kiểm tra bác sĩ/khói.
 
-### Microsystems · Bộ năng suất
+### DevTools Learning Suite
 
 13 vi ứng dụng web độc lập dành cho các nhiệm vụ định kỳ: phát triển, bảo trì, chẩn đoán và hiện đại hóa các hệ thống cũ. 195 kata trong 67 công nghệ. Làm cứng 3 giai đoạn + SBOM mỗi lần phát hành.
 
@@ -244,7 +244,7 @@ Phần mềm điều tra an ninh mạng dành cho Windows 10/11 được viết 
 
 Cảm biến chẩn đoán pháp y dành cho Android và iOS được tích hợp trong Flutter (bộ sưu tập Kotlin/Swift gốc). Công cụ quy tắc cục bộ phát hiện các biến dạng bất thường của bộ nhớ, bộ lưu trữ, pin và bề mặt quyền, với mức độ nghiêm trọng của semaphore, lịch sử lên tới 500 lần chụp, phát hiện phần mềm theo dõi đang hoạt động và bằng chứng pháp y bằng JSON và PDF (5 ngôn ngữ). APK v0.8.0 đã đăng nhập Bản phát hành. Không có quyền INTERNET: không có phép đo từ xa, được xác minh trong mỗi bản dựng.
 
-### Thanh tra web nguyên nhân gốc · Dự án
+### RootCause Web Inspector · Dự án
 
 RootCause Web Inspector v0.2.0 — cảm biến điều tra bề mặt trình duyệt: cookie, phiên thư, tiện ích mở rộng, nội dung tải xuống và quyền của trang web. Bảng điều khiển cục bộ tại 127.0.0.1, tiện ích mở rộng MV3, KHÔNG phụ thuộc và không xác minh đo từ xa trong CI. Phiên bản Brother của Windows (Rust) và Mobile (Flutter)
 
@@ -276,15 +276,15 @@ Cuộc phiêu lưu của tôi với cây đàn guitar · Ứng dụng giáo dụ
 
 bộ công cụ Agentic-plugins · 6 plugin tác nhân cho Claude Code, OpenAI/Codex, Copilot, Gemini và MCP · kỹ thuật kho lưu trữ · hiện đại hóa kế thừa · studio chương trình học · phát triển sản phẩm · quản trị danh mục đầu tư · nguyên nhân gốc rễ · phản hồi 69 lượt xem được tạo mà không bị trôi · Zero-deps
 
-### Đại lý Ai vận hành · Dự án
+### Operational AI Agents · Dự án
 
 dữ liệu và công việc + 10 chỉ đọc các tác nhân kiểm soát tài chính . co thắt + cổng của con người + các bằng chứng có thể kiểm tra được . 93 xác định các va li . 0-deps . Hoạt động của các đặc vụ . 31 cho việc thực hiện mã Claude hoặc con người: 21 cho kỹ thuật, đào tạo, xuất bản, an ninh, nội dung, Stencils
 
 ### Công ty điều hành Chile · Dự án
 
-v1.5.0 · Tạo, vận hành và kiểm soát một công ty Chile theo thời gian: hiến pháp có bằng chứng, vốn và CPT, bằng sáng chế của thành phố với cơ sở pháp lý, VAT/PPM, F29, kết thúc và kiểm toán hàng năm bất biến. Hướng dẫn, sổ tay và bảng chú giải trong ứng dụng. Android, Windows và trình duyệt. Quy tắc với nguồn chính thức. Không đo từ xa. 🇨🇱
+v1.8.0 · Tạo, vận hành và kiểm soát một công ty Chile theo thời gian: hiến pháp có bằng chứng, vốn và CPT, bằng sáng chế của thành phố với cơ sở pháp lý, VAT/PPM, F29, kết thúc và kiểm toán hàng năm bất biến. Hướng dẫn, sổ tay và bảng chú giải trong ứng dụng. Android, Windows và trình duyệt. Quy tắc với nguồn chính thức. Không đo từ xa. 🇨🇱
 
-### Nguyên nhân gốc rễ Thanh tra Macos · Dự án
+### RootCause macOS Inspector · Dự án
 
 RootCause macOS Inspector v0.1.0 — cảm biến điều tra an ninh mạng dành cho macOS (Rust): tính bền vững của launchd, Gatekeeper, SIP, FileVault, XProtect, quyền TCC, các quy trình đã ký và các mạng lân cận. So sánh từng bề mặt với một trạng thái tốt đã biết và giải thích những gì đã thay đổi, kèm theo bằng chứng. Đo từ xa: không. Anh em của Windows, Web và Mobile
 
@@ -292,7 +292,7 @@ RootCause macOS Inspector v0.1.0 — cảm biến điều tra an ninh mạng dà
 
 codex-skills-toolkit · 19 Kỹ năng đặc vụ cho Codex · bảo mật và chuỗi cung ứng · ánh sáng trước và các luồng chức năng · khả năng phục hồi và trạng thái · phát hành bằng chứng · Python-first · pnpm · Đa nền tảng
 
-### Thanh tra Qr nguyên nhân gốc · Dự án
+### RootCause QR Inspector · Dự án
 
 root Cause-qr-inspector · 26 tín hiệu cục bộ và 107 bài kiểm tra · máy ảnh, hình ảnh và PDF · bằng chứng được xử lý lại · Flutter/Dart · đo từ xa cục bộ và không · APK Android v0.1.4 đã được phát hành
 
@@ -304,27 +304,27 @@ root Cause-qr-inspector · 26 tín hiệu cục bộ và 107 bài kiểm tra · 
 
 🐧 Bộ cảm biến chẩn đoán máy trạm Linux, chỉ đọc và chụp ảnh tại một thời điểm: đo CPU, RAM, đĩa gốc, số tiến trình thấy được và các bộ đếm mạng, rồi đánh giá ba quy tắc — cpu-pressure, memory-pressure và storage-pressure. Nó tự khai báo phạm vi của mình: nói rõ những bề mặt nào nó KHÔNG thể kiểm tra. Bằng chứng JSON với hợp đồng có phiên bản (schema_version 0.1). Python chuẩn + Tk: không phụ thuộc, không mạng, không đặc quyền. CLI + GUI, 37 kiểm thử và CI xanh trên 6 job. Apache-2.0. 🔒 Không phải phần mềm diệt virus, cũng không phải EDR: nó không phát hiện tính bền bỉ, tính toàn vẹn tệp hay bề mặt kernel. Trạng thái alpha — chưa kiểm định trên máy vật lý, các bản phát hành được công bố dưới dạng prerelease, không có gói native (không .deb, không AppImage, không tệp nhị phân) và không có chữ ký cho artefact.
 
-### Trình đọc Pdf Windows Android · Dự án
+### PDF Reader (Windows · Android) · Dự án
 
-Trình đọc PDF v0.3.3 · Trình đọc PDF cục bộ và chỉ đọc đầu tiên trên Android · hành động liên tục, khu vực an toàn, hình thu nhỏ được giới hạn và lịch sử có thể mở lại · Android 7+, Windows và Web · không có tài khoản, quyền nhạy cảm và đo từ xa · APK đã ký
+Trình đọc PDF v0.3.4 · Trình đọc PDF cục bộ và chỉ đọc đầu tiên trên Android · hành động liên tục, khu vực an toàn, hình thu nhỏ được giới hạn và lịch sử có thể mở lại · Android 7+, Windows và Web · không có tài khoản, quyền nhạy cảm và đo từ xa · APK đã ký
 
-### Máy chủ gốc · Dự án
+### RootCause Server · Dự án
 
 RootCause Server v0.2.0 — mặt phẳng điều khiển trong Rust bảo vệ các máy chủ và mạng xung quanh chúng: bề mặt lộ ra, các đợt xác thực, quyền truy cập được cấp sau khi bùng nổ, tính toàn vẹn của tệp quan trọng và sự im lặng của cảm biến. 18 quy tắc có bằng chứng và sổ ghi chép — không bao giờ thực thi bất cứ điều gì. Bảng điều khiển cục bộ không phụ thuộc vào web
 
-### Aws Desktop Studio · Dự án
+### AWS Desktop Studio · Dự án
 
 AWS Desktop Studio · 15 tích hợp chứng khoán + 20 hướng dẫn · AWS CLI, Electron và localhost · Triển khai trong quá trình phát triển; không có quyền truy cập phổ biến Windows
 
-### Ai Dataset Foundry · Dự án
+### AI Dataset Foundry · Dự án
 
 AI Dataset Foundry v0.2.0 — nhà máy đầu tiên tại địa phương chuyển đổi PDF, Word, web, Git, JSON và CSV thành các bộ dữ liệu có thể kiểm tra để đào tạo trước, tinh chỉnh, RAG và đánh giá · Windows + Android ngoại tuyến
 
-### Nguyên nhân gốc rễ của vấn đề bảo mật chuỗi khối · Dự án
+### RootCause Blockchain Security · Dự án
 
 Phòng thí nghiệm phân tích nguyên nhân gốc rễ và pháp y blockchain chỉ dành cho đồng hồ chuyên nghiệp dành cho Bitcoin, Ethereum và Polygon: TX, địa chỉ, đối chiếu, biểu đồ, mốc thời gian và báo cáo với bằng chứng có thể xác minh. CLI + API cục bộ, không phụ thuộc, không bao giờ có khóa riêng
 
-### Nguyên nhân gốc rễ của việc bảo vệ Bitcoin · Dự án
+### RootCause Bitcoin Defense · Dự án
 
 ₿ RootCause Bitcoin Defense v0.3.0 — phòng thí nghiệm pháp lý UTXO và phòng thủ chỉ theo dõi: đầu vào, đầu ra, phí, thay đổi, xuất xứ, biểu đồ giao dịch và đối chiếu kế toán trong regtest. Ứng dụng địa phương, không phụ thuộc, không bao giờ yêu cầu hạt giống hoặc sử dụng tiền thật. Đã xác minh trong CI
 
@@ -336,7 +336,7 @@ decentral-social-arcade · Trải nghiệm 3D xã hội bản địa Decentralan
 
 Commerce OS v0.3.0 · bản demo khái niệm được hướng dẫn trong 6 tab: danh mục, kho hàng, CRM, đơn đặt hàng, thanh toán giả và truy xuất nguồn gốc · Web, Windows và Android · Không có tiền hoặc SII thực
 
-### Ứng dụng Khăn Al Viento Cueca · Dự án
+### Pañuelo al Viento · Cueca App · Dự án
 
 Khăn tay trong gió · Học viện tín hiệu tương tác từ 10 tuổi · 24 lớp, Dojo với dấu chân và gương, Phòng thí nghiệm khăn tay, Kịch bản có hướng dẫn và tiến bộ theo kỹ năng · Flutter local-first · Android + Windows · v0.2.0
 
@@ -348,7 +348,7 @@ Một video trên YouTube, danh sách hoặc TOÀN BỘ KÊNH → văn bản có
 
 La bàn liên kết kết nối 30 tuyến đường thực ở 6 khu vực bằng bản đồ trực quan và cổng ngoại tuyến có thể truy cập; Nó không được tính là một chương trình bổ sung.
 
-### Một dự án toàn cầu
+### Universal API Orchestrator · Project
 
 Tự tạo cánh cổng FastAPI để kết nối email, tin nhắn và hợp tác: Gmail, Out look, Whats App, Telegram, Slack, Teams, Discord, Twilio và nhiều hơn nữa. 13 dịch vụ và 69 hoạt động, mã hóa OAuth, ký kết weboks và viết với sự chấp thuận và quyền hạn: đọc không bao giờ cho phép gửi
 
@@ -370,7 +370,7 @@ Phòng thí nghiệm trên mỗi ngăn xếp với phương pháp "tăng trong 6
 
 16 trường hợp AWS (A–P) — tất cả đều đã hoàn thành, bao gồm Trường hợp P (Strands Agents) được triển khai và xác thực trên AWS, Trường hợp GenAI I (Bedrock + Claude Haiku 4.5 + Lambda + xray-sdk) và Trường hợp O (X-Ray phân tán); chỉ trong tồn đọng Giai đoạn 2–3 của Trường hợp M (Đa khu vực · Máy gia tốc toàn cầu). Ngăn xếp: Terraform, OIDC, S3/Amplify/CloudFront, Lambda/SAM, DynamoDB, Cognito/WAF, EventBridge/SQS/SNS, CloudWatch, ECS Fargate, EKS v1.32, FinOps. Bảo mật với TruffleHog + detect-secrets + gitleaks + tfsec. Độ phủ sóng ~68% SAA-C03 / ~68% DVA-C02 / ~50% SOA-C02.
 
-### Microsystems · Bộ năng suất
+### DevTools Learning Suite
 
 Bộ mô-đun để chẩn đoán và hiện đại hóa. Nó bao gồm Hub CLI, Makefile vận hành, xác nhận bác sĩ/khói và các tiện ích nhằm giảm ma sát trong bảo trì thực tế.
 
@@ -404,7 +404,7 @@ Phòng thí nghiệm cách ly Linux: Chạy mã, tệp và mô hình kinh doanh 
 
 Phòng thí nghiệm kỹ thuật thanh toán tự giải thích: 28 dòng, DEMO địa phương, tiểu bang, sổ cái, đối chiếu, bảo mật và hướng dẫn triển khai
 
-### Qemu Kvm Labs · Dự án
+### QEMU/KVM Labs · Dự án
 
 qemu-kvm-labs · 12 phòng thí nghiệm ảo hóa thực · QEMU, KVM, libvirt, cloud-init và vm-manager · Linux + WSL2
 
@@ -416,7 +416,7 @@ Chương trình kỹ thuật cơ sở dữ liệu mở · 74 lớp trong 15 ph�
 
 Phòng thí nghiệm các lớp được so sánh: Cùng một hợp đồng thực thi, không có bộ điều hợp, chống lại Express, FastAPI, Spring Boot, ASP.NET, Django, Rails, Laravel, React, Vue, Svelte, v.v. 149 lớp trong 12 phần (70 được xây dựng, 397 trường hợp được xác minh trong CI) · 210 nguồn có ISBN/DOI · bảo mật, dữ liệu, giao diện
 
-### Phân tích dữ liệu ứng dụng và phòng thí nghiệm nghiên cứu dự án ·
+### Applied Data Analysis and Assessment Lab ·
 
 Phòng thí nghiệm phân tích ứng dụng: 14 cuốn sổ tay và 20 vấn đề về Pandas, Poros, R, ThL và Push; biểu đồ, băng ngang và giới hạn rõ ràng
 
@@ -456,7 +456,7 @@ Chương trình an ninh mạng hoàn chỉnh nhất bằng tiếng Tây Ban Nha 
 
 Chương trình kỹ thuật đa đám mây v2.2.0 · 288 lớp trong 24 phần · 1.288 giờ · Chương trình kỹ thuật đa đám mây hoàn chỉnh nhất bằng tiếng Tây Ban Nha: AWS, Azure, GCP, Kubernetes, Terraform, SRE, FinOps và kiến trúc hệ thống · Sách hướng dẫn PDF 1.220 trang, 288 phòng thí nghiệm xác định với bằng chứng JSON, CLI có chứng chỉ và cổng PWA.
 
-### Chương trình phát triển tài chính ngân hàng · Dự án
+### Finance and Banking Evolution Program · Dự án
 
 Chương trình mở gồm 356 lớp trong 23 phần · 534 giờ · Từ tính toán tỷ lệ phần trăm đến xây dựng và bảo vệ ngân hàng kỹ thuật số: toán tài chính, kế toán IFRS, tín dụng, rủi ro, Basel III, tuân thủ, tài chính mở, thanh toán xuyên biên giới, DLT, stablecoin, tokenization và MiCA · 26 trường hợp và các nguồn chính thức có thể kiểm chứng trong mỗi lớp
 
@@ -474,7 +474,7 @@ Chương trình điều hành mở gồm 288 lớp gồm 24 phần · 720 giờ 
 
 ### Chương trình phát triển trí tuệ nhân tạo · Dự án
 
-Chương trình tiến hóa AI v0.17.0 · 180 lớp gồm 15 phần với tài liệu đầy đủ · 540 sổ ghi chép với bài tập và giải pháp · PDF mỗi phần + chương trình hoàn chỉnh (~1.100 trang) · Sự phát triển của AI trong tiếng Tây Ban Nha: tượng trưng, ML, học sâu, LLM, RAG, tác nhân, MLOps, bảo mật và biên giới
+Chương trình tiến hóa AI v0.19.0 · 180 lớp gồm 15 phần với tài liệu đầy đủ · 540 sổ ghi chép với bài tập và giải pháp · PDF mỗi phần + chương trình hoàn chỉnh (~1.100 trang) · Sự phát triển của AI trong tiếng Tây Ban Nha: tượng trưng, ML, học sâu, LLM, RAG, tác nhân, MLOps, bảo mật và biên giới
 
 ### Phòng thí nghiệm lập trình Polyglot · Dự án
 
@@ -504,7 +504,7 @@ Mở chương trình giảng dạy ở Chile: 15.795 bài học, 4.156 sự tíc
 
 Chương trình môi trường xây dựng toàn diện bằng tiếng Tây Ban Nha: 680 lớp chia thành 68 phần, từ khi vận hành đến khi kết thúc vòng đời; lịch sử, dự án, thành phố, hệ thống, xây dựng, quản lý, vận hành và phục hồi · 8 hội thảo (48 buổi) · 12 tuyến · nguồn truy nguyên cho mỗi lớp.
 
-### Chương trình đánh giá và đo lường tâm lý · Dự án
+### Psychometrics and Assessment Program · Dự án
 
 chương trình tâm lý học và đánh giá · 5 công cụ · 344 mục · 81 thang đo · chấm điểm có thể kiểm tra · chương trình giảng dạy: 40 lớp (5 bài viết) · giấy phép có thể theo dõi · Python 3.11–3.13 · 57 bài kiểm tra
 
@@ -532,7 +532,7 @@ Nền tảng khoa học tiến hóa và có thể tái tạo cho di truyền ph�
 
 ### Cuộc phiêu lưu violin · Dự án
 
-Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục học violin từ 10 tuổi · 24 bài học ở 6 thế giới, bộ chỉnh màu, máy đếm nhịp và thực hành có hướng dẫn · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS và PWA · Không quảng cáo, không tài khoản, ngoại tuyến · v1.0.0, trình cài đặt đã ký trong Bản phát hành
+Cuộc phiêu lưu của tôi với đàn violin · Ứng dụng giáo dục học violin từ 10 tuổi · 24 bài học ở 6 thế giới, bộ chỉnh màu, máy đếm nhịp và thực hành có hướng dẫn · Tauri 2 + React + TypeScript · Windows, Android, Linux, macOS, iOS và PWA · Không quảng cáo, không tài khoản, ngoại tuyến · v1.3.0, trình cài đặt đã ký trong Bản phát hành
 
 ⚡ Một số dự án trong danh mục này được phát triển với quy trình được hỗ trợ bởi AI (Claude Code · ChatGPT Plus · AntiGravity) kết hợp với xác nhận kỹ thuật và định hướng kiến trúc của riêng mình.
 
