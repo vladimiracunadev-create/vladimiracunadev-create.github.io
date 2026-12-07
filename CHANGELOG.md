@@ -15,6 +15,7 @@
 - PDF: se incorporan además RootCause ChromeOS y Linux Inspector, ya presentes en la web.
 - Contadores de grupo corregidos: laboratorios 8 → 13 y currículos 13 → 21 (recuento de cards).
 - `service-worker.js`: `CACHE_NAME` → `v32-sync-20261207`.
+- `llm.txt`: repos nuevos y cifra de objetivos del currículum escolar corregida.
 - README del perfil: sin cambios; ya incluía estos repositorios.
 - [BACKUP] `assets/backups/2026-12-07/` — PDF, `api/v1`, `index.html`, catálogo de traducciones,
   README del perfil y copia ZIP de `HEAD` 35682d0 (solo local).

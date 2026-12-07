@@ -20,7 +20,9 @@ suite (198 PDFs across 22 languages: ES, EN, PT, IT, FR, ZH, ZH-TW, JA, KO, TR, 
 DE, UK, PL, AR, FA, ID, NL, HI, EL).
 The education portfolio includes the Modern Software Engineering Program (480 lessons across
 40 parts and 8 stages), the Lifelong Learning Ecosystem (30 paths in 6 areas), and the open Chilean School Learning Path (15,795 lessons, 4,156 integrations
-and 2,823 learning objectives from first grade through the end of secondary school).
+and 4,152 official learning objectives from first grade through the end of secondary school).
+Recent public repositories: ChromeOS File Explorer (v0.1.1, Tauri 2 + Rust desktop file manager for
+Chromebooks with Linux) and Professional Recruitment Learning Path (391 lessons in 32 blocks).
 Since 2026-08-27 the portfolio also offers a dedicated professional line: audit, verification
 and recovery of AI-generated software ("AI Code Assurance & Remediation"), covering the
 verification gap, functional verification, technical/security audit, code cleanup, technical
