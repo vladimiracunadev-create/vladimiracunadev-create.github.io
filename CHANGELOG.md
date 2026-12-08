@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.6.0 — 2026-12-07 — Release de las aplicaciones
+
+- Versión `2.6.0` en `package.json`, `apps/mobile/package.json`, Android (`versionCode 260`) e iOS (`MARKETING_VERSION 2.6.0`, build 260).
+- Release en GitHub con APK de depuración, paquete PWA y `SHA256SUMS.txt`, con el contenido vigente (198 PDF). iOS sin binario.
+
 ## 2026-12-07 — Carga de la página sin esperar el arranque del service worker
 
 - `service-worker.js`: se activa «navigation preload»; la descarga de la página empieza mientras el service worker arranca. Motivo: en el Chrome del titular la primera carga tardó 34 s, 33 de ellos esperando ese arranque (causa del arranque lento no confirmada). `CACHE_NAME` → v34. El modo sin conexión se mantiene; sin cambios en manifest ni Capacitor.
