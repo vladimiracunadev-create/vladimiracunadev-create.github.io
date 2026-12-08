@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — Carga de la página sin esperar el arranque del service worker
+
+- `service-worker.js`: se activa «navigation preload»; la descarga de la página empieza mientras el service worker arranca. Motivo: en el Chrome del titular la primera carga tardó 34 s, 33 de ellos esperando ese arranque (causa del arranque lento no confirmada). `CACHE_NAME` → v34. El modo sin conexión se mantiene; sin cambios en manifest ni Capacitor.
+- Efecto aceptado: la navegación precargada respeta la caché HTTP del navegador (GitHub Pages, 10 minutos), así que un cambio recién publicado puede tardar ese lapso en verse sin recargar.
+- `[BACKUP]` (solo local) `assets/backups/2026-12-07/service-worker.js_v5`.
+- A pedido del titular, para dejar el árbol sin pendientes: se versionan `assets/icons/vladi_github.jpg` y `.png` (ilustración del titular, aún sin uso en la web); `apps/mobile/package.json` queda sin el bloque `pnpm.onlyBuiltDependencies`, que estaba vacío (cambio de configuración Capacitor preexistente); `tmp/` pasa a `.gitignore`.
+
 ## 2026-12-07 — Corrección de nombres y versiones tras revisión del titular
 
 - «Microsistemas · Productivity Suite» pasa a **DevTools Learning Suite** en web, API, README, página 3D, catálogo de traducciones y PDF: el sync anterior solo había cambiado el enlace al repo renombrado.

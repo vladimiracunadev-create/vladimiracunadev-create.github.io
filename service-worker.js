@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vladi-portfolio-v33-devtools-20261207';
+const CACHE_NAME = 'vladi-portfolio-v34-navpreload-20261207';
 const OFFLINE_URL = './offline.html';
 const LOCALE_ROUTES = [
     'es', 'en', 'pt', 'it', 'fr', 'zh', 'zh-TW', 'ja', 'ko', 'tr', 'ru',
@@ -53,10 +53,20 @@ function toRelativePath(url) {
     return pathname;
 }
 
-async function networkFirst(request, fallbackUrl) {
+async function networkFirst(request, fallbackUrl, preload) {
     const cache = await caches.open(CACHE_NAME);
 
     try {
+        // Navigation preload: the browser starts this request while the SW is
+        // still booting, so a slow startup no longer delays the page download.
+        const preloaded = preload ? await preload : undefined;
+        if (preloaded) {
+            if (preloaded.ok) {
+                cache.put(request, preloaded.clone());
+            }
+            return preloaded;
+        }
+
         // cache: 'no-cache' bypasses the browser HTTP cache so we always
         // see the freshest copy of network-first assets (index.html, app.js,
         // pwa.js, styles.css, manifest). Without this, the browser may serve
@@ -106,9 +116,14 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
     event.waitUntil(
-        caches.keys().then((keys) =>
-            Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)))
-        )
+        Promise.all([
+            caches.keys().then((keys) =>
+                Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)))
+            ),
+            self.registration.navigationPreload
+                ? self.registration.navigationPreload.enable()
+                : Promise.resolve()
+        ])
     );
     self.clients.claim();
 });
@@ -126,7 +141,7 @@ self.addEventListener('fetch', (event) => {
     const relativePath = toRelativePath(event.request.url);
 
     if (event.request.mode === 'navigate') {
-        event.respondWith(networkFirst(event.request, OFFLINE_URL));
+        event.respondWith(networkFirst(event.request, OFFLINE_URL, event.preloadResponse));
         return;
     }
 

@@ -36,3 +36,6 @@ assets/backups/
 
 # ZIP de despliegue generado (scripts/build-zip.py): artefacto, no fuente
 portfolio-bundle.zip
+
+# Archivos de trabajo temporales
+tmp/

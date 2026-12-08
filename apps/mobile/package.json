@@ -12,8 +12,5 @@
         "@capacitor/cli": "^6.0.0",
         "typescript": "^5.9.3"
     },
-    "packageManager": "pnpm@11.2.2",
-    "pnpm": {
-        "onlyBuiltDependencies": []
-    }
+    "packageManager": "pnpm@11.2.2"
 }
